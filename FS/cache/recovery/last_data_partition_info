@@ -1,0 +1,5 @@
+[block device]
+device size: 240576888832, sector size: 4096, number of blocks: 58734592
+
+[filesystem]
+size: 240574791680, used: 8584007680(3%), avail: 231990784000, block size: 4096

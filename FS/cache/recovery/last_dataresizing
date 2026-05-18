@@ -1,0 +1,1244 @@
+<6>[    4.602570] [3:  kworker/u20:6:  325] [SHUB] id(19), name(), vendor(0)
+<6>[    4.602615] [3:  kworker/u20:6:  325] [SHUB] id(22), name(), vendor(0)
+<6>[    4.602619] [3:  kworker/u20:6:  325] [SHUB] id(25), name(), vendor(0)
+<6>[    4.602624] [3:  kworker/u20:6:  325] [SHUB] id(27), name(), vendor(0)
+<6>[    4.602628] [3:  kworker/u20:6:  325] [SHUB] id(0), name(), vendor(0)
+<6>[    4.602633] [3:  kworker/u20:6:  325] [SHUB] id(29), name(STK33F11), vendor(10)
+<6>[    4.602637] [3:  kworker/u20:6:  325] [SHUB] id(0), name(), vendor(0)
+<6>[    4.602641] [3:  kworker/u20:6:  325] [SHUB] id(31), name(), vendor(0)
+<6>[    4.602646] [3:  kworker/u20:6:  325] [SHUB] id(34), name(STK33F11), vendor(10)
+<6>[    4.602650] [3:  kworker/u20:6:  325] [SHUB] id(35), name(), vendor(0)
+<6>[    4.602654] [3:  kworker/u20:6:  325] [SHUB] id(36), name(), vendor(0)
+<6>[    4.602659] [3:  kworker/u20:6:  325] [SHUB] id(37), name(STK33F11), vendor(10)
+<6>[    4.602663] [3:  kworker/u20:6:  325] [SHUB] id(38), name(), vendor(0)
+<6>[    4.602667] [3:  kworker/u20:6:  325] [SHUB] id(42), name(), vendor(0)
+<6>[    4.602671] [3:  kworker/u20:6:  325] [SHUB] id(43), name(LSM6DSVTR), vendor(3)
+<6>[    4.602676] [3:  kworker/u20:6:  325] [SHUB] id(0), name(), vendor(0)
+<6>[    4.602631] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [I]ipc_init: owner:1, mb_id:1, func:00000000
+<6>[    4.602681] [3:  kworker/u20:6:  325] [SHUB] id(45), name(), vendor(0)
+<6>[    4.602684] [3:  kworker/u20:6:  325] [SHUB] id(46), name(), vendor(0)
+<6>[    4.602686] [3:  kworker/u20:6:  325] [SHUB] id(47), name(), vendor(0)
+<6>[    4.602689] [3:  kworker/u20:6:  325] [SHUB] id(48), name(STK33F11), vendor(10)
+<6>[    4.602691] [3:  kworker/u20:6:  325] [SHUB] id(50), name(), vendor(0)
+<6>[    4.602693] [3:  kworker/u20:6:  325] [SHUB] id(52), name(), vendor(0)
+<6>[    4.602696] [3:  kworker/u20:6:  325] [SHUB] id(53), name(), vendor(0)
+<6>[    4.602698] [3:  kworker/u20:6:  325] [SHUB] id(54), name(), vendor(0)
+<6>[    4.602700] [3:  kworker/u20:6:  325] [SHUB] id(55), name(), vendor(0)
+<6>[    4.602702] [3:  kworker/u20:6:  325] [SHUB] id(56), name(), vendor(0)
+<6>[    4.602704] [3:  kworker/u20:6:  325] [SHUB] id(57), name(), vendor(0)
+<6>[    4.602711] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : accelerometer_sensor
+<6>[    4.602720] [3:  kworker/u20:6:  325] [SHUB] parse_dt_accelerometer(  65) : acc-motor-coef[0]
+<6>[    4.602724] [3:  kworker/u20:6:  325] [SHUB] parse_dt_accelerometer_lsm6dsvtr(  34) : position[6]
+<6>[    4.602729] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : uncal_accel_sensor
+<6>[    4.602759] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : step_cnt_sensor
+<6>[    4.602765] [3:  kworker/u20:6:  325] [SHUB]    init_magnetometer( 284) : receive_event_size : 0
+<6>[    4.602771] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : geomagnetic_sensor
+<6>[    4.602780] [3:  kworker/u20:6:  325] [SHUB] parse_dt_magnetometer_ak09918c(  46) : 
+<6>[    4.602786] [3:  kworker/u20:6:  325] [SHUB] position[4]
+<6>[    4.602790] [3:  kworker/u20:6:  325] [SHUB] parse_dt_magnetometer_ak09918c(  55) : matrix_len 27
+<6>[    4.602810] [3:  kworker/u20:6:  325] [SHUB] init_magnetometer_uncal(  79) : receive_event_size : 0
+<6>[    4.602815] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : uncal_geomagnetic_sensor
+<6>[    4.602822] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : flip_cover_detector
+<6>[    4.602828] [3:  kworker/u20:6:  325] [SHUB] parse_dt_flip_cover_detector_variable(  55) : axis[1], threshold[-700]
+<6>[    4.602836] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : gyro_sensor
+<6>[    4.602851] [3:  kworker/u20:6:  325] [SHUB] parse_dt_gyroscope_lsm6dsvtr(  33) : position[6]
+<6>[    4.602858] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : uncal_gyro_sensor
+<6>[    4.602864] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : light_sensor
+<6>[    4.602870] [3:  kworker/u20:6:  325] [SHUB] light_use_cal_data true;
+<6>[    4.602875] [3:  kworker/u20:6:  325] [SHUB] set_light_ddi_support( 152) : 1
+<6>[    4.602835] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_set_info: reg:0, name:sram_base, off:+0
+<6>[    4.602884] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : light_cct_sensor
+<6>[    4.602889] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : auto_brightness
+<3>[    4.602893] [3:  kworker/u20:6:  325] [SHUB] parse_dt_light_autobrightness(  46) : no light-cam-high
+<3>[    4.602897] [3:  kworker/u20:6:  325] [SHUB] parse_dt_light_autobrightness(  53) : no light-cam-low
+<6>[    4.602899] [3:  kworker/u20:6:  325] [SHUB] parse_dt_light_autobrightness(  60) : light-cam-high : -1 0, light-cam-br : 10000 0
+<6>[    4.602904] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : proximity_sensor
+<3>[    4.602912] [3:  kworker/u20:6:  325] [SHUB] no prox-stk3afx-thresh, set as 0
+<6>[    4.602914] [3:  kworker/u20:6:  325] [SHUB] thresh 0, 0
+<6>[    4.602917] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : proximity_raw
+<6>[    4.602921] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : pressure_sensor
+<6>[    4.602925] [3:  kworker/u20:6:  325] [SHUB] init_pressure_lps22df(  13) : 
+<6>[    4.602929] [3:  kworker/u20:6:  325] [SHUB]    parse_dt_pressure( 134) : no sw-offset
+<6>[    4.602933] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : scontext_iio
+<6>[    4.602977] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : hub_debugger
+<6>[    4.602983] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : device_orientation
+<6>[    4.602990] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : sar_backoff_motion
+<6>[    4.602996] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : light_seamless_sensor
+<6>[    4.603004] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : light_ir_sensor
+<6>[    4.603011] [3:  kworker/u20:6:  325] [SHUB]     init_shub_sensor(  67) : drop_classifier
+<6>[    4.603018] [3:  kworker/u20:6:  325] [SHUB] register_file_manager_ready_callback(  90) : 
+<6>[    4.603041] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_set_info: reg:1, name:ipc_base, off:+100000
+<6>[    4.603259] [3:  kworker/u20:6:  325] [SHUB]     remove_empty_dev( 339) : type 29
+<6>[    4.603257] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_set_map: master:0, map_offset:+268
+<6>[    4.603349] [3:  kworker/u20:6:  325] [SHUB]     remove_empty_dev( 339) : type 39
+<6>[    4.603455] [3:  kworker/u20:6:  325] [SHUB]     remove_empty_dev( 339) : type 41
+<6>[    4.603437] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I >> cipc_set_map (name:AP2CHUB(id:0,owner:2)): user_info(reg:3
+<6>[    4.603535] [3:  kworker/u20:6:  325] [SHUB]     remove_empty_dev( 339) : type 49
+<6>[    4.603604] [3:  kworker/u20:6:  325] [SHUB]     remove_empty_dev( 339) : type 58
+<6>[    4.603673] [3:  kworker/u20:6:  325] [SHUB]     remove_empty_dev( 339) : type 59
+<6>[    4.603743] [3:  kworker/u20:6:  325] [SHUB]     remove_empty_dev( 339) : type 60
+<6>[    4.603713] [4:chub_log_kthrea:  180] nanohub:                  ,4,4, mb:(src)2,0,(dst)1,1), data_pool_cnt:1
+<6>[    4.603809] [3:  kworker/u20:6:  325] [SHUB]     remove_empty_dev( 339) : type 61
+<6>[    4.603902] [3:  kworker/u20:6:  325] [SHUB]     remove_empty_dev( 339) : type 62
+<6>[    4.603913] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_set_info: reg:4, name:AP2CHUB, off:+10540c
+<6>[    4.604001] [3:  kworker/u20:6:  325] [SHUB]     remove_empty_dev( 339) : type 63
+<6>[    4.604152] [3:  kworker/u20:6:  325] [SHUB]     remove_empty_dev( 339) : type 64
+<6>[    4.604180] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_set_info: reg:5, name:AP2CHUB, off:+10576c
+<6>[    4.604235] [3:  kworker/u20:6:  325] [SHUB]     remove_empty_dev( 339) : type 65
+<6>[    4.604274] [3:  kworker/u20:6:  325] [SHUB] sync_sensors_attribute( 841) : 
+<6>[    4.604278] [3:  kworker/u20:6:  325] [SHUB] sync_accelerometer_status( 142) : 
+<6>[    4.604284] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 1 subcmd 26 send_buf_len 4 ts 4592221171
+<6>[    4.604322] [3:  kworker/u20:6:  325] [SHUB]   set_accel_position(  82) : A : 6
+<6>[    4.604330] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 1 subcmd 35 send_buf_len 6 ts 4592268436
+<6>[    4.604360] [3:  kworker/u20:6:  325] [SHUB] [SHUB] Set accel cal data 0, 0, 0
+<6>[    4.604360] [3:  kworker/u20:6:  325] 
+<6>[    4.604367] [3:  kworker/u20:6:  325] [SHUB] sync_magnetometer_status( 226) : 
+<6>[    4.604374] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 2 subcmd 26 send_buf_len 4 ts 4592311952
+<6>[    4.604404] [3:  kworker/u20:6:  325] [SHUB]     set_mag_position(  88) : 4
+<6>[    4.604409] [3:  kworker/u20:6:  325] [SHUB]       set_mag_matrix( 104) : 
+<6>[    4.604415] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 2 subcmd 32 send_buf_len 27 ts 4592353046
+<6>[    4.604380] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_set_info: reg:3, name:AP2CHUB, off:+105404
+<6>[    4.604446] [3:  kworker/u20:6:  325] [SHUB]       set_mag_matrix( 108) : 4
+<6>[    4.604449] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 2 subcmd 35 send_buf_len 13 ts 4592388085
+<6>[    4.604479] [3:  kworker/u20:6:  325] [SHUB] set_mag_cover_matrix( 125) : 
+<6>[    4.604486] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 2 subcmd 68 send_buf_len 27 ts 4592424257
+<6>[    4.604522] [3:  kworker/u20:6:  325] [SHUB] set_mag_cover_matrix( 129) : 4
+<6>[    4.604527] [3:  kworker/u20:6:  325] [SHUB] sync_gyroscope_status( 161) : 
+<6>[    4.604532] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 4 subcmd 26 send_buf_len 4 ts 4592470702
+<6>[    4.604560] [3:  kworker/u20:6:  325] [SHUB]    set_gyro_position(  47) : G : 6
+<6>[    4.604566] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 4 subcmd 35 send_buf_len 6 ts 4592504726
+<6>[    4.604554] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_set_map5: 0 user done: next offset:1968
+<6>[    4.604593] [3:  kworker/u20:6:  325] [SHUB]         set_gyro_cal( 135) : set temp gyro cal data 0, 0, 0
+<6>[    4.604593] [3:  kworker/u20:6:  325] 
+<6>[    4.604599] [3:  kworker/u20:6:  325] [SHUB]         set_gyro_cal( 136) : set gyro cal data 0, 0, 0
+<6>[    4.604599] [3:  kworker/u20:6:  325] 
+<6>[    4.604602] [3:  kworker/u20:6:  325] [SHUB] sync_light_status 
+<6>[    4.604605] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 5 subcmd 47 send_buf_len 4 ts 4592543202
+<6>[    4.604631] [3:  kworker/u20:6:  325] [SHUB] set_light_brightness( 122) : -1
+<6>[    4.604636] [3:  kworker/u20:6:  325] [SHUB] is_panel_ubid_changed( 134) : there is no efs_ub_id
+<6>[    4.604644] [3:  kworker/u20:6:  325] [SHUB]        set_light_cal( 179) : 0 0 0
+<6>[    4.604650] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 5 subcmd 35 send_buf_len 9 ts 4592588866
+<3>[    4.604685] [3:  kworker/u20:6:  325] [SHUB]   get_panel_lcd_type(  53) : file read error -19
+<6>[    4.604691] [3:  kworker/u20:6:  325] [SHUB]       set_hbm_finger( 210) : 0
+<6>[    4.604697] [3:  kworker/u20:6:  325] [SHUB] sync_proximity_status( 128) : 
+<6>[    4.604702] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 8 subcmd 30 send_buf_len 4 ts 4592640702
+<6>[    4.604734] [3:  kworker/u20:6:  325] [SHUB] Proximity Threshold[255] - 0, 0
+<6>[    4.604739] [3:  kworker/u20:6:  325] [SHUB] is_panel_ubid_changed( 134) : there is no efs_ub_id
+<6>[    4.604744] [3:  kworker/u20:6:  325] [SHUB] set_proximity_setting_mode( 271) : 1
+<6>[    4.604749] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 8 subcmd 52 send_buf_len 1 ts 4592687772
+<6>[    4.604727] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I >> cipc_set_map (name:CHUB2AP(id:1,owner:2)): user_info(reg:6
+<6>[    4.604804] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 8 subcmd 35 send_buf_len 2 ts 4592742733
+<6>[    4.604835] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 27 subcmd 128 send_buf_len 1 ts 4592773671
+<6>[    4.604867] [3:  kworker/u20:6:  325] [SHUB] set_device_orientation_mode(  45) : 0
+<6>[    4.604875] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 37 subcmd 48 send_buf_len 16 ts 4592814140
+<6>[    4.604903] [3:  kworker/u20:6:  325] [SHUB] set_light_ab_camera_hysteresis(  85) : -1 0 10000 0
+<6>[    4.604903] [3:  kworker/u20:6:  325] 
+<6>[    4.604911] [3:  kworker/u20:6:  325] [SHUB] sync_flip_cover_detector_status(  90) : 
+<6>[    4.604916] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 42 subcmd 35 send_buf_len 5 ts 4592854296
+<6>[    4.604946] [3:  kworker/u20:6:  325] [SHUB] flip_cover_detector axis : 1, threshold : -700
+<6>[    4.604951] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 42 subcmd 16 send_buf_len 4 ts 4592889921
+<6>[    4.604981] [3:  kworker/u20:6:  325] [SHUB] nfc_cover_status 0
+<6>[    4.604950] [4:chub_log_kthrea:  180] nanohub:                  ,7,7, mb:(src)1,1,(dst)2,0), data_pool_cnt:1
+<6>[    4.604989] [3:  kworker/u20:6:  325] [SHUB] sync_sensors_enable_state( 855) : 
+<6>[    4.605138] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_set_info: reg:7, name:CHUB2AP, off:+105bbc
+<6>[    4.605232] [3:  kworker/u20:6:  325] [SHUB] light-position - 34.19 14.82 3.0
+<6>[    4.605393] [3:  kworker/u20:6:  325] [SHUB] initialize_shub_dump( 111) : 
+<6>[    4.605401] [3:  kworker/u20:6:  325] [SHUB] create_dump_bin_file(  53) : 
+<6>[    4.605352] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_set_info: reg:8, name:CHUB2AP, off:+105f1c
+<6>[    4.605565] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_set_info: reg:6, name:CHUB2AP, off:+105bb4
+<6>[    4.605658] [3:  kworker/u20:6:  325] [SHUB] create_dump_bin_file(  61) : dump size 1572864
+<6>[    4.605670] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 5 subcmd 140 send_buf_len 1 ts 4593607811
+<6>[    4.605703] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 255 subcmd 11 send_buf_len 1 ts 4593641718
+<6>[    4.605732] [3:  kworker/u20:6:  325] [SHUB]    comm_to_sensorhub( 127) : cmd 3 type 5 subcmd 141 send_buf_len 8 ts 4593670897
+<6>[    4.605759] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_set_map4: aline_check on last user of each owner(3988), 
+<6>[    4.606018] [4:chub_log_kthrea:  180] nanohub:                  remain:68604 cipc_map->next_user_pool_off:2
+<6>[    4.606212] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_set_map5: 1 user done: next offset:68604
+<6>[    4.606414] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_init: add user(3) size:1968 -> cipc_total_size:1968
+<6>[    4.606662] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_init: add user(6) size:66528 -> cipc_total_size:68496
+<6>[    4.606918] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_set_info: reg:2, name:cipc_base, off:+105400
+<6>[    4.607137] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_init: owner:1, sram_base:+0, ipc_base:+100000, cipc_base
+<6>[    4.607402] [4:chub_log_kthrea:  180] nanohub:                  :+105400
+<6>[    4.607453] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_register: owner:2, mb_id:1 done: user:tx:1, rx:0
+<6>[    4.607688] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I is_cipc_valid:is_user_check(AP2CHUB,data_cnt:1)
+<6>[    4.607897] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I is_cipc_valid:is_evt_valid: reg:4
+<6>[    4.608051] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I is_cipc_valid:is_data_valid: data pool cnt: 1, reg:4
+<6>[    4.608341] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I is_cipc_valid:is_data_valid: reg:5
+<6>[    4.608509] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I is_cipc_valid:is_user_check(CHUB2AP,data_cnt:1)
+<6>[    4.608717] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I is_cipc_valid:is_evt_valid: reg:7
+<6>[    4.608869] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I is_cipc_valid:is_data_valid: data pool cnt: 1, reg:7
+<6>[    4.609098] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I is_cipc_valid:is_data_valid: reg:8
+<6>[    4.609256] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_get_offset_owner enter: owner:2
+<6>[    4.609421] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_get_offset_owner: update#1 start_off: +105404
+<6>[    4.609643] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_get_offset_owner loop(0-AP2CHUB) find: user-magic:524553
+<6>[    4.609911] [4:chub_log_kthrea:  180] nanohub:                  55, owner_id:2, owner(addr:+105404, size:1968), cur-user(addr
+<6>[    4.610176] [4:chub_log_kthrea:  180] nanohub:                  :+105404, size:1968)
+<6>[    4.610277] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_get_offset_owner loop(1-CHUB2AP) find: user-magic:524553
+<6>[    4.610543] [4:chub_log_kthrea:  180] nanohub:                  55, owner_id:2, owner(addr:+105404, size:68496), cur-user(add
+<6>[    4.610753] [4:chub_log_kthrea:  180] nanohub:                  r:+105bb4, size:66528)
+<6>[    4.610836] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_get_offset_owner done: magic(cipc:43504943) owner_id:2, 
+<14>[    4.610977] [8:           init:    1] init: processing action (fs) from (/vendor/etc/init/init.vendor.rilcommon.rc:28)
+<6>[    4.611039] [4:chub_log_kthrea:  180] nanohub:                  addr:+105404(+105404), size:69632(68496)
+<6>[    4.611185] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I cipc_register: owner:2 done: printout cipc local info: start_
+<14>[    4.611343] [8:           init:    1] init: starting service 'sim_config'...
+<6>[    4.611451] [4:chub_log_kthrea:  180] nanohub:                  offset:+105404, size;69632
+<6>[    4.611575] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [I]chub_cipc_init: chub2ap register: offset:+105404, size:696
+<6>[    4.611839] [4:chub_log_kthrea:  180] nanohub:                  32
+<6>[    4.611864] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [I]ipc_init: done. sram_base:+0
+<6>[    4.612009] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [I]shmipc_init:CHUB_SHMIPC_RX_HEAD(0x17fff4) = 0x0
+<6>[    4.612240] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [I]shmipc_init:CHUB_SHMIPC_RX_TAIL(0x17fff0) = 0x0
+<6>[    4.612462] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [I]shmipc_init:CHUB_SHMIPC_TX_HEAD(0x17ffec) = 0x0
+<6>[    4.612684] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [I]shmipc_init:CHUB_SHMIPC_TX_TAIL(0x17ffe8) = 0x0
+<6>[    4.612906] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [I]shmipc_init:CHUB_SHMIPC_TX_IPC_MSG(0x17fff8) = 0x1
+<6>[    4.613140] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [I]shmipc_init:CHUB_SHMIPC_RX_IPC_MSG(0x17fffc) = 0x1
+<6>[    4.613373] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [I][ gnssApiCHubInit ] Create gnssIpcTask!!
+<6>[    4.613566] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [I]cmuDrvSetCpuClk div1, freq:393216000
+<6>[    4.613742] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [I]CPU is operating @ 393216000Hz
+<6>[    4.613893] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [E] gpioBoardInit: size(18) 
+<6>[    4.614023] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [I]RTC Initialized
+<6>[    4.614114] [4:chub_log_kthrea:  180] nanohub: [     0.000000]I [LOG_INFO]MCT offset cnt 237433680
+<6>[    4.614269] [4:chub_log_kthrea:  180] nanohub: [     4.522653]I SSP_9945_System boot done !!!
+<6>[    4.614405] [4:chub_log_kthrea:  180] nanohub: [     4.522663]I [LOG_INFO][I3C] QPERIOD: 7d322004, SCL_CONTROL: 6
+<6>[    4.614621] [4:chub_log_kthrea:  180] nanohub: [     4.558046]I == chub ver: 25050800 ==
+<6>[    4.614737] [4:chub_log_kthrea:  180] nanohub: [     4.558060]I [I]cmuDrvSetCpuClk div1, freq:393216000
+<6>[    4.614914] [4:chub_log_kthrea:  180] nanohub: [     4.558074]I [LOG_INFO]MB:ap enter:1, wake,LastW:(0,0)
+<6>[    4.615097] [4:chub_log_kthrea:  180] nanohub: [     4.558636]I [I]gnssIpcTask : TASK STARTED
+<14>[    4.617573] [7:           init:    1] init: ... started service 'sim_config' has pid 616
+<14>[    4.617596] [7:           init:    1] init: SVC_EXEC service 'sim_config' pid 616 (uid 1001 gid 1001+0 context default) started; waiting...
+<11>[    4.630322] [5:           init:  423] init: Unable to set property 'ro.telephony.sim_slots.count' from uid:1001 gid:1001 pid:616: SELinux permission check failed
+<11>[    4.630510] [5:           init:  423] init: Unable to set property 'ro.telephony.sim_slots.count' from uid:1001 gid:1001 pid:616: SELinux permission check failed
+<11>[    4.630676] [5:           init:  423] init: Unable to set property 'ro.telephony.sim_slots.count' from uid:1001 gid:1001 pid:616: SELinux permission check failed
+<14>[    4.631482] [2:           init:    1] init: Service 'sim_config' (pid 616) exited with status 0 waiting took 0.015000 seconds
+<14>[    4.631509] [2:           init:    1] init: Sending signal 9 to service 'sim_config' (pid 616) process group...
+<14>[    4.631775] [2:           init:    1] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1001/pid_616
+<6>[    4.632324] [0:    kworker/0:1:  114] sci_info: exynos_sci_llc_on: LLC is turned on(1)
+<14>[    4.632457] [2:           init:    1] init: processing action (fs) from (/vendor/etc/init/wifi_qcom_ap_exynos.rc:1)
+<14>[    4.632682] [5:           init:    1] init: starting service 'insmod_sh_wifi'...
+<14>[    4.634674] [5:           init:    1] init: ... started service 'insmod_sh_wifi' has pid 617
+<14>[    4.634731] [5:           init:    1] init: processing action (post-fs) from (/system/etc/init/hw/init.rc:801)
+<14>[    4.635042] [5:           init:    1] init: starting service 'iod'...
+<14>[    4.636930] [5:           init:    1] init: ... started service 'iod' has pid 618
+<14>[    4.638272] [5:           init:    1] init: starting service 'exec 2 (/system/bin/vdc checkpoint markBootAttempt)'...
+<14>[    4.639814] [5:           init:    1] init: ... started service 'exec 2 (/system/bin/vdc checkpoint markBootAttempt)' has pid 619
+<14>[    4.639840] [5:           init:    1] init: SVC_EXEC service 'exec 2 (/system/bin/vdc checkpoint markBootAttempt)' pid 619 (uid 1000 gid 1000+0 context default) started; waiting...
+<6>[    4.651339] [8:    kworker/8:3:  113] binder: binder_deferred_func start [2, 99606406, 0, 468792, 0, 0, 982792218, 0, 982792218]
+<6>[    4.651347] [8:    kworker/8:3:  113] binder: binder_deferred_func end(count:2) [2, 99615664, 0, 468792, 0, 0, 982792218, 0, 982792218]
+<6>[    4.651372] [8:    kworker/8:3:  113] binder: binder_deferred_func start [2, 99623125, 0, 468792, 0, 0, 982809562, 0, 982809562]
+<6>[    4.651380] [8:    kworker/8:3:  113] binder: binder_deferred_func end(count:2) [2, 99630976, 0, 468792, 0, 0, 982809562, 0, 982809562]
+<14>[    4.651662] [7:           init:    1] init: Service 'exec 2 (/system/bin/vdc checkpoint markBootAttempt)' (pid 619) exited with status 0 waiting took 0.012000 seconds
+<14>[    4.651673] [7:           init:    1] init: Sending signal 9 to service 'exec 2 (/system/bin/vdc checkpoint markBootAttempt)' (pid 619) process group...
+<14>[    4.651784] [7:           init:    1] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_619
+<6>[    4.655543] [1:            iod:  618] !@ device sda (8,0) added 
+<6>[    4.657799] [1:            iod:  618] !@ internal device : sda (8,0) 
+<6>[    4.659970] [1:            iod:  618] !@ cpu boost: param info. freq(1959000), traffic_lv(1) 
+<6>[    4.660297] [1:            iod:  618] !@ ufs boost: not supported. scale node access failed. (No such file or directory) 
+<6>[    4.660814] [1:            iod:  618] !@ io-sched-ctrl: write ssg to /sys/block/sdb/queue/scheduler 
+<6>[    4.660921] [1:            iod:  618] !@ io-sched-ctrl: write ssg to /sys/block/sdc/queue/scheduler 
+<6>[    4.661004] [1:            iod:  618] !@ io-sched-ctrl: write ssg to /sys/block/sda/queue/scheduler 
+<6>[    4.661141] [1:            iod:  618] !@ io-sched-ctrl: write ssg to /sys/block/sde/queue/scheduler 
+<6>[    4.661240] [1:            iod:  618] !@ io-sched-ctrl: write ssg to /sys/block/sdd/queue/scheduler 
+<6>[    4.661979] [1:            iod:  618] !@ ssr-trigger: SSR trigger work is initialized 
+<6>[    4.662075] [1:            iod:  618] !@   8,0 r 3188 303464 w 113 5320 d 2 131064 f 9 43 iot 472 0 th 0 0 0 pt 0 inp 0 1 4.649 
+<6>[    4.662296] [1:            iod:  618] !@ Read_top(KB): init(1) 12 
+<6>[    4.662320] [1:            iod:  618] !@ Write_top(KB): f2fs_ckpt-259:1(591) 12 
+<6>[    4.668772] [6:            iod:  618] !@ ssr-trigger: set vendor.ssr.update.trigger to 1 
+<14>[    4.674595] [5:           init:    1] init: processing action (post-fs) from (/system/etc/init/aconfigd.rc:26)
+<14>[    4.678957] [5:           init:    1] init: starting service 'system_aconfigd_platform_init'...
+<14>[    4.681676] [5:           init:    1] init: ... started service 'system_aconfigd_platform_init' has pid 625
+<14>[    4.681703] [5:           init:    1] init: SVC_EXEC service 'system_aconfigd_platform_init' pid 625 (uid 1000 gid 1000+0 context default) started; waiting...
+<14>[    4.732235] [6:           init:    1] init: Service 'system_aconfigd_platform_init' (pid 625) exited with status 1 waiting took 0.051000 seconds
+<14>[    4.732254] [6:           init:    1] init: Sending signal 9 to service 'system_aconfigd_platform_init' (pid 625) process group...
+<14>[    4.732380] [6:           init:    1] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_625
+<14>[    4.733029] [4:           init:    1] init: processing action (post-fs) from (/system/etc/init/gsid.rc:8)
+<14>[    4.736737] [4:           init:    1] init: processing action (post-fs) from (/system/etc/init/init.fsdbg.rc:1)
+<14>[    4.736972] [4:           init:    1] init: processing action (post-fs) from (/system/etc/init/init.sysfw.rc:7)
+<14>[    4.736989] [4:           init:    1] init: EEA: ro.boot.carrierid : ZTO
+<14>[    4.737003] [4:           init:    1] init: NFC: ro.boot.product.hardware.sku: 
+<14>[    4.737008] [4:           init:    1] init: NFC: hardware sku not supported
+<14>[    4.737016] [4:           init:    1] init: EEA: base_os_from_build_opt samsung/e1sxxx/e1s:16/BP2A.250605.031.A3/S921BXXU9CYI5:user/release-keys
+<14>[    4.737054] [4:           init:    1] init: Setting property 'ro.build.fingerprint' to 'samsung/e1sxxx/e1s:16/BP2A.250605.031.A3/S921BXXSACYJ7:user/release-keys'
+<14>[    4.737065] [4:           init:    1] init: processing action (post-fs) from (/system/etc/init/recovery-refresh.rc:1)
+<14>[    4.737355] [4:           init:    1] init: starting service 'exec 3 (/system/bin/recovery-refresh)'...
+<5>[    4.738579] [7:         insmod:  628] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+<3>[    4.738758] [7:         insmod:  628] cfg80211: Problem loading in-kernel X.509 certificate (-13)
+<5>[    4.738777] [4:        kauditd:   76] audit: type=1400 audit(1672574403.796:8): avc:  denied  { write } for  pid=628 comm="insmod" scontext=u:r:vendor_insmod:s0 tcontext=u:r:vendor_insmod:s0 tclass=key permissive=0
+<3>[    4.738877] [7:         insmod:  628] cfg80211: Problem loading in-kernel X.509 certificate (-13)
+<5>[    4.738883] [4:        kauditd:   76] audit: type=1400 audit(1672574403.796:9): avc:  denied  { write } for  pid=628 comm="insmod" scontext=u:r:vendor_insmod:s0 tcontext=u:r:vendor_insmod:s0 tclass=key permissive=0
+<4>[    4.738950] [7:    kworker/7:1:  107] platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+<6>[    4.738957] [7:    kworker/7:1:  107] cfg80211: failed to load regulatory.db
+<14>[    4.739280] [4:           init:    1] init: ... started service 'exec 3 (/system/bin/recovery-refresh)' has pid 629
+<14>[    4.739326] [4:           init:    1] init: processing action (post-fs) from (/system/etc/init/scs.rc:10)
+<14>[    4.739334] [4:           init:    1] init: omc_update()
+<14>[    4.740979] [4:           init:    1] init: omc_update : omcDataPath: /prism/etc/omc_data.json
+<14>[    4.742353] [4:           init:    1] init: omc_update : omcDataPath: /prism/etc/omc_data.json
+<14>[    4.742569] [4:           init:    1] init: omc_update : omcDataPath: /prism/etc/omc_data.json
+<14>[    4.742720] [4:           init:    1] init: omc_update : carrier id same : ZTO
+<14>[    4.742769] [4:           init:    1] init: omc_update : bSupportTss: 1, bSupportUnified: 0, countryiso: NONE
+<14>[    4.742774] [4:           init:    1] init: omc_update : skip to set oem key1 before TSS activation
+<14>[    4.742973] [4:           init:    1] init: omc_update : /omr/update/slot file not exist
+<14>[    4.742979] [4:           init:    1] init: omc_update : SALES_CODE : ZTO
+<14>[    4.742983] [4:           init:    1] init: omc_update : OMC_PATH : /optics/configs/carriers/single/ZTO/conf
+<14>[    4.743894] [4:           init:    1] init: starting service 'scs'...
+<14>[    4.746142] [4:           init:    1] init: ... started service 'scs' has pid 632
+<14>[    4.746164] [4:           init:    1] init: SVC_EXEC service 'scs' pid 632 (uid 0 gid 0+2 context default) started; waiting...
+<14>[    4.746196] [4:           init:    1] init: Service 'exec 3 (/system/bin/recovery-refresh)' (pid 629) exited with status 254 oneshot service took 0.007000 seconds in background
+<14>[    4.746203] [4:           init:    1] init: Sending signal 9 to service 'exec 3 (/system/bin/recovery-refresh)' (pid 629) process group...
+<14>[    4.746313] [4:           init:    1] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_629
+<14>[    4.760830] [4:           init:    1] init: Service 'scs' (pid 632) exited with status 0 waiting took 0.015000 seconds
+<14>[    4.760838] [4:           init:    1] init: Sending signal 9 to service 'scs' (pid 632) process group...
+<14>[    4.760925] [4:           init:    1] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_632
+<14>[    4.761136] [4:           init:    1] init: processing action (post-fs) from (/prism/etc/init/init.rc:12)
+<14>[    4.761543] [4:           init:    1] init: processing action (post-fs) from (/vendor/etc/init/android.hardware.security.keymint-service.rc:6)
+<14>[    4.763698] [4:           init:    1] init: processing action (post-fs) from (/vendor/etc/init/init.sensorhub.rc:8)
+<14>[    4.770146] [4:           init:    1] init: processing action (post-fs) from (/vendor/etc/init/teegris.rc:1)
+<14>[    4.770975] [4:           init:    1] init: starting service 'tz_service'...
+<14>[    4.773902] [4:           init:    1] init: ... started service 'tz_service' has pid 633
+<4>[    4.779671] [3:tz_iwlog_thread:  298] SW> WARN: loader[18]: client connection credentials not supported
+<3>[    4.779743] [3:tz_iwlog_thread:  298] SW> Samsung Secure OS Release Version 5.0.0.0 built on: 2025-07-24 19:41:07, binary version: 70bf0cb4
+<3>[    4.779749] [3:tz_iwlog_thread:  298] SW> ERR: loader[18]: Lost connection with tzdaemon
+<14>[    4.780903] [2:           init:  423] init: Wait for property 'vendor.tzdaemon=Ready' took 6ms
+<4>[    4.781144] [6:tz_iwlog_thread:  298] SW> WARN: loader[18]: client connection credentials not supported
+<14>[    4.781889] [6:           init:    1] init: starting service 'tzts_service'...
+<14>[    4.784196] [6:           init:    1] init: ... started service 'tzts_service' has pid 637
+<6>[    4.794592] [1:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(3)
+<5>[    4.794626] [0:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<6>[    4.795702] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(3)
+<6>[    4.815959] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(1)
+<6>[    4.817370] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(1)
+<6>[    4.834214] [9:         insmod:  631] kiwi_v2: Loading driver v5.2.1.110C-250801A +PANIC_ON_BUG
+<4>[    4.835540] [9:         insmod:  631] cnss: WLAN register driver deferred for Calibration
+<6>[    4.836243] [9:         insmod:  631] wlan_hdd_state wlan major(491) initialized
+<6>[    4.837108] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(2)
+<6>[    4.838924] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(2)
+<14>[    4.842619] [6:           init:    1] init: Service 'insmod_sh_wifi' (pid 617) exited with status 0 oneshot service took 0.208000 seconds in background
+<14>[    4.842632] [6:           init:    1] init: Sending signal 9 to service 'insmod_sh_wifi' (pid 617) process group...
+<14>[    4.842776] [6:           init:    1] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_617
+<6>[    4.862436] [0:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    4.862450] [0:tz_iwlog_thread:  298] SW> ICCC driver - TEES_InitDriver success - tz buildinfo: version 1.0.0, build user, teegris 5, chipset s5e9945 
+<6>[    4.862456] [0:tz_iwlog_thread:  298] SW> ICCC driver - TA_OpenSessionEntryPoint 
+<6>[    4.866241] [2:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(3)
+<5>[    4.866281] [3:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<6>[    4.867281] [2:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(3)
+<6>[    4.887637] [2:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(1)
+<6>[    4.889077] [2:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(1)
+<6>[    4.908857] [1:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(2)
+<6>[    4.910581] [2:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(2)
+<6>[    4.934163] [2:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    4.934172] [2:tz_iwlog_thread:  298] SW> TA_MSTDRV : CreateEntryPoint for MST
+<6>[    4.934176] [2:tz_iwlog_thread:  298] SW> TA_MSTDRV : MST Driver registered
+<6>[    4.934181] [2:tz_iwlog_thread:  298] SW> TA_MSTDRV : Open session for MST is success
+<6>[    4.938223] [7:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(3)
+<5>[    4.938263] [7:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<6>[    4.938784] [7:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(3)
+<6>[    4.959745] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(1)
+<6>[    4.961444] [1:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(1)
+<6>[    4.981011] [1:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(2)
+<6>[    4.982899] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(2)
+<6>[    5.007876] [3:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    5.007889] [3:tz_iwlog_thread:  298] SW> [CM] DRV: driver set file_ops
+<6>[    5.007894] [3:tz_iwlog_thread:  298] SW> [CM] DRV: IPC memory request: success
+<6>[    5.007898] [3:tz_iwlog_thread:  298] SW> [CM] DRV: CryptoManager F/W version: 0x70231220
+<6>[    5.007903] [3:tz_iwlog_thread:  298] SW> [CM] DRV: cm_mmap: start
+<6>[    5.007907] [3:tz_iwlog_thread:  298] SW> [CM] DRV: cm_mmap: end
+<6>[    5.007912] [3:tz_iwlog_thread:  298] SW> [CM] DRV: driver registered
+<6>[    5.012180] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(3)
+<5>[    5.012296] [3:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<6>[    5.013237] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(3)
+<6>[    5.033759] [1:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(1)
+<6>[    5.035199] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(1)
+<6>[    5.055281] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(2)
+<6>[    5.057028] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(2)
+<6>[    5.081424] [2:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    5.081434] [2:tz_iwlog_thread:  298] SW> VaultKeeper DRV :: TEEgris VaultKeeper Driver V1.0.2
+<14>[    5.083998] [5:           init:  423] init: Wait for property 'vendor.tzts_daemon=Ready' took 299ms
+<14>[    5.084454] [5:           init:    1] init: processing action (late-fs) from (/system/etc/init/hw/init.rc:934)
+<14>[    5.086036] [5:           init:    1] init: starting service 'system_suspend'...
+<14>[    5.088978] [5:           init:    1] init: ... started service 'system_suspend' has pid 645
+<14>[    5.089144] [5:           init:    1] init: starting service 'keystore2'...
+<14>[    5.091832] [5:           init:    1] init: ... started service 'keystore2' has pid 646
+<14>[    5.093057] [1:           init:    1] init: starting service 'vendor.keymint-default'...
+<14>[    5.097488] [1:           init:    1] init: ... started service 'vendor.keymint-default' has pid 647
+<14>[    5.097690] [1:           init:    1] init: starting service 'vendor.keymint-1-0_strongbox'...
+<6>[    5.100940] [0:    kworker/0:1:  114] PROCA: Certificate for '/vendor/bin/hw/android.hardware.security.keymint-service' is found.
+<4>[    5.100955] [0:    kworker/0:1:  114] PROCA: file path /system/bin/init and cert app name /vendor/bin/hw/android.hardware.security.keymint-service doesn't match
+<14>[    5.102042] [1:           init:    1] init: ... started service 'vendor.keymint-1-0_strongbox' has pid 648
+<14>[    5.102586] [1:           init:    1] init: starting service 'engmode_hal'...
+<14>[    5.103443] [9:   binder:562_2:  580] servicemanager: Caller(pid=645,uid=1000,sid=u:r:system_suspend:s0) Found android.system.suspend.ISystemSuspend/default in framework VINTF manifest.
+<6>[    5.103958] [0:android.hardwar:  647] PROCA: Certificate for '/vendor/bin/hw/android.hardware.security.keymint-service' is found.
+<6>[    5.103992] [0:    kworker/0:1:  114] PROCA: Certificate for '/vendor/bin/hw/android.hardware.security.keymint-service' is found.
+<6>[    5.104683] [3:android.hardwar:  647] PROCA: Certificate for '/vendor/bin/hw/android.hardware.security.keymint-service' is found.
+<6>[    5.104701] [3:android.hardwar:  647] PROCA: Certificate for '/vendor/bin/hw/android.hardware.security.keymint-service' is found.
+<14>[    5.106853] [0:           init:    1] init: ... started service 'engmode_hal' has pid 651
+<14>[    5.107055] [0:           init:    1] init: starting service 'vendor.fkeymaster-default'...
+<14>[    5.111015] [2:           init:    1] init: ... started service 'vendor.fkeymaster-default' has pid 652
+<14>[    5.111248] [2:           init:    1] init: starting service 'hdcp_hal'...
+<14>[    5.115469] [2:           init:    1] init: ... started service 'hdcp_hal' has pid 653
+<14>[    5.115715] [2:           init:    1] init: starting service 'vaultkeeper_aidl'...
+<14>[    5.119747] [9:   binder:562_2:  580] servicemanager: Caller(pid=652,uid=1000,sid=u:r:hal_fkey_default:s0) Found vendor.samsung.hardware.security.fkeymaster.ISehFkeymaster/default in device VINTF manifest.
+<14>[    5.120263] [2:           init:    1] init: ... started service 'vaultkeeper_aidl' has pid 654
+<14>[    5.120336] [2:           init:    1] init: processing action (late-fs) from (/system/etc/init/hw/init.rc:948)
+<14>[    5.120602] [2:           init:    1] init: processing action (vendor.tzdaemon=Ready && late-fs) from (/system/etc/init/insthk_teegris.rc:20)
+<14>[    5.121015] [7:           init:    1] init: starting service 'insthk'...
+<5>[    5.122883] [3:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<6>[    5.122886] [1:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(3)
+<14>[    5.123074] [8:           init:    1] init: ... started service 'insthk' has pid 655
+<14>[    5.123098] [8:           init:    1] init: processing action (late-fs) from (/system/etc/init/pacm.rc:1)
+<14>[    5.123330] [8:           init:    1] init: processing action (late-fs) from (/vendor/etc/init/init.s5e9945.rc:513)
+<14>[    5.123429] [8:           init:    1] init: start_waiting_for_property("hwservicemanager.ready", "true"): already set
+<6>[    5.123526] [0:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(3)
+<14>[    5.123774] [8:           init:    1] init: !@postrecovery read Boot command
+<14>[    5.124307] [7:           init:    1] init: !@postrecovery Boot command : boot-skiprecovery
+<14>[    5.124315] [7:           init:    1] init: 
+<14>[    5.124320] [7:           init:    1] init: !@postrecovery skip recovery
+<14>[    5.124324] [7:           init:    1] init: !@postrecovery --data_resizing
+<14>[    5.124456] [7:           init:    1] init: !@postrecovery --delete_apn_changes
+<14>[    5.124957] [6:           init:    1] init: !@postrecovery [S] resize_fs
+<14>[    5.125431] [6:           init:    1] init: [libfs_mgr] Running /system/bin/fsck.f2fs -a -c 10000 --debug-cache /dev/block/sda36
+<4>[    5.128594] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.128611] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint@1.0_strongbox-service
+<4>[    5.128614] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] call ssp function: 0
+<4>[    5.128628] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] return from ldfw: 0x1
+<6>[    5.128657] [0:    kworker/0:1:  114] [SECLOG C5] [000014.169997] [CM] SSP: test mode: 0x0
+<14>[    5.136330] [9:   binder:562_2:  580] servicemanager: Caller(pid=653,uid=1000,sid=u:r:hal_hdcp_default:s0) Found vendor.samsung.hardware.security.hdcp.wifidisplay.ISehHdcp/default in device VINTF manifest.
+<14>[    5.137266] [9:   binder:562_2:  580] servicemanager: Caller(pid=651,uid=1000,sid=u:r:hal_engmode_default:s0) Found vendor.samsung.hardware.security.engmode.ISehEngmode/default in device VINTF manifest.
+<14>[    5.142300] [6:           init:    1] fsck.f2fs: Info: Automatic fix mode enabled.
+<14>[    5.142722] [6:           init:    1] fsck.f2fs: 	Info: can't find /sys, assuming normal block device
+<14>[    5.142726] [6:           init:    1] fsck.f2fs: Info: not exist /proc/version!
+<14>[    5.142729] [6:           init:    1] fsck.f2fs: Running fsck.f2fs on /dev/block/by-name/userdata
+<5>[    5.142809] [4:        kauditd:   76] audit: type=1400 audit(1672574404.200:10): avc:  denied  { search } for  pid=656 comm="fsck.f2fs" name="host0" dev="sysfs" ino=96997 scontext=u:r:fsck:s0 tcontext=u:object_r:sysfs_scsi_host:s0 tclass=dir permissive=0
+<14>[    5.143345] [5:           init:    1] fsck.f2fs: Info: MKFS version
+<14>[    5.143353] [5:           init:    1] fsck.f2fs:   "6.8.0-52-generic"
+<14>[    5.143359] [5:           init:    1] fsck.f2fs: Info: FSCK version
+<14>[    5.143362] [5:           init:    1] fsck.f2fs:   from "6.8.0-52-generic"
+<6>[    5.144129] [0:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(1)
+<14>[    5.144172] [5:           init:    1] fsck.f2fs:     to "6.1.138-android14-11"
+<14>[    5.144176] [5:           init:    1] fsck.f2fs: Info: superblock features = 3499 : encrypt extra_attr project_quota quota verity casefold compression
+<14>[    5.144179] [5:           init:    1] fsck.f2fs: Info: superblock encrypt level = 0, salt = 00000000000000000000000000000000
+<14>[    5.144182] [5:           init:    1] fsck.f2fs: 
+<14>[    5.144185] [5:           init:    1] fsck.f2fs:  pwrite fail.(1) offset is 0
+<14>[    5.144187] [5:           init:    1] fsck.f2fs: [ASSERT] (update_superblock: 926) ret >= 0
+<14>[    5.144190] [5:           init:    1] fsck.f2fs: 
+<14>[    5.144192] [5:           init:    1] fsck.f2fs: c, u, RA, CH, CM, Repl=
+<14>[    5.144194] [5:           init:    1] fsck.f2fs: 10000 1 1 0 1 0
+<14>[    5.144231] [5:           init:    1] fsck.f2fs: fsck.f2fs terminated by exit(255)
+<14>[    5.144231] [5:           init:    1] 
+<14>[    5.144324] [5:           init:    1] init: [libfs_mgr] /system/bin/fsck.f2fs returned status 0xff00
+<6>[    5.144384] [0:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(1)
+<14>[    5.146340] [9:   binder:562_2:  580] servicemanager: Caller(pid=647,uid=1000,sid=u:r:hal_keymint_default:s0) Found android.hardware.security.keymint.IKeyMintDevice/default in device VINTF manifest.
+<14>[    5.146453] [9:   binder:562_2:  580] servicemanager: Caller(pid=647,uid=1000,sid=u:r:hal_keymint_default:s0) Found android.hardware.security.secureclock.ISecureClock/default in device VINTF manifest.
+<14>[    5.146546] [9:   binder:562_2:  580] servicemanager: Caller(pid=647,uid=1000,sid=u:r:hal_keymint_default:s0) Found android.hardware.security.sharedsecret.ISharedSecret/default in device VINTF manifest.
+<14>[    5.146643] [9:   binder:562_2:  580] servicemanager: Caller(pid=647,uid=1000,sid=u:r:hal_keymint_default:s0) Found vendor.samsung.hardware.keymint.ISehKeyMintExtension/default in device VINTF manifest.
+<14>[    5.146737] [9:   binder:562_2:  580] servicemanager: Caller(pid=647,uid=1000,sid=u:r:hal_keymint_default:s0) Found vendor.samsung.hardware.keymint.ISehKeyMintFactory/default in device VINTF manifest.
+<14>[    5.146840] [9:   binder:562_2:  580] servicemanager: Caller(pid=647,uid=1000,sid=u:r:hal_keymint_default:s0) Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
+<6>[    5.146863] [9:android.hardwar:  647] !@init_backup_key Start 
+<6>[    5.147162] [6:           init:    1] f2fs_fill_super: +++
+<6>[    5.147667] [6:           init:    1] F2FS-fs (sda36): Using encoding defined by superblock: utf8-12.1.0 with flags 0x0
+<5>[    5.150381] [8:           init:    1] F2FS-fs (sda36): Found nat_bits in checkpoint
+<14>[    5.151455] [9:   binder:562_2:  580] servicemanager: Caller(pid=654,uid=1000,sid=u:r:hal_vaultkeeperd_default:s0) Found vendor.samsung.hardware.security.vaultkeeper.ISehVaultKeeper/default in device VINTF manifest.
+<6>[    5.165237] [4:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(2)
+<6>[    5.165787] [8:           init:    1] F2FS-fs (sda36): write access unavailable, skipping recovery
+<5>[    5.165794] [8:           init:    1] F2FS-fs (sda36): Mounted with checkpoint version = 4321Opts: discard,usrquota,grpquota,fsync_mode=nobarrier,reserve_root=32768,resgid=5678,inlinecrypt
+<6>[    5.165798] [8:           init:    1] New pool created id:19
+<6>[    5.166010] [4:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(2)
+<14>[    5.166019] [8:           init:    1] init: [libfs_mgr] __mount(source=/dev/block/by-name/userdata,target=/data,type=f2fs)=0: Success
+<14>[    5.166032] [8:           init:    1] init: [libfs_mgr] __mount return 0(source=userdata,target=/data,type=f2fs,flags=407,options=discard,usrquota,grpquota,fsync_mode=nobarrier,reserve_root=32768,resgid=5678,inlinecrypt): Success
+<14>[    5.169068] [6:           init:    1] init: !@postrecovery f2fs_starting
+<14>[    5.169096] [6:           init:    1] init: !@postrecovery dev_size: 240576888832, length: 0, sec_size: 4096, num_of_sectors: 58734592
+<6>[    5.169105] [4:android.hardwar:  647] !@init_backup_key End 
+<14>[    5.169111] [6:           init:    1] init: !@postrecovery Running /system/bin/resize.f2fs -t 58734592 /dev/block/by-name/userdata 
+<5>[    5.175541] [7:        kauditd:   76] audit: type=1400 audit(1672574404.232:11): avc:  denied  { search } for  pid=659 comm="resize.f2fs" name="host0" dev="sysfs" ino=96997 scontext=u:r:fsck:s0 tcontext=u:object_r:sysfs_scsi_host:s0 tclass=dir permissive=0
+<6>[    5.190501] [2:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    5.190513] [2:tz_iwlog_thread:  298] SW> [SCryptoQ_x64] <INFO> SCryptoQ 1.2 initialization is successful.
+<6>[    5.190653] [2:tz_iwlog_thread:  298] SW> FK [WRN] (TA_OpenSessionEntryPoint:80) Start fk version 0.1.00
+<6>[    5.191932] [2:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(3)
+<5>[    5.191940] [3:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<6>[    5.192278] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(3)
+<6>[    5.213127] [1:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(1)
+<6>[    5.213301] [2:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(1)
+<6>[    5.234130] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(2)
+<6>[    5.234556] [2:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(2)
+<6>[    5.257369] [4:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(3)
+<5>[    5.257405] [2:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<6>[    5.257756] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(3)
+<6>[    5.258921] [1:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    5.258932] [1:tz_iwlog_thread:  298] SW> [SSP_PX] TA_CreateEntryPoint
+<6>[    5.258936] [1:tz_iwlog_thread:  298] SW> [SSP_PX] TA_OpenSessionEntryPoint
+<4>[    5.259141] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.259162] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint@1.0_strongbox-service
+<4>[    5.259165] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp enable start: count: 1
+<4>[    5.259168] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] Secure NVM on
+<4>[    5.260788] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] pm_runtime_get_sync done
+<4>[    5.260794] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp boot start
+<6>[    5.264935] [0:    kworker/0:1:  114] [SECLOG C4] [000014.300151] [CM] SSP: boot with 2nd image
+<6>[    5.264953] [0:    kworker/0:1:  114] [SECLOG C4] [000014.300153] [CM] SSP: 2f0
+<6>[    5.264963] [0:    kworker/0:1:  114] [SECLOG C4] [000014.300156] [CM] SSP: 95ea9bad
+<6>[    5.264976] [0:    kworker/0:1:  114] [SECLOG C4] [000014.300158] [CM] SSP_BL1: ddd5ff50
+<6>[    5.264988] [0:    kworker/0:1:  114] [SECLOG C4] [000014.300159] [CM] SSP_BL1: 60b4b332
+<6>[    5.265000] [0:    kworker/0:1:  114] [SECLOG C4] [000014.300161] [CM] SSP_FW: fa7032d6
+<6>[    5.265013] [0:    kworker/0:1:  114] [SECLOG C4] [000014.300163] [CM] SSP_FW: 7e870bab
+<6>[    5.278573] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(1)
+<4>[    5.279488] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp boot done: 15
+<6>[    5.279510] [0:    kworker/0:1:  114] [SECLOG C4] [000014.318198] [CM] SSP: SSP boot done: 18022us
+<6>[    5.279526] [0:    kworker/0:1:  114] [SECLOG C4] [000014.318208] [CM] SSP: SSP fw_ver : 0x11240808
+<6>[    5.279539] [0:    kworker/0:1:  114] [SECLOG C4] [000014.318210] [CM] SSP: SSP rom_ver: 0x00010001
+<6>[    5.279552] [0:    kworker/0:1:  114] [SECLOG C4] [000014.318211] [CM] SSP: set init state
+<6>[    5.279568] [0:    kworker/0:1:  114] [SECLOG C4] [000014.318533] [CM] SSP: set init state done
+<4>[    5.280493] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] Secure NVM on
+<4>[    5.280509] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp enable done: count: 1
+<4>[    5.280592] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.280606] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint@1.0_strongbox-service
+<4>[    5.280608] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp enable start: count: 2
+<4>[    5.280614] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp enable done: count: 2
+<6>[    5.286599] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(1)
+<6>[    5.299795] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(2)
+<6>[    5.311427] [2:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(2)
+<6>[    5.324150] [0:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    5.325474] [3:tz_iwlog_thread:  298] SW> HDCP:TA_OpenSessionEntryPoint:357 TA_OpenSessionEntryPoint
+<6>[    5.325482] [3:tz_iwlog_thread:  298] SW> [SSP_PX] TA_InvokeCommandEntryPoint: cmd(8193)
+<6>[    5.325486] [3:tz_iwlog_thread:  298] SW> [SSP_PX] ssp_proxy_handler
+<6>[    5.325491] [3:tz_iwlog_thread:  298] SW> [SSP_PX] ssp_proxy_init_ipc()
+<6>[    5.325495] [3:tz_iwlog_thread:  298] SW> [CM] DRV: driver open success
+<6>[    5.325499] [3:tz_iwlog_thread:  298] SW> [CM] DRV: uuid:  0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x53 0x42 0x58 0x50 0x58 0x59
+<6>[    5.325504] [3:tz_iwlog_thread:  298] SW> [CM] TA: driver open: success
+<6>[    5.326850] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(3)
+<5>[    5.326902] [2:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<6>[    5.327920] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(3)
+<6>[    5.336998] [3:tz_iwlog_thread:  298] SW> [SSP_PX] success ipc cmd:0x2001. ret(0)
+<4>[    5.337166] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.337188] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint@1.0_strongbox-service
+<4>[    5.337191] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp disable start: count: 1
+<4>[    5.337199] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp disable done: count: 1
+<4>[    5.337380] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.337394] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint@1.0_strongbox-service
+<4>[    5.337396] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp enable start: count: 2
+<4>[    5.337402] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp enable done: count: 2
+<6>[    5.347821] [2:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(1)
+<6>[    5.348921] [2:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(1)
+<6>[    5.368615] [2:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(2)
+<6>[    5.369917] [0:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(2)
+<6>[    5.390166] [1:tz_iwlog_thread:  298] SW> [SSP_PX] TA_InvokeCommandEntryPoint: cmd(4097)
+<6>[    5.390175] [1:tz_iwlog_thread:  298] SW> [SSP_PX] ssp_proxy_handler
+<6>[    5.390180] [1:tz_iwlog_thread:  298] SW> [SSP_PX] ssp_proxy_send_system_version()
+<6>[    5.397202] [3:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    5.397216] [3:tz_iwlog_thread:  298] SW> keymint [WRN] (TA_OpenSessionEntryPoint:26) Tl initialization done 
+<6>[    5.400097] [0:tz_iwlog_thread:  298] SW> [SSP_PX] success ipc cmd:0x1001. ret(0)
+<4>[    5.400339] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.400369] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint@1.0_strongbox-service
+<4>[    5.400373] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp disable start: count: 1
+<4>[    5.400381] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp disable done: count: 1
+<4>[    5.400447] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.400462] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint@1.0_strongbox-service
+<4>[    5.400464] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp disable start: count: 0
+<4>[    5.400465] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp backup start
+<6>[    5.400827] [3:tz_iwlog_thread:  298] SW> keymint [DBG] (swd_configure:105) skeymint version: 400.0.11
+<6>[    5.400843] [3:tz_iwlog_thread:  298] SW> 
+<6>[    5.400847] [3:tz_iwlog_thread:  298] SW> icccOperations_v41: Start TA-to-TA communication 
+<6>[    5.403627] [0:    kworker/0:1:  114] [SECLOG C6] [000014.437675] [CM] SSP: SRAM backup
+<6>[    5.403974] [1:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(3)
+<5>[    5.404031] [0:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<6>[    5.404669] [0:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(3)
+<6>[    5.405617] [0:    kworker/0:1:  114] [SECLOG C6] [000014.437675] [CM] SSP: SRAM backup
+<6>[    5.405630] [0:    kworker/0:1:  114] [SECLOG C6] [000014.442712] [CM] SSP: SRAM backup done: 5008us, 1
+<4>[    5.405635] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp backup done
+<4>[    5.405766] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] pm_runtime_put_sync done
+<4>[    5.405769] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] Secure NVM off
+<6>[    5.416214] [0:defex_load_thre:  126] defex_rules_proc: [DEFEX] Late load rules file: /dpolicy_system
+<6>[    5.416742] [0:defex_load_thre:  126] defex_rules_proc: [DEFEX] Read 16086 bytes
+<6>[    5.417170] [0:defex_load_thre:  126] defex_rules_proc: [DEFEX] Rules signature verified successfully
+<6>[    5.417176] [0:defex_load_thre:  126] defex_rules_proc: [DEFEX] Rules structure is OK. Integrity state: 1
+<6>[    5.417181] [0:defex_load_thre:  126] defex_rules_proc: [DEFEX] Secondary rules have been stored
+<6>[    5.424938] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(1)
+<6>[    5.425411] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(1)
+<4>[    5.425838] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] Secure NVM off done
+<4>[    5.425851] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp disable done: count: 0
+<14>[    5.426787] [9:   binder:562_2:  580] servicemanager: Caller(pid=648,uid=1000,sid=u:r:hal_keymint_default:s0) Found android.hardware.security.keymint.IKeyMintDevice/strongbox in device VINTF manifest.
+<14>[    5.428447] [9:   binder:562_2:  580] servicemanager: Caller(pid=648,uid=1000,sid=u:r:hal_keymint_default:s0) Found android.hardware.security.sharedsecret.ISharedSecret/strongbox in device VINTF manifest.
+<6>[    5.445745] [6:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(2)
+<6>[    5.446615] [6:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(2)
+<6>[    5.470337] [0:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    5.470358] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CreateEntryPoint
+<6>[    5.470362] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.470384] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_OpenSessionEntryPoint
+<6>[    5.470388] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_OpenTASession - returnOrigin = 4 
+<6>[    5.470392] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_InvokeCommandEntryPoint
+<6>[    5.470396] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: tz buildinfo: version 4.0.0, build user, teegris 5, chipset s5e9945
+<6>[    5.470400] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: paramTypes: 103, TEE_PARAM_TYPES: 103
+<6>[    5.470404] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Command 1 on type 43 is allowed
+<6>[    5.470407] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_Core_ReadData_TA@#
+<6>[    5.470411] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.470415] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.470419] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: process_cmd_from_ta: ret: 0
+<6>[    5.470422] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CloseSessionEntryPoint
+<6>[    5.470426] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_CloseTASession 
+<6>[    5.470430] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: Iccc_ReadData_TA : ret - (0) 
+<6>[    5.470434] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: Start TA-to-TA communication 
+<6>[    5.470437] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_DestroyEntryPoint
+<5>[    5.472381] [0:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<5>[    5.472386] [0:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: [00000000-0000-0000-0000-0053545354ab] no update required
+<6>[    5.475894] [0:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    5.475899] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CreateEntryPoint
+<6>[    5.475903] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.475907] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_OpenSessionEntryPoint
+<6>[    5.475911] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_OpenTASession - returnOrigin = 4 
+<6>[    5.475915] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_InvokeCommandEntryPoint
+<6>[    5.475919] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: tz buildinfo: version 4.0.0, build user, teegris 5, chipset s5e9945
+<6>[    5.475923] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: paramTypes: 103, TEE_PARAM_TYPES: 103
+<6>[    5.475927] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Command 1 on type 12 is allowed
+<6>[    5.475931] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_Core_ReadData_TA@#
+<6>[    5.475952] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.475956] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.475960] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: process_cmd_from_ta: ret: 0
+<6>[    5.475964] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CloseSessionEntryPoint
+<6>[    5.475968] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_CloseTASession 
+<6>[    5.475972] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: Iccc_ReadData_TA : ret - (0) 
+<6>[    5.475976] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: Start TA-to-TA communication 
+<6>[    5.475980] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_DestroyEntryPoint
+<5>[    5.480157] [0:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<5>[    5.480163] [0:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: [00000000-0000-0000-0000-0053545354ab] no update required
+<6>[    5.483134] [0:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    5.483139] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CreateEntryPoint
+<6>[    5.483143] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.483147] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_OpenSessionEntryPoint
+<6>[    5.483151] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_OpenTASession - returnOrigin = 4 
+<6>[    5.483155] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_InvokeCommandEntryPoint
+<6>[    5.483159] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: tz buildinfo: version 4.0.0, build user, teegris 5, chipset s5e9945
+<6>[    5.483163] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: paramTypes: 103, TEE_PARAM_TYPES: 103
+<6>[    5.483167] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Command 1 on type 12 is allowed
+<6>[    5.483189] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_Core_ReadData_TA@#
+<6>[    5.483193] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.483197] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.483201] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: process_cmd_from_ta: ret: 0
+<6>[    5.483205] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CloseSessionEntryPoint
+<6>[    5.483209] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_CloseTASession 
+<6>[    5.483212] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: Iccc_ReadData_TA : ret - (0) 
+<6>[    5.483216] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: Start TA-to-TA communication 
+<6>[    5.483220] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_DestroyEntryPoint
+<5>[    5.488143] [0:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<5>[    5.488149] [0:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: [00000000-0000-0000-0000-0053545354ab] no update required
+<6>[    5.490514] [3:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    5.490524] [3:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CreateEntryPoint
+<6>[    5.490528] [3:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.490532] [3:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_OpenSessionEntryPoint
+<6>[    5.490536] [3:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_OpenTASession - returnOrigin = 4 
+<6>[    5.490540] [3:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_InvokeCommandEntryPoint
+<6>[    5.490544] [3:tz_iwlog_thread:  298] SW> TZ_ICCC: tz buildinfo: version 4.0.0, build user, teegris 5, chipset s5e9945
+<6>[    5.490548] [3:tz_iwlog_thread:  298] SW> TZ_ICCC: paramTypes: 103, TEE_PARAM_TYPES: 103
+<6>[    5.490552] [3:tz_iwlog_thread:  298] SW> TZ_ICCC: Command 1 on type 43 is allowed
+<6>[    5.490556] [3:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_Core_ReadData_TA@#
+<6>[    5.490559] [3:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.490564] [3:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.490567] [3:tz_iwlog_thread:  298] SW> TZ_ICCC: process_cmd_from_ta: ret: 0
+<6>[    5.490571] [3:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CloseSessionEntryPoint
+<6>[    5.490575] [3:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_CloseTASession 
+<6>[    5.490579] [3:tz_iwlog_thread:  298] SW> icccOperations_v41: Iccc_ReadData_TA : ret - (0) 
+<6>[    5.490582] [3:tz_iwlog_thread:  298] SW> icccOperations_v41: Start TA-to-TA communication 
+<6>[    5.490586] [3:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_DestroyEntryPoint
+<5>[    5.492532] [3:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<5>[    5.492538] [3:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: [00000000-0000-0000-0000-0053545354ab] no update required
+<6>[    5.496132] [0:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    5.496139] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CreateEntryPoint
+<6>[    5.496143] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.496147] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_OpenSessionEntryPoint
+<6>[    5.496151] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_OpenTASession - returnOrigin = 4 
+<6>[    5.496155] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_InvokeCommandEntryPoint
+<6>[    5.496159] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: tz buildinfo: version 4.0.0, build user, teegris 5, chipset s5e9945
+<6>[    5.496163] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: paramTypes: 103, TEE_PARAM_TYPES: 103
+<6>[    5.496167] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Command 1 on type 52 is allowed
+<6>[    5.496171] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_Core_ReadData_TA@#
+<6>[    5.496175] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.496200] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.496204] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: process_cmd_from_ta: ret: 0
+<6>[    5.496208] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CloseSessionEntryPoint
+<6>[    5.496211] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_CloseTASession 
+<6>[    5.496220] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: Iccc_ReadData_TA : ret - (0) 
+<6>[    5.496224] [0:tz_iwlog_thread:  298] SW> icccOperations_v41: Start TA-to-TA communication 
+<6>[    5.496228] [0:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_DestroyEntryPoint
+<5>[    5.500181] [2:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<5>[    5.500190] [2:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: [00000000-0000-0000-0000-0053545354ab] no update required
+<6>[    5.502570] [2:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    5.502576] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CreateEntryPoint
+<6>[    5.502581] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.502585] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_OpenSessionEntryPoint
+<6>[    5.502589] [2:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_OpenTASession - returnOrigin = 4 
+<6>[    5.502593] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_InvokeCommandEntryPoint
+<6>[    5.502597] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: tz buildinfo: version 4.0.0, build user, teegris 5, chipset s5e9945
+<6>[    5.502601] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: paramTypes: 103, TEE_PARAM_TYPES: 103
+<6>[    5.502605] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: Command 1 on type 41 is allowed
+<6>[    5.502609] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_Core_ReadData_TA@#
+<6>[    5.502612] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.502616] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.502620] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: process_cmd_from_ta: ret: 0
+<6>[    5.502623] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CloseSessionEntryPoint
+<6>[    5.502627] [2:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_CloseTASession 
+<6>[    5.502630] [2:tz_iwlog_thread:  298] SW> icccOperations_v41: Iccc_ReadData_TA : ret - (0) 
+<6>[    5.502634] [2:tz_iwlog_thread:  298] SW> icccOperations_v41: Start TA-to-TA communication 
+<6>[    5.502638] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_DestroyEntryPoint
+<5>[    5.504571] [2:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<5>[    5.504577] [2:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: [00000000-0000-0000-0000-0053545354ab] no update required
+<6>[    5.508142] [2:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[    5.508147] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CreateEntryPoint
+<6>[    5.508151] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.508155] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_OpenSessionEntryPoint
+<6>[    5.508159] [2:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_OpenTASession - returnOrigin = 4 
+<6>[    5.508163] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_InvokeCommandEntryPoint
+<6>[    5.508166] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: tz buildinfo: version 4.0.0, build user, teegris 5, chipset s5e9945
+<6>[    5.508170] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: paramTypes: 103, TEE_PARAM_TYPES: 103
+<6>[    5.508174] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: Command 1 on type 52 is allowed
+<6>[    5.508178] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_Core_ReadData_TA@#
+<6>[    5.508181] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.508185] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: Iccc_phys_read: ioctl for TEEGRIS SDK 4.2
+<6>[    5.508189] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: process_cmd_from_ta: ret: 0
+<6>[    5.508193] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_CloseSessionEntryPoint
+<6>[    5.508197] [2:tz_iwlog_thread:  298] SW> icccOperations_v41: TEE_CloseTASession 
+<6>[    5.508200] [2:tz_iwlog_thread:  298] SW> icccOperations_v41: Iccc_ReadData_TA : ret - (0) 
+<6>[    5.508204] [2:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_hw_init_ver_lev:164) ICCC os_version          : 262144
+<6>[    5.508208] [2:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_hw_init_ver_lev:165) ICCC os_patchlevel       : 410
+<6>[    5.508212] [2:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_hw_init_ver_lev:166) ICCC boot_patchlevel     : 2458
+<6>[    5.508216] [2:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_hw_init_ver_lev:167) ICCC vendor_patchlevel   : 2458
+<6>[    5.508220] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (swd_configure:126) Use ICCC for Root Of Trust
+<6>[    5.508224] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508228] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (swd_configure:127) os_version          : 160000
+<6>[    5.508232] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508241] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (swd_configure:128) os_patchlevel       : 202510
+<6>[    5.508245] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508248] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (swd_configure:129) boot_patchlevel     : 20251001
+<6>[    5.508252] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508255] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (swd_configure:130) vendor_patchlevel   : 20251001
+<6>[    5.508259] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508263] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (swd_configure:131) device_locked       : 1
+<6>[    5.508267] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508270] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (swd_configure:132) verified_boot_state : 0
+<6>[    5.508274] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508277] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (km_dump_hexk:44) verified_boot_key[32] : 
+<6>[    5.508281] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508284] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (km_dump_hexk:51) 0b 83 5f 59 20 01 6c c6 fe b1 8f 99 77 1c 1d 31 
+<6>[    5.508289] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508292] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (km_dump_hexk:59) 32 ba 82 50 38 6e ef a5 50 9d 94 47 46 4c 88 d6 
+<6>[    5.508297] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508300] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (km_dump_hexk:44) verified_boot_hash[32] : 
+<6>[    5.508304] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508308] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (km_dump_hexk:51) 7f 3e 71 f4 4a e8 c1 17 c7 ee 20 14 78 93 b1 5b 
+<6>[    5.508312] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508315] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (km_dump_hexk:59) d9 7d 5a be 7c fe 00 fd 65 26 1e ee df 6a 6e 0b 
+<6>[    5.508320] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508323] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (swd_configure:135) warranty_bit        : 0
+<6>[    5.508328] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508331] [2:tz_iwlog_thread:  298] SW> keymint [DBG] (swd_configure:136) trust_boot          : 0
+<6>[    5.508335] [2:tz_iwlog_thread:  298] SW> 
+<6>[    5.508338] [2:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_run_cb:267) swd_configure() returns 0
+<6>[    5.508576] [2:tz_iwlog_thread:  298] SW> TZ_ICCC: TA_DestroyEntryPoint
+<4>[    5.509763] [5:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.509783] [5:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint-service
+<4>[    5.509786] [5:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp enable start: count: 1
+<4>[    5.509790] [5:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] Secure NVM on
+<4>[    5.511413] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] pm_runtime_get_sync done
+<4>[    5.511421] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp restore start
+<4>[    5.516574] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp restore done
+<6>[    5.516574] [0:    kworker/0:1:  114] [SECLOG C7] [000014.546925] [CM] SSP: SRAM restore init
+<6>[    5.516594] [0:    kworker/0:1:  114] [SECLOG C7] [000014.546936] [CM] SSP: set sysreg for addr, len, and flag
+<6>[    5.516610] [0:    kworker/0:1:  114] [SECLOG C7] [000014.546939] [CM] SSP: set PMU to release reset of core
+<6>[    5.516626] [0:    kworker/0:1:  114] [SECLOG C7] [000014.546941] [CM] SSP: SRAM restore init done: 1
+<6>[    5.516640] [0:    kworker/0:1:  114] [SECLOG C7] [000014.550943] [CM] SSP: SRAM restore check
+<6>[    5.516652] [0:    kworker/0:1:  114] [SECLOG C7] [000014.551945] [CM] SSP: SRAM restore done: 5004us, 1
+<4>[    5.530582] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] Secure NVM on
+<4>[    5.530596] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp enable done: count: 1
+<6>[    5.530930] [0:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_run_cb:267) swd_get_shared_secret_parameter() returns 0
+<4>[    5.530953] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.530970] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint-service
+<4>[    5.530973] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp disable start: count: 0
+<4>[    5.530974] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp backup start
+<4>[    5.536125] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp backup done
+<6>[    5.536125] [0:    kworker/0:1:  114] [SECLOG C7] [000014.566177] [CM] SSP: SRAM backup
+<6>[    5.536138] [0:    kworker/0:1:  114] [SECLOG C7] [000014.571194] [CM] SSP: SRAM backup done: 5004us, 2
+<4>[    5.536254] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] pm_runtime_put_sync done
+<4>[    5.536257] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] Secure NVM off
+<4>[    5.556944] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] Secure NVM off done
+<4>[    5.556958] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp disable done: count: 0
+<4>[    5.557173] [7:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.557190] [7:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint@1.0_strongbox-service
+<4>[    5.557193] [7:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp enable start: count: 1
+<4>[    5.557195] [7:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] Secure NVM on
+<4>[    5.558800] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] pm_runtime_get_sync done
+<4>[    5.558809] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp restore start
+<6>[    5.563947] [0:    kworker/0:1:  114] [SECLOG C6] [000014.593584] [CM] SSP: SRAM restore init
+<4>[    5.563960] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp restore done
+<6>[    5.563962] [0:    kworker/0:1:  114] [SECLOG C6] [000014.593596] [CM] SSP: set sysreg for addr, len, and flag
+<6>[    5.563980] [0:    kworker/0:1:  114] [SECLOG C6] [000014.593598] [CM] SSP: set PMU to release reset of core
+<6>[    5.563996] [0:    kworker/0:1:  114] [SECLOG C6] [000014.593601] [CM] SSP: SRAM restore init done: 2
+<6>[    5.564010] [0:    kworker/0:1:  114] [SECLOG C6] [000014.597603] [CM] SSP: SRAM restore check
+<6>[    5.564022] [0:    kworker/0:1:  114] [SECLOG C6] [000014.598606] [CM] SSP: SRAM restore done: 5004us, 2
+<4>[    5.577969] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] Secure NVM on
+<4>[    5.577983] [4:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp enable done: count: 1
+<6>[    5.594549] [2:tz_iwlog_thread:  298] SW> [SSP_PX] TA_InvokeCommandEntryPoint: cmd(1)
+<6>[    5.594559] [2:tz_iwlog_thread:  298] SW> [SSP_PX] ssp_proxy_handler
+<6>[    5.594563] [2:tz_iwlog_thread:  298] SW> [SSP_PX] ssp_proxy_get_hmac_sharing_parameters()
+<6>[    5.594737] [3:tz_iwlog_thread:  298] SW> [SSP_PX] success ipc cmd:0x1. ret(0)
+<4>[    5.594874] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.594892] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint@1.0_strongbox-service
+<4>[    5.594895] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp disable start: count: 0
+<4>[    5.594897] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp backup start
+<6>[    5.600028] [0:    kworker/0:1:  114] [SECLOG C5] [000014.629111] [CM] SSP: SRAM backup
+<4>[    5.600055] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp backup done
+<6>[    5.600050] [0:    kworker/0:1:  114] [SECLOG C5] [000014.634127] [CM] SSP: SRAM backup done: 5002us, 3
+<4>[    5.600218] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] pm_runtime_put_sync done
+<4>[    5.600222] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] Secure NVM off
+<4>[    5.620293] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] Secure NVM off done
+<4>[    5.620301] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp disable done: count: 0
+<4>[    5.620629] [5:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.620654] [5:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint-service
+<4>[    5.620657] [5:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp enable start: count: 1
+<4>[    5.620661] [5:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] Secure NVM on
+<14>[    5.622580] [9:   binder:562_2:  580] servicemanager: Caller(pid=646,uid=1017,sid=u:r:keystore:s0) Found android.system.keystore2.IKeystoreService/default in framework VINTF manifest.
+<4>[    5.623024] [4:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] pm_runtime_get_sync done
+<4>[    5.623036] [4:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp restore start
+<6>[    5.628193] [0:    kworker/0:1:  114] [SECLOG C4] [000014.656819] [CM] SSP: SRAM restore init
+<4>[    5.628206] [4:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp restore done
+<6>[    5.628224] [0:    kworker/0:1:  114] [SECLOG C4] [000014.656842] [CM] SSP: set sysreg for addr, len, and flag
+<6>[    5.628246] [0:    kworker/0:1:  114] [SECLOG C4] [000014.656845] [CM] SSP: set PMU to release reset of core
+<6>[    5.628266] [0:    kworker/0:1:  114] [SECLOG C4] [000014.656848] [CM] SSP: SRAM restore init done: 3
+<6>[    5.628284] [0:    kworker/0:1:  114] [SECLOG C4] [000014.660851] [CM] SSP: SRAM restore check
+<6>[    5.628298] [0:    kworker/0:1:  114] [SECLOG C4] [000014.661854] [CM] SSP: SRAM restore done: 5005us, 3
+<6>[    5.632910] [3:tz_iwlog_thread:  298] SW> HDCP:TA_DestroyEntryPoint:342 TA_DestroyEntryPoint
+<4>[    5.642211] [4:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] Secure NVM on
+<4>[    5.642234] [4:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp enable done: count: 1
+<6>[    5.644200] [3:tz_iwlog_thread:  298] SW> [CM] DRV: driver open success
+<6>[    5.644211] [3:tz_iwlog_thread:  298] SW> [CM] DRV: uuid:  0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x4b 0x45 0x59 0x4d 0x53 0x54
+<6>[    5.644215] [3:tz_iwlog_thread:  298] SW> [CM] TA: driver open: success
+<6>[    5.644399] [3:tz_iwlog_thread:  298] SW> [CM] DRV: driver close success
+<6>[    5.644404] [3:tz_iwlog_thread:  298] SW> [CM] TA: driver close: success
+<6>[    5.644408] [3:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_run_cb:267) swd_compute_shared_hmac() returns 0
+<4>[    5.644591] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.644624] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint-service
+<4>[    5.644626] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp disable start: count: 0
+<4>[    5.644628] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp backup start
+<6>[    5.649761] [0:    kworker/0:1:  114] [SECLOG C7] [000014.678080] [CM] SSP: SRAM backup
+<6>[    5.649778] [0:    kworker/0:1:  114] [SECLOG C7] [000014.683096] [CM] SSP: SRAM backup done: 5006us, 4
+<4>[    5.651346] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp backup done
+<4>[    5.651480] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] pm_runtime_put_sync done
+<4>[    5.651482] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] Secure NVM off
+<4>[    5.671784] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] Secure NVM off done
+<4>[    5.671922] [7:android.hardwar:  647] [EXYNOS][CMSSP][ INFO] ssp disable done: count: 0
+<4>[    5.672452] [7:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.672474] [7:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint@1.0_strongbox-service
+<4>[    5.672476] [7:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp enable start: count: 1
+<4>[    5.672479] [7:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] Secure NVM on
+<4>[    5.674262] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] pm_runtime_get_sync done
+<4>[    5.674269] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp restore start
+<6>[    5.679418] [0:    kworker/0:1:  114] [SECLOG C6] [000014.707264] [CM] SSP: SRAM restore init
+<6>[    5.679438] [0:    kworker/0:1:  114] [SECLOG C6] [000014.707277] [CM] SSP: set sysreg for addr, len, and flag
+<4>[    5.679453] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp restore done
+<6>[    5.679458] [0:    kworker/0:1:  114] [SECLOG C6] [000014.707280] [CM] SSP: set PMU to release reset of core
+<6>[    5.679475] [0:    kworker/0:1:  114] [SECLOG C6] [000014.707282] [CM] SSP: SRAM restore init done: 4
+<6>[    5.679490] [0:    kworker/0:1:  114] [SECLOG C6] [000014.711285] [CM] SSP: SRAM restore check
+<6>[    5.679503] [0:    kworker/0:1:  114] [SECLOG C6] [000014.712289] [CM] SSP: SRAM restore done: 5005us, 4
+<6>[    5.682149] [3:    kworker/3:1:  142] binder: binder_deferred_func start [1, 7544333, 0, 809528, 0, 0, 2073417972, 0, 2072921450]
+<6>[    5.682180] [3:    kworker/3:1:  142] binder: binder_deferred_func end(count:2) [1, 7575974, 0, 809528, 0, 0, 2073417972, 0, 2072921450]
+<4>[    5.693459] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] Secure NVM on
+<4>[    5.693473] [6:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp enable done: count: 1
+<6>[    5.704122] [3:tz_iwlog_thread:  298] SW> [SSP_PX] TA_InvokeCommandEntryPoint: cmd(2)
+<6>[    5.704131] [3:tz_iwlog_thread:  298] SW> [SSP_PX] ssp_proxy_handler
+<6>[    5.704136] [3:tz_iwlog_thread:  298] SW> [SSP_PX] ssp_proxy_compute_shared_hmac()
+<6>[    5.704319] [1:tz_iwlog_thread:  298] SW> [SSP_PX] success ipc cmd:0x2. ret(0)
+<4>[    5.704349] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] driver open is done
+<4>[    5.704364] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] requested by /vendor/bin/hw/android.hardware.security.keymint@1.0_strongbox-service
+<4>[    5.704367] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp disable start: count: 0
+<4>[    5.704368] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp backup start
+<4>[    5.709510] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp backup done
+<4>[    5.709655] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] pm_runtime_put_sync done
+<4>[    5.709657] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] Secure NVM off
+<6>[    5.709657] [0:    kworker/0:1:  114] [SECLOG C5] [000014.736895] [CM] SSP: SRAM backup
+<6>[    5.709670] [0:    kworker/0:1:  114] [SECLOG C5] [000014.741915] [CM] SSP: SRAM backup done: 5007us, 5
+<14>[    5.719487] [3:           init:    1] resize.f2fs: Info: Fail-Safe resize mode on
+<14>[    5.719487] [3:           init:    1] 
+<14>[    5.719531] [3:           init:    1] resize.f2fs: 	Info: can't find /sys, assuming normal block device
+<14>[    5.719531] [3:           init:    1] 
+<14>[    5.719541] [3:           init:    1] resize.f2fs: Info: not exist /proc/version!
+<14>[    5.719541] [3:           init:    1] 
+<14>[    5.719549] [3:           init:    1] resize.f2fs: Info: MKFS version
+<14>[    5.719549] [3:           init:    1] 
+<14>[    5.719582] [3:           init:    1] resize.f2fs:   "6.8.0-52-generic"
+<14>[    5.719582] [3:           init:    1] 
+<14>[    5.719591] [3:           init:    1] resize.f2fs: Info: FSCK version
+<14>[    5.719591] [3:           init:    1] 
+<14>[    5.719599] [3:           init:    1] resize.f2fs:   from "6.8.0-52-generic"
+<14>[    5.719599] [3:           init:    1] 
+<14>[    5.719607] [3:           init:    1] resize.f2fs:     to "6.1.138-android14-11"
+<14>[    5.719607] [3:           init:    1] 
+<14>[    5.719616] [3:           init:    1] resize.f2fs: Info: superblock features = 3499 : encrypt extra_attr project_quota quota verity casefold compression
+<14>[    5.719616] [3:           init:    1] 
+<14>[    5.719625] [3:           init:    1] resize.f2fs: Info: superblock encrypt level = 0, salt = 00000000000000000000000000000000
+<14>[    5.719625] [3:           init:    1] 
+<14>[    5.719634] [3:           init:    1] resize.f2fs: [update_superblock: 933] Info: Done to update superblock
+<14>[    5.719634] [3:           init:    1] 
+<14>[    5.719643] [3:           init:    1] resize.f2fs: Info: Segments per section = 1
+<14>[    5.719643] [3:           init:    1] 
+<14>[    5.719651] [3:           init:    1] resize.f2fs: Info: Sections per zone = 1
+<14>[    5.719651] [3:           init:    1] 
+<14>[    5.719659] [3:           init:    1] resize.f2fs: Info: total FS sectors = 4194304 (16384 MB)
+<14>[    5.719659] [3:           init:    1] 
+<14>[    5.719667] [3:           init:    1] resize.f2fs: Info: CKPT version = 4321
+<14>[    5.719667] [3:           init:    1] 
+<14>[    5.719676] [3:           init:    1] resize.f2fs: [FIX] (move_one_curseg_info:3228)  --> Move curseg[0] alloc_type:LFS 446 -> 122 after 2b600
+<14>[    5.719676] [3:           init:    1] 
+<14>[    5.719684] [3:           init:    1] resize.f2fs: 
+<14>[    5.719684] [3:           init:    1] 
+<14>[    5.719693] [3:           init:    1] resize.f2fs: [FIX] (move_one_curseg_info:3228)  --> Move curseg[1] alloc_type:LFS 1191 -> 123 after 2b600
+<14>[    5.719693] [3:           init:    1] 
+<14>[    5.719701] [3:           init:    1] resize.f2fs: 
+<14>[    5.719701] [3:           init:    1] 
+<14>[    5.719710] [3:           init:    1] resize.f2fs: [FIX] (move_one_curseg_info:3228)  --> Move curseg[2] alloc_type:LFS 1192 -> 124 after 2b600
+<14>[    5.719710] [3:           init:    1] 
+<14>[    5.719718] [3:           init:    1] resize.f2fs: 
+<14>[    5.719718] [3:           init:    1] 
+<14>[    5.719727] [3:           init:    1] resize.f2fs: [FIX] (move_one_curseg_info:3228)  --> Move curseg[3] alloc_type:LFS 447 -> 125 after 2b600
+<14>[    5.719727] [3:           init:    1] 
+<14>[    5.719735] [3:           init:    1] resize.f2fs: 
+<14>[    5.719735] [3:           init:    1] 
+<14>[    5.719744] [3:           init:    1] resize.f2fs: [FIX] (move_one_curseg_info:3228)  --> Move curseg[4] alloc_type:LFS b22 -> 126 after 2b600
+<14>[    5.719744] [3:           init:    1] 
+<14>[    5.719752] [3:           init:    1] resize.f2fs: 
+<14>[    5.719752] [3:           init:    1] 
+<14>[    5.719760] [3:           init:    1] resize.f2fs: [FIX] (move_one_curseg_info:3228)  --> Move curseg[5] alloc_type:LFS 443 -> 127 after 2b600
+<14>[    5.719760] [3:           init:    1] 
+<14>[    5.719768] [3:           init:    1] resize.f2fs: 
+<14>[    5.719768] [3:           init:    1] 
+<14>[    5.719776] [3:           init:    1] resize.f2fs: Info: Write valid nat_bits in checkpoint
+<14>[    5.719776] [3:           init:    1] 
+<14>[    5.719790] [3:           init:    1] resize.f2fs: Info: write_checkpoint() cur_cp:1
+<14>[    5.719790] [3:           init:    1] 
+<14>[    5.719798] [3:           init:    1] resize.f2fs: Try to do defragement: Done
+<14>[    5.719798] [3:           init:    1] 
+<14>[    5.719806] [3:           init:    1] resize.f2fs: [migrate_ssa_safe: 188] Info: Done to migrate SSA blocks: sum_blkaddr = 0x5200 -> 0xf600
+<14>[    5.719806] [3:           init:    1] 
+<14>[    5.719815] [3:           init:    1] resize.f2fs: [migrate_nat: 327] Info: Done to migrate NAT blocks: nat_blkaddr = 0xa00 -> 0x1a00
+<14>[    5.719815] [3:           init:    1] 
+<14>[    5.719824] [3:           init:    1] resize.f2fs: [migrate_sit: 387] Info: Done to restore new SIT blocks: 0x600
+<14>[    5.719824] [3:           init:    1] 
+<14>[    5.719832] [3:           init:    1] resize.f2fs: [rebuild_checkpoint: 455] Info: Overprovision ratio = 0.300%
+<14>[    5.719832] [3:           init:    1] 
+<14>[    5.719841] [3:           init:    1] resize.f2fs: [rebuild_checkpoint: 458] Info: Overprovision segments = 348 (GC reserved = 340)
+<14>[    5.719841] [3:           init:    1] 
+<14>[    5.719849] [3:           init:    1] resize.f2fs: Info: Write valid nat_bits in checkpoint
+<14>[    5.719849] [3:           init:    1] 
+<14>[    5.719858] [3:           init:    1] resize.f2fs: [rebuild_checkpoint: 582] Info: Done to rebuild checkpoint blocks
+<14>[    5.719858] [3:           init:    1] 
+<14>[    5.719866] [3:           init:    1] resize.f2fs: [update_superblock: 933] Info: Done to update superblock
+<14>[    5.719866] [3:           init:    1] 
+<14>[    5.719876] [3:           init:    1] resize.f2fs: Resize Info: /dev/block/by-name/userdata 58734592 blocks, 18 files, 1730/4193280 nodes, 1740351/58378752 blocks
+<14>[    5.719876] [3:           init:    1] 
+<14>[    5.719885] [3:           init:    1] resize.f2fs: 
+<14>[    5.719885] [3:           init:    1] 
+<14>[    5.719892] [3:           init:    1] resize.f2fs: Done: 0.505000 secs
+<14>[    5.719892] [3:           init:    1] 
+<14>[    5.720059] [3:           init:    1] init: !@postrecovery [E] resize_fs
+<14>[    5.721342] [3:           init:    1] init: [libfs_mgr] Running /system/bin/fsck.f2fs -a -c 10000 --debug-cache /dev/block/sda36
+<4>[    5.729720] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] Secure NVM off done
+<4>[    5.729728] [5:android.hardwar:  648] [EXYNOS][CMSSP][ INFO] ssp disable done: count: 0
+<14>[    5.738255] [3:           init:    1] fsck.f2fs: Info: Automatic fix mode enabled.
+<5>[    5.739376] [8:        kauditd:   76] audit: type=1400 audit(1672574404.796:12): avc:  denied  { search } for  pid=668 comm="fsck.f2fs" name="host0" dev="sysfs" ino=96997 scontext=u:r:fsck:s0 tcontext=u:object_r:sysfs_scsi_host:s0 tclass=dir permissive=0
+<14>[    5.739428] [3:           init:    1] fsck.f2fs: 	Info: can't find /sys, assuming normal block device
+<14>[    5.739449] [3:           init:    1] fsck.f2fs: Info: not exist /proc/version!
+<14>[    5.739497] [3:           init:    1] fsck.f2fs: Running fsck.f2fs on /dev/block/by-name/userdata
+<14>[    5.741373] [3:           init:    1] fsck.f2fs: Info: MKFS version
+<14>[    5.741385] [3:           init:    1] fsck.f2fs:   "6.8.0-52-generic"
+<14>[    5.741393] [3:           init:    1] fsck.f2fs: Info: FSCK version
+<14>[    5.741401] [3:           init:    1] fsck.f2fs:   from "6.8.0-52-generic"
+<14>[    5.741409] [3:           init:    1] fsck.f2fs:     to "6.1.138-android14-11"
+<14>[    5.741417] [3:           init:    1] fsck.f2fs: Info: superblock features = 3499 : encrypt extra_attr project_quota quota verity casefold compression
+<14>[    5.741426] [3:           init:    1] fsck.f2fs: Info: superblock encrypt level = 0, salt = 00000000000000000000000000000000
+<14>[    5.741434] [3:           init:    1] fsck.f2fs: Info: Segments per section = 1
+<14>[    5.741442] [3:           init:    1] fsck.f2fs: Info: Sections per zone = 1
+<14>[    5.741450] [3:           init:    1] fsck.f2fs: Info: total FS sectors = 58734592 (229432 MB)
+<14>[    5.741592] [3:           init:    1] fsck.f2fs: 	Invalid CP CRC offset: 0
+<14>[    5.742254] [3:           init:    1] fsck.f2fs: Info: CKPT version = 4322
+<14>[    5.742265] [3:           init:    1] fsck.f2fs: Info: version timestamp cur: 0, prev: 0
+<14>[    5.742273] [3:           init:    1] fsck.f2fs: 
+<14>[    5.742281] [3:           init:    1] fsck.f2fs:  pwrite fail.(1) offset is 0
+<14>[    5.742290] [3:           init:    1] fsck.f2fs: [ASSERT] (update_superblock: 926) ret >= 0
+<14>[    5.742298] [3:           init:    1] fsck.f2fs: 
+<14>[    5.742306] [3:           init:    1] fsck.f2fs: c, u, RA, CH, CM, Repl=
+<14>[    5.742314] [3:           init:    1] fsck.f2fs: 10000 4 4 0 4 0
+<14>[    5.742382] [3:           init:    1] fsck.f2fs: fsck.f2fs terminated by exit(255)
+<14>[    5.742382] [3:           init:    1] 
+<14>[    5.742503] [3:           init:    1] init: [libfs_mgr] /system/bin/fsck.f2fs returned status 0xff00
+<11>[    5.742940] [1:           init:  423] init: Unable to set property 'ro.boottime.init.fsck.data' from uid:0 gid:0 pid:1: Read-only property was already set
+<11>[    5.743332] [3:           init:  423] init: Unable to set property 'ro.boottime.init.fsck.data' from uid:0 gid:0 pid:1: Read-only property was already set
+<11>[    5.743642] [2:           init:  423] init: Unable to set property 'ro.boottime.init.fsck.data' from uid:0 gid:0 pid:1: Read-only property was already set
+<6>[    5.746350] [8:           init:    1] f2fs_fill_super: +++
+<6>[    5.746567] [8:           init:    1] F2FS-fs (sda36): Using encoding defined by superblock: utf8-12.1.0 with flags 0x0
+<4>[    5.746716] [8:           init:    1] F2FS-fs (sda36): invalid crc_offset: 0
+<3>[    5.746719] [8:           init:    1] As F2FS-fs error, printing data in hex
+<3>[    5.746721] [8:           init:    1]  [partition info] s_id : sda36, start sector# : 29894656
+<3>[    5.746723] [8:           init:    1]  dump block# : 512, start offset(byte) : 0
+<3>[    5.746725] [8:           init:    1]  length(byte) : 4096, data_to_dump 0x000000008402688e
+<3>[    5.746728] [8:           init:    1] -------------------------------------------------
+<3>[    5.746730] [8:           init:    1] 0x0000 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746732] [8:           init:    1] 0x0010 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746735] [8:           init:    1] 0x0020 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746737] [8:           init:    1] 0x0030 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746739] [8:           init:    1] 0x0040 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746741] [8:           init:    1] 0x0050 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746743] [8:           init:    1] 0x0060 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746745] [8:           init:    1] 0x0070 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746747] [8:           init:    1] 0x0080 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746749] [8:           init:    1] 0x0090 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746750] [8:           init:    1] 0x00a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746752] [8:           init:    1] 0x00b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746755] [8:           init:    1] 0x00c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746757] [8:           init:    1] 0x00d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746759] [8:           init:    1] 0x00e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746760] [8:           init:    1] 0x00f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746762] [8:           init:    1] 0x0100 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746764] [8:           init:    1] 0x0110 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746766] [8:           init:    1] 0x0120 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746768] [8:           init:    1] 0x0130 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746770] [8:           init:    1] 0x0140 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746772] [8:           init:    1] 0x0150 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746774] [8:           init:    1] 0x0160 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746776] [8:           init:    1] 0x0170 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746778] [8:           init:    1] 0x0180 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746779] [8:           init:    1] 0x0190 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746781] [8:           init:    1] 0x01a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746783] [8:           init:    1] 0x01b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746785] [8:           init:    1] 0x01c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746787] [8:           init:    1] 0x01d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746789] [8:           init:    1] 0x01e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746791] [8:           init:    1] 0x01f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746793] [8:           init:    1] 0x0200 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746795] [8:           init:    1] 0x0210 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746796] [8:           init:    1] 0x0220 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746798] [8:           init:    1] 0x0230 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746800] [8:           init:    1] 0x0240 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746802] [8:           init:    1] 0x0250 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746804] [8:           init:    1] 0x0260 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746806] [8:           init:    1] 0x0270 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746808] [8:           init:    1] 0x0280 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746810] [8:           init:    1] 0x0290 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746811] [8:           init:    1] 0x02a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746813] [8:           init:    1] 0x02b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746815] [8:           init:    1] 0x02c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746817] [8:           init:    1] 0x02d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746819] [8:           init:    1] 0x02e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746821] [8:           init:    1] 0x02f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746823] [8:           init:    1] 0x0300 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746825] [8:           init:    1] 0x0310 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746826] [8:           init:    1] 0x0320 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746828] [8:           init:    1] 0x0330 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746830] [8:           init:    1] 0x0340 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746832] [8:           init:    1] 0x0350 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746834] [8:           init:    1] 0x0360 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746836] [8:           init:    1] 0x0370 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746838] [8:           init:    1] 0x0380 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746840] [8:           init:    1] 0x0390 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746842] [8:           init:    1] 0x03a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746844] [8:           init:    1] 0x03b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746846] [8:           init:    1] 0x03c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746847] [8:           init:    1] 0x03d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746849] [8:           init:    1] 0x03e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746851] [8:           init:    1] 0x03f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746853] [8:           init:    1] 0x0400 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746855] [8:           init:    1] 0x0410 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746857] [8:           init:    1] 0x0420 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746859] [8:           init:    1] 0x0430 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746861] [8:           init:    1] 0x0440 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746863] [8:           init:    1] 0x0450 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746864] [8:           init:    1] 0x0460 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746866] [8:           init:    1] 0x0470 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746868] [8:           init:    1] 0x0480 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746870] [8:           init:    1] 0x0490 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746872] [8:           init:    1] 0x04a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746874] [8:           init:    1] 0x04b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746876] [8:           init:    1] 0x04c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746878] [8:           init:    1] 0x04d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746879] [8:           init:    1] 0x04e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746881] [8:           init:    1] 0x04f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746883] [8:           init:    1] 0x0500 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746885] [8:           init:    1] 0x0510 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746887] [8:           init:    1] 0x0520 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746889] [8:           init:    1] 0x0530 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746891] [8:           init:    1] 0x0540 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746893] [8:           init:    1] 0x0550 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746894] [8:           init:    1] 0x0560 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746896] [8:           init:    1] 0x0570 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746898] [8:           init:    1] 0x0580 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746900] [8:           init:    1] 0x0590 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746902] [8:           init:    1] 0x05a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746904] [8:           init:    1] 0x05b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746906] [8:           init:    1] 0x05c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746908] [8:           init:    1] 0x05d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746910] [8:           init:    1] 0x05e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746911] [8:           init:    1] 0x05f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746913] [8:           init:    1] 0x0600 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746915] [8:           init:    1] 0x0610 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746917] [8:           init:    1] 0x0620 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746919] [8:           init:    1] 0x0630 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746921] [8:           init:    1] 0x0640 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746923] [8:           init:    1] 0x0650 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746925] [8:           init:    1] 0x0660 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746927] [8:           init:    1] 0x0670 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746929] [8:           init:    1] 0x0680 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746931] [8:           init:    1] 0x0690 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746932] [8:           init:    1] 0x06a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746934] [8:           init:    1] 0x06b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746936] [8:           init:    1] 0x06c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746938] [8:           init:    1] 0x06d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746940] [8:           init:    1] 0x06e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746942] [8:           init:    1] 0x06f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746944] [8:           init:    1] 0x0700 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746946] [8:           init:    1] 0x0710 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746948] [8:           init:    1] 0x0720 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746950] [8:           init:    1] 0x0730 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746952] [8:           init:    1] 0x0740 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746954] [8:           init:    1] 0x0750 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746955] [8:           init:    1] 0x0760 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746957] [8:           init:    1] 0x0770 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746959] [8:           init:    1] 0x0780 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746961] [8:           init:    1] 0x0790 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746963] [8:           init:    1] 0x07a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746965] [8:           init:    1] 0x07b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746967] [8:           init:    1] 0x07c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746969] [8:           init:    1] 0x07d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746971] [8:           init:    1] 0x07e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746973] [8:           init:    1] 0x07f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746974] [8:           init:    1] 0x0800 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746976] [8:           init:    1] 0x0810 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746978] [8:           init:    1] 0x0820 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746980] [8:           init:    1] 0x0830 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746982] [8:           init:    1] 0x0840 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746984] [8:           init:    1] 0x0850 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746986] [8:           init:    1] 0x0860 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746987] [8:           init:    1] 0x0870 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746989] [8:           init:    1] 0x0880 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746991] [8:           init:    1] 0x0890 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746993] [8:           init:    1] 0x08a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746995] [8:           init:    1] 0x08b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746997] [8:           init:    1] 0x08c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.746999] [8:           init:    1] 0x08d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747001] [8:           init:    1] 0x08e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747002] [8:           init:    1] 0x08f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747004] [8:           init:    1] 0x0900 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747006] [8:           init:    1] 0x0910 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747008] [8:           init:    1] 0x0920 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747010] [8:           init:    1] 0x0930 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747012] [8:           init:    1] 0x0940 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747014] [8:           init:    1] 0x0950 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747016] [8:           init:    1] 0x0960 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747018] [8:           init:    1] 0x0970 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747020] [8:           init:    1] 0x0980 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747022] [8:           init:    1] 0x0990 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747024] [8:           init:    1] 0x09a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747026] [8:           init:    1] 0x09b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747028] [8:           init:    1] 0x09c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747029] [8:           init:    1] 0x09d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747031] [8:           init:    1] 0x09e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747033] [8:           init:    1] 0x09f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747035] [8:           init:    1] 0x0a00 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747037] [8:           init:    1] 0x0a10 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747039] [8:           init:    1] 0x0a20 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747041] [8:           init:    1] 0x0a30 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747043] [8:           init:    1] 0x0a40 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747045] [8:           init:    1] 0x0a50 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747046] [8:           init:    1] 0x0a60 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747048] [8:           init:    1] 0x0a70 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747050] [8:           init:    1] 0x0a80 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747052] [8:           init:    1] 0x0a90 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747054] [8:           init:    1] 0x0aa0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747056] [8:           init:    1] 0x0ab0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747058] [8:           init:    1] 0x0ac0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747060] [8:           init:    1] 0x0ad0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747062] [8:           init:    1] 0x0ae0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747063] [8:           init:    1] 0x0af0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747065] [8:           init:    1] 0x0b00 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747067] [8:           init:    1] 0x0b10 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747069] [8:           init:    1] 0x0b20 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747071] [8:           init:    1] 0x0b30 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747073] [8:           init:    1] 0x0b40 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747075] [8:           init:    1] 0x0b50 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747077] [8:           init:    1] 0x0b60 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747078] [8:           init:    1] 0x0b70 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747080] [8:           init:    1] 0x0b80 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747082] [8:           init:    1] 0x0b90 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747084] [8:           init:    1] 0x0ba0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747086] [8:           init:    1] 0x0bb0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747088] [8:           init:    1] 0x0bc0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747090] [8:           init:    1] 0x0bd0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747092] [8:           init:    1] 0x0be0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747094] [8:           init:    1] 0x0bf0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747096] [8:           init:    1] 0x0c00 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747097] [8:           init:    1] 0x0c10 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747099] [8:           init:    1] 0x0c20 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747101] [8:           init:    1] 0x0c30 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747103] [8:           init:    1] 0x0c40 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747105] [8:           init:    1] 0x0c50 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747107] [8:           init:    1] 0x0c60 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747109] [8:           init:    1] 0x0c70 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747111] [8:           init:    1] 0x0c80 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747113] [8:           init:    1] 0x0c90 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747114] [8:           init:    1] 0x0ca0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747116] [8:           init:    1] 0x0cb0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747118] [8:           init:    1] 0x0cc0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747120] [8:           init:    1] 0x0cd0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747122] [8:           init:    1] 0x0ce0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747124] [8:           init:    1] 0x0cf0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747126] [8:           init:    1] 0x0d00 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747128] [8:           init:    1] 0x0d10 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747130] [8:           init:    1] 0x0d20 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747132] [8:           init:    1] 0x0d30 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747134] [8:           init:    1] 0x0d40 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747135] [8:           init:    1] 0x0d50 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747137] [8:           init:    1] 0x0d60 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747139] [8:           init:    1] 0x0d70 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747141] [8:           init:    1] 0x0d80 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747143] [8:           init:    1] 0x0d90 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747145] [8:           init:    1] 0x0da0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747147] [8:           init:    1] 0x0db0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747149] [8:           init:    1] 0x0dc0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747151] [8:           init:    1] 0x0dd0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747153] [8:           init:    1] 0x0de0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747154] [8:           init:    1] 0x0df0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747156] [8:           init:    1] 0x0e00 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747158] [8:           init:    1] 0x0e10 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747160] [8:           init:    1] 0x0e20 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747162] [8:           init:    1] 0x0e30 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747164] [8:           init:    1] 0x0e40 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747166] [8:           init:    1] 0x0e50 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747168] [8:           init:    1] 0x0e60 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747169] [8:           init:    1] 0x0e70 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747171] [8:           init:    1] 0x0e80 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747173] [8:           init:    1] 0x0e90 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747175] [8:           init:    1] 0x0ea0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747177] [8:           init:    1] 0x0eb0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747179] [8:           init:    1] 0x0ec0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747181] [8:           init:    1] 0x0ed0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747183] [8:           init:    1] 0x0ee0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747185] [8:           init:    1] 0x0ef0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747187] [8:           init:    1] 0x0f00 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747189] [8:           init:    1] 0x0f10 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747191] [8:           init:    1] 0x0f20 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747193] [8:           init:    1] 0x0f30 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747195] [8:           init:    1] 0x0f40 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747197] [8:           init:    1] 0x0f50 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747198] [8:           init:    1] 0x0f60 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747200] [8:           init:    1] 0x0f70 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747202] [8:           init:    1] 0x0f80 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747204] [8:           init:    1] 0x0f90 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747206] [8:           init:    1] 0x0fa0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747208] [8:           init:    1] 0x0fb0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747210] [8:           init:    1] 0x0fc0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747212] [8:           init:    1] 0x0fd0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747214] [8:           init:    1] 0x0fe0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747216] [8:           init:    1] 0x0ff0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[    5.747217] [8:           init:    1] -------------------------------------------------
+<5>[    5.778283] [4:           init:    1] F2FS-fs (sda36): Found nat_bits in checkpoint
+<6>[    5.826793] [7:           init:    1] F2FS-fs (sda36): write access unavailable, skipping recovery
+<5>[    5.826801] [7:           init:    1] F2FS-fs (sda36): Mounted with checkpoint version = 4322Opts: discard,usrquota,grpquota,fsync_mode=nobarrier,reserve_root=32768,resgid=5678,inlinecrypt
+<6>[    5.826805] [7:           init:    1] New pool created id:20
+<14>[    5.827016] [7:           init:    1] init: [libfs_mgr] __mount(source=/dev/block/by-name/userdata,target=/data,type=f2fs)=0: Success
+<14>[    5.827030] [7:           init:    1] init: [libfs_mgr] __mount return 0(source=userdata,target=/data,type=f2fs,flags=407,options=discard,usrquota,grpquota,fsync_mode=nobarrier,reserve_root=32768,resgid=5678,inlinecrypt): Success
+<11>[    5.827221] [7:           init:  423] init: Unable to set property 'ro.boottime.init.mount.data' from uid:0 gid:0 pid:1: Read-only property was already set
+<11>[    5.827339] [7:           init:  423] init: Unable to set property 'ro.boottime.init.mount.data' from uid:0 gid:0 pid:1: Read-only property was already set
+<11>[    5.827419] [7:           init:  423] init: Unable to set property 'ro.boottime.init.mount.data' from uid:0 gid:0 pid:1: Read-only property was already set
+<14>[    5.827476] [7:           init:    1] init: !@postrecovery [S] VERIFY_FS_1
+<14>[    5.827492] [7:           init:    1] init: !@postrecovery [E] VERIFY_FS_1
+<14>[    5.827495] [7:           init:    1] init: !@postrecovery [S] VERIFY_FS_2 
+<14>[    5.835110] [7:           init:    1] init: !@postrecovery [E] VERIFY_FS_2
+ 

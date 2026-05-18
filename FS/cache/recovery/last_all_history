@@ -1,0 +1,42 @@
++ [PE | 2025/12/06 23:00:51 | S921BXXSACYJ7] [17]
+--update_package=@/cache/recovery/block.map
+--locale=pt-BR
+--carry_out=open_fota
+--update_org_package=/data/fota/update.zip
+RP | OFFSRC: - / ONSRC: ACOKB / RSTSTAT: SWRESET [17]
+reboot_reason=UNKNOWN
++ [gi | 2025/12/28 23:42:47 | S921BXXSBCYK2] [21]
+--update_package=@/cache/recovery/block.map
+--locale=pt-BR
+--carry_out=open_fota
+--update_org_package=/data/fota/update.zip
+RP | OFFSRC: - / ONSRC: ACOKB / RSTSTAT: SWRESET [21]
+reboot_reason=UNKNOWN
++ [hP | 2026/02/03 09:32:41 | S921BXXSBCYK8] [26]
+--update_package=@/cache/recovery/block.map
+--locale=pt-BR
+--carry_out=open_fota
+--update_org_package=/data/fota/update.zip
+RP | OFFSRC: - / ONSRC: ACOKB / RSTSTAT: SWRESET [26]
+reboot_reason=UNKNOWN
++ [oK | 2026/03/13 10:12:26 | S921BXXSCCZA1] [38]
+--update_package=@/cache/recovery/block.map
+--locale=pt-BR
+--carry_out=open_fota
+--update_org_package=/data/fota/update.zip
+RP | OFFSRC: - / ONSRC: ACOKB / RSTSTAT: SWRESET [38]
+reboot_reason=UNKNOWN
++ [Cj | 2026/04/04 00:56:23 | S921BXXSDCZB2] [53]
+--update_package=@/cache/recovery/block.map
+--locale=pt-BR
+--carry_out=open_fota
+--update_org_package=/data/fota/update.zip
+RP | OFFSRC: - / ONSRC: PWRON / RSTSTAT: SWRESET [53]
+reboot_reason=UNKNOWN
++ [mI | 2026/05/07 12:51:06 | S921BXXUDCZC2] [67]
+--update_package=@/cache/recovery/block.map
+--locale=pt-BR
+--carry_out=open_fota
+--update_org_package=/data/fota/update.zip
+RP | OFFSRC: - / ONSRC: ACOKB / RSTSTAT: SWRESET [67]
+reboot_reason=UNKNOWN

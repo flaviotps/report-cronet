@@ -1,0 +1,170 @@
+DEBUG HISTORY
+====
+K2605130353
+----
+@ Ramdump Auto Comment
+@ SM-S921B / s5e9945 EVT 1.2 / PARA0042 / ------------ / NI1VS / 20 / 4
+@ -------------------- / -------------- / REV 17 / 8.0G SEC / RST_STAT(0x40000000) / KP (1)(K1D0S0P0) [70] TMU 51,50,
+@ VER 12 / AP S921BXXSECZD1 V 108483229 M 108483197 / CP 
+
+@= KERNEL PANIC / ESR = DABT / PANIC = Oops: Fatal exception in interrupt / PC = __memcpy+0xe0/0x230
+
+
+@ Power
+
+ACOKB (S) PWRHOLD,PWROND
+MAIN ONSRC:   04 00
+MAIN OFFSRC:  00 00
+MAIN INT:     10 91 00 00 00 02 00 FFFFFFFF
+MAIN STATS:   FFFFFFFF FFFFFFFF
+SUB OFFSRC:   30 00
+SUB INT:      40 00 00 00 02 FFFFFFFF FFFFFFFF
+SUB STATS:    FFFFFFFF
+
+@ Freq
+
+LIT : [230173.503465]  1632Mhz ->  1728Mhz
+MDL : [230173.576347]  2112Mhz ->  2304Mhz
+MDH : [230173.353470]  2496Mhz ->  2400Mhz
+BIG : [230172.799370]  2592Mhz ->  1056Mhz
+MIF : [230173.582519]  4206Mhz ->  3172Mhz
+INT : [230172.495299]   533Mhz ->   664Mhz
+G3D : [230171.263678]   315Mhz ->   252Mhz
+DSU : [230173.565969]  1632Mhz ->  1536Mhz
+
+@ Summary
+
+
+[230173.586262]I[9:    kworker/9:0:31392] Unable to handle kernel NULL pointer dereference at virtual address 0000000000000000
+
+[230173.588981]I[9:    kworker/9:0:31392] PC is at __memcpy+0xe0/0x230
+[230173.588993]I[9:    kworker/9:0:31392] LR is at eth_start_xmit+0x244/0x464
+[230173.590721]I[9:    kworker/9:0:31392] Kernel panic - not syncing: Oops: Fatal exception in interrupt
+
+[230173.590563]I[9:    kworker/9:0:31392] Call trace:
+[230173.590566]I[9:    kworker/9:0:31392]  __memcpy+0xe0/0x230
+[230173.590574]I[9:    kworker/9:0:31392]  dev_hard_start_xmit+0xdc/0x2d8
+[230173.590581]I[9:    kworker/9:0:31392]  sch_direct_xmit+0xf0/0x3d0
+[230173.590585]I[9:    kworker/9:0:31392]  __dev_queue_xmit+0x5dc/0xd54
+[230173.590590]I[9:    kworker/9:0:31392]  arp_xmit+0x40/0xc8
+[230173.590596]I[9:    kworker/9:0:31392]  arp_send_dst+0xbc/0xcc
+[230173.590602]I[9:    kworker/9:0:31392]  arp_process+0x420/0x574
+[230173.590607]I[9:    kworker/9:0:31392]  NF_HOOK+0xb4/0xf4
+[230173.590613]I[9:    kworker/9:0:31392]  arp_rcv+0xfc/0x138
+[230173.590619]I[9:    kworker/9:0:31392]  __netif_receive_skb+0x74/0x124
+[230173.590623]I[9:    kworker/9:0:31392]  process_backlog+0xe8/0x1a4
+[230173.590627]I[9:    kworker/9:0:31392]  __napi_poll+0x5c/0x1f8
+[230173.590631]I[9:    kworker/9:0:31392]  net_rx_action+0x140/0x2fc
+[230173.590635]I[9:    kworker/9:0:31392]  handle_softirqs+0x128/0x410
+[230173.590642]I[9:    kworker/9:0:31392]  __do_softirq+0x14/0x20
+[230173.590646]I[9:    kworker/9:0:31392]  ____do_softirq+0x10/0x20
+[230173.590651]I[9:    kworker/9:0:31392]  call_on_irq_stack+0x3c/0x74
+[230173.590656]I[9:    kworker/9:0:31392]  do_softirq_own_stack+0x1c/0x2c
+[230173.590661]I[9:    kworker/9:0:31392]  do_softirq+0x50/0x6c
+[230173.590668]I[9:    kworker/9:0:31392]  __local_bh_enable_ip+0x88/0x90
+[230173.590674]I[9:    kworker/9:0:31392]  local_bh_enable+0x1c/0x2c
+[230173.590680]I[9:    kworker/9:0:31392]  netif_rx+0x5c/0x14c
+[230173.590686]I[9:    kworker/9:0:31392]  process_rx_w+0xcc/0x100
+[230173.590690]I[9:    kworker/9:0:31392]  process_one_work+0x1e4/0x43c
+[230173.590696]I[9:    kworker/9:0:31392]  worker_thread+0x25c/0x430
+[230173.590702]I[9:    kworker/9:0:31392]  kthread+0x104/0x1d4
+[230173.590707]I[9:    kworker/9:0:31392]  ret_from_fork+0x10/0x20
+
+----
+
+"ID":"","KTIME":"230173","BIN":"N","RR":"KP","SPCNT":"409",
+"LEV":"LOW0","ASB":"20","PSITE":"4","DDRID":"01,09,11,8G","RST":"0x40000000",
+"INFO2":"0x4E4E0000","INFO3":"0xC8","RSTCNT":"1","HLCPU":"","UP":"",
+"DOWN":"","WDGT":"",
+"BAT":"022/3680/0355/-00999","FAULT":"0x0","EPD":"","HLEHLD":"","PWR":" 04 00",
+"PWROFF":" 00 00","PINT":" 10 91 00 00 00 02 00 FFFFFFFF","PSTAT":" FFFFFFFF FFFFFFFF","PWROFFS":" 30 00","PINTS":" 40 00 00 00 02 FFFFFFFF FFFFFFFF",
+"PSTATS":" FFFFFFFF","FPMU":"","UFS":"U0I0H0L0X0Q0R0W0F0SM0SH0","CPS":"4G/NATYPE/IDLE","HINT":"   ",
+
+"KLG":"","BUS":"","DSSBUS":"","PANIC":"Oops: Fatal exception in interrupt","PC":"__memcpy+0xe0/0x230",
+"LR":"eth_start_xmit+0x244/0x464","BUG":"","ESR":"DABT (current EL) (0x96000045)","SMU":"","FREQ":"LIT:1632>1728- MDL:2112>2304- MDH:2496>2400- BIG:2592>1056- MIF:4206>3172- INT:533>664- G3D:315>252- DSU:1632>1536- ",
+"ODR":"PANIC,UFS,STACK,REGS,ESR,LR,PC,FAULT,SPCNT,","AUD":"","UNFZ":"","WDGC":"","HLTYPE":"",
+"MOCP":"","SOCP":"","DCN":"","EHLD":"","LFRQ":"",
+
+"CPU0":"Running  N1  smp_call_function_single+0xe4  (ldr_str) /   smp_call_function_single+0xb8","CPU1":"Running  N1  clear_page+0x18  (ic_dc) /   kernel_init_pages+0x108","CPU2":"Running  N0  0x0000006e38f5e228 /   0x00319dee39fc10e0","CPU3":"Running  N0  0x000000729f596300 /   0x000000726516805c","CPU4":"Running  N1  cpuidle_enter_state+0x1d0  (br_ex_sys) /   cpuidle_enter_state+0x1b0",
+"CPU5":"Running  N1  cpuidle_enter_state+0x1d0  (br_ex_sys) /   cpuidle_enter_state+0x1b0","CPU6":"Running  N1  cpuidle_enter_state+0x1d0  (br_ex_sys) /   cpuidle_enter_state+0x1b0","CPU7":"Running  N1  cpuidle_enter_state+0x1d0  (br_ex_sys) /   cpuidle_enter_state+0x1b0","CPU8":"Running  N1  cpuidle_enter_state+0x1d0  (br_ex_sys) /   cpuidle_enter_state+0x1b0","MFC":"",
+"STACK":"dev_hard_start_xmit:sch_direct_xmit:__dev_queue_xmit:arp_xmit:arp_send_dst:arp_process:NF_HOOK:arp_rcv:__netif_receive_skb:process_backlog:__napi_poll:net_rx_action:handle_softirqs:__do_softirq:____do_softirq:call_on_irq_stack:do_softirq_own_stack:do_softirq:__local_bh_enable_ip:local_bh_enable:netif_rx:process_rx_w:process_one_work:worker_thread:kthread:ret_from_fork:","REGS":"pc:ffffffc0090c66f0/sp:ffffffc00a733a80/pstate:80400005/x0:0/x1:ffffff88af2cec16/x2:56/x3:dcd7209/x4:ffffff88af2cec6c/x5:56/x6:5600000001/x7:2a00000024/x8:0/x9:0/x10:801000608d13b/x11:f4d1301602000406/x12:f1be51de800ad13b/x13:20de800a46415bf0/x14:0/x15:5bf0f1be00000000/x16:d13bf4d130164641/x17:406000801000608/x18:0/x19:ffffff89451bc000/x20:ffffff88ef791c00/x21:ffffff89451bca40/x22:ffffff89451bca60/x23:ffffff883f64e740/x24:ffffff89451bca68/x25:ffffffc00a5fa040/x26:ffffffc00a239980/x27:ffffff89451bc080/x28:ffffffc00a257000/x29:ffffffc00a733a80/x30:ffffffc008b25464/","HLDATA":"","HLFREQ":"","HLCNT":"",
+"FPMUMSG":"",
+
+====
+****
+magic: b0071257
+version: 20230221
+name: BORE
+last: 70
+[ IDX]       RTC       / RR (CNT) / KEY / M / VERSION       QB_ID    / VCELL ( BAT)(C) / TMU[TRIP],BAT                     / I2C FAIL COUNT / DT / SLOT / BOOTING SEQUENCE
+[  70] 260513 03:53:08 / KP (  1) / ___ / N / S921BXXSECZD1 10848322 / 3728mV( 21%)(+) / 52[0x000] 50[0x000] 50[0x000], 35 / 00000000000000 /  X /   -  / SOFT, PANIC > NORMAL > JUMP2K 
+[  69] 260507 12:53:44 / RP (  0) / ___ / N / S921BXXSECZD1 10848322 / 3913mV( 33%)(+) / 45[0x000] 43[0x000] 43[0x000], 32 / 00000000000000 /  X /   -  / SOFT, INFORM3(0) > NORMAL > JUMP2K --> (C) 
+[  68] 260507 12:53:38 / RP (  0) / ___ / N / S921BXXUDCZC2 10721750 / 3906mV( 33%)(+) / 45[0x000] 43[0x000] 44[0x000], 32 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE0, OTA > NORMAL > rst_BOTA UPDATE Success [sec_debug_work_end]
+[  67] 260507 12:51:01 / RP (  0) / ___ / R / S921BXXUDCZC2 10721750 / 3933mV( 33%)(+) / 46[0x000] 45[0x000] 44[0x000], 31 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE4 > RECOVERY > , JUMP2K 
+[  66] 260425 10:48:33 / RP (  0) / ___ / N / S921BXXUDCZC2 10721750 / 4087mV( 55%)(+) / 43[0x000] 42[0x000] 43[0x000], 34 / 00000000000000 /  X /   -  / SOFT, INFORM3(12345600) > NORMAL > JUMP2K --> (C)(R)recovery (260507 09:50:49-0300) 
+[  65] 260425 10:19:05 / NP (  0) / ___ / L / S921BXXUDCZC2 10721750 / 3499mV(  0%)(+) / 32[0x000] 32[0x000] 33[0x000], 24 / 00000000000000 /  X /   -  / PIN, ACOKB (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > LPM > JUMP2K --> (-)(R)lpm (260425 10:48:29+0000) 
+[  64] 260421 12:00:52 / NP (  0) / P__ / N / S921BXXUDCZC2 10721750 / 4410mV(100%)(-) / 39[0x000] 37[0x000] 39[0x000], 29 / 00000000000000 /  X /   -  / PIN, PWRON (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > NORMAL > JUMP2K --> (C)(S)no power (260425 06:12:59-0300) 
+[  63] 260421 12:00:46 / NP (  0) / P__ / N / S921BXXUDCZC2 10721750 / 4413mV(100%)(-) / 38[0x000] 37[0x000] 37[0x000], 29 / 00000000000000 /  X /   -  / PIN, PWRON (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > NORMAL > PO_LONGPRESS [sec_debug_work_end]
+[  62] 260421 10:37:08 / NP (  0) / ___ / L / S921BXXUDCZC2 10721750 / 3497mV(  0%)(+) / 32[0x000] 31[0x000] 33[0x000], 24 / 00000000000000 /  X /   -  / PIN, ACOKB (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > LPM > JUMP2K --> (-)(S)lpm (260421 12:00:43+0000) 
+[  61] 260421 02:34:44 / NP (  0) / ___ / N / S921BXXUDCZC2 10721750 / 3224mV(  0%)(-) / 45[0x000] 43[0x000] 44[0x000], 34 / 00000000000000 /  X /   -  / PIN, PWRON (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > NORMAL > PO_LOW_BATTERY [sec_debug_work_end]
+[  60] 260415 20:49:25 / RP (  0) / ___ / N / S921BXXUDCZC2 10721750 / 3879mV( 28%)(+) / 52[0x000] 50[0x000] 50[0x000], 35 / 00000000000000 /  X /   -  / SOFT, INFORM3(12345600) > NORMAL > JUMP2K --> (C)(S)no power (260420 23:34:27-0300) 
+[  59] 260415 09:52:44 / RP (  0) / ___ / N / S921BXXUDCZC2 10721750 / 3796mV( 42%)(-) / 48[0x000] 47[0x000] 47[0x000], 32 / 00000000000000 /  X /   -  / SOFT, INFORM3(12345600) > NORMAL > JUMP2K --> (C)(R)userrequested (260415 17:49:14-0300) 
+[  58] 260412 13:15:31 / RP (  0) / P__ / N / S921BXXUDCZC2 10721750 / 4068mV( 50%)(+) / 42[0x000] 41[0x000] 42[0x000], 33 / 00000000000000 /  X /   -  / SOFT, INFORM3(12345600) > NORMAL > JUMP2K --> (C)(R)userrequested (260415 06:52:35-0300) 
+[  57] 260412 12:48:13 / NP (  0) / ___ / L / S921BXXUDCZC2 10721750 / 3498mV(  0%)(+) / 33[0x000] 33[0x000] 33[0x000], 25 / 00000000000000 /  X /   -  / PIN, ACOKB (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > LPM > JUMP2K --> (-)(R)lpm (260412 13:15:26+0000) 
+[  56] 260412 12:11:59 / NP (  0) / ___ / N / S921BXXUDCZC2 10721750 / 3214mV(  0%)(-) / 33[0x000] 33[0x000] 33[0x000], 25 / 00000000000000 /  X /   -  / PIN, PWRON (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > NORMAL > PO_LOW_BATTERY [sec_debug_work_end]
+[  55] 260404 00:59:43 / RP (  0) / ___ / N / S921BXXUDCZC2 10721750 / 4279mV( 88%)(-) / 48[0x000] 48[0x000] 48[0x000], 37 / 00000000000000 /  X /   -  / SOFT, INFORM3(0) > NORMAL > JUMP2K --> (C)(S)no power (260412 09:07:05-0300) 
+[  54] 260404 00:59:37 / RP (  0) / ___ / N / S921BXXSDCZB2 10657338 / 4273mV( 88%)(-) / 49[0x000] 48[0x000] 48[0x000], 37 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE0, OTA > NORMAL > rst_BOTA UPDATE Success [sec_debug_work_end]
+[  53] 260404 00:56:19 / RP (  0) / ___ / R / S921BXXSDCZB2 10657338 / 4316mV( 89%)(-) / 52[0x000] 51[0x000] 52[0x000], 39 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE4 > RECOVERY > , JUMP2K 
+[  52] 260330 11:02:30 / NP (  0) / P__ / N / S921BXXSDCZB2 10657338 / 4039mV( 58%)(-) / 43[0x000] 42[0x000] 43[0x000], 34 / 00000000000000 /  X /   -  / PIN, PWRON (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > NORMAL > JUMP2K --> (C)(R)recovery (260403 21:56:07-0300) 
+[  51] 260330 11:02:20 / NP (  0) / ___ / N / S921BXXSDCZB2 10657338 / 4050mV( 58%)(-) / 43[0x000] 43[0x000] 43[0x000], 35 / 00000000000000 /  X /   -  / PIN, PWRON (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > NORMAL > PO_LONGPRESS [sec_debug_work_end]
+[  50] 260330 10:30:03 / NP (  0) / ___ / L / S921BXXSDCZB2 10657338 / 3496mV(  0%)(+) / 37[0x000] 37[0x000] 38[0x000], 29 / 00000000000000 /  X /   -  / PIN, ACOKB (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > LPM > JUMP2K --> (-)(S)lpm (260330 11:02:05+0000) 
+[  49] 260328 08:43:49 / NP (  0) / P__ / N / S921BXXSDCZB2 10657338 / 3625mV(  3%)(-) / 35[0x000] 34[0x000] 35[0x000], 27 / 00000000000000 /  X /   -  / PIN, PWRON (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > NORMAL > JUMP2K --> (C)(S)no power (260330 07:26:06-0300) 
+[  48] 260328 08:30:41 / NP (  0) / ___ / L / S921BXXSDCZB2 10657338 / 3497mV(  1%)(+) / 35[0x000] 36[0x000] 35[0x000], 27 / 00000000000000 /  X /   -  / PIN, ACOKB (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > LPM > JUMP2K --> (-)(S)lpm (260328 08:35:10+0000) 
+[  47] 260328 08:21:23 / NP (  0) / P__ / N / S921BXXSDCZB2 10657338 / 3271mV(  0%)(-) / 35[0x000] 34[0x000] 35[0x000], 27 / 00000000000000 /  X /   -  / PIN, PWRON (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > NORMAL > PO_LOW_BATTERY [sec_debug_work_end]
+[  46] 260322 02:41:52 / RP (  0) / ___ / N / S921BXXSDCZB2 10657338 / 3592mV(  1%)(+) / 45[0x000] 43[0x000] 44[0x000], 32 / 00000000000000 /  X /   -  / SOFT, INFORM3(12345600) > NORMAL > JUMP2K --> (C)(S)no power (260328 05:11:55-0300) 
+[  45] 260322 02:41:19 / NP (  0) / ___ / L / S921BXXSDCZB2 10657338 / 3499mV(  0%)(+) / 48[0x000] 47[0x000] 46[0x000], 32 / 00000000000000 /  X /   -  / PIN, ACOKB (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > LPM > JUMP2K --> (-)(R)lpm (260322 02:41:46+0000) 
+[  44] 260316 23:47:33 / RP (  0) / P__ / N / S921BXXSDCZB2 10657338 / 3712mV(  1%)(+) / 41[0x000] 41[0x000] 41[0x000], 31 / 00000000000000 /  X /   -  / SOFT, INFORM3(12345600) > NORMAL > JUMP2K --> (C)(S)no power (260321 23:41:01-0300) 
+[  43] 260316 23:46:25 / NP (  0) / ___ / L / S921BXXSDCZB2 10657338 / 3504mV(  0%)(+) / 37[0x000] 36[0x000] 37[0x000], 29 / 00000000000000 /  X /   -  / PIN, ACOKB (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > LPM > JUMP2K --> (-)(R)lpm (260316 23:47:27+0000) 
+[  42] 260315 13:52:02 / RP (  0) / ___ / N / S921BXXSDCZB2 10657338 / 3897mV( 10%)(+) / 44[0x000] 42[0x000] 42[0x000], 33 / 00000000000000 /  X /   -  / SOFT, INFORM3(12345600) > NORMAL > JUMP2K --> (C)(S)no power (260316 20:22:01-0300) 
+[  41] 260315 13:46:31 / NP (  0) / ___ / L / S921BXXSDCZB2 10657338 / 3502mV(  0%)(+) / 38[0x000] 37[0x000] 39[0x000], 30 / 00000000000000 /  X /   -  / PIN, ACOKB (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > LPM > JUMP2K --> (-)(R)lpm (260315 13:51:57+0000) 
+[  40] 260313 10:14:55 / RP (  0) / ___ / N / S921BXXSDCZB2 10657338 / 3916mV( 50%)(+) / 43[0x000] 41[0x000] 42[0x000], 31 / 00000000000000 /  X /   -  / SOFT, INFORM3(0) > NORMAL > JUMP2K --> (C)(S)no power (260315 10:24:21-0300) 
+[  39] 260313 10:14:50 / RP (  0) / ___ / N / S921BXXSCCZA1 10511755 / 3912mV( 50%)(+) / 43[0x000] 43[0x000] 42[0x000], 31 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE0, OTA > NORMAL > rst_BOTA UPDATE Success [sec_debug_work_end]
+[  38] 260313 10:12:21 / RP (  0) / ___ / R / S921BXXSCCZA1 10511755 / 3893mV( 50%)(+) / 47[0x000] 47[0x000] 47[0x000], 32 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE4 > RECOVERY > , JUMP2K 
+[  37] 260301 13:01:46 / RP (  0) / ___ / N / S921BXXSCCZA1 10511755 / 4037mV( 37%)(+) / 44[0x000] 44[0x000] 45[0x000], 35 / 00000000000000 /  X /   -  / SOFT, INFORM3(12345600) > NORMAL > JUMP2K --> (C)(R)recovery (260313 07:12:12-0300) 
+[  36] 260301 12:42:56 / NP (  0) / ___ / L / S921BXXSCCZA1 10511755 / 3502mV(  0%)(+) / 41[0x000] 41[0x000] 41[0x000], 32 / 00000000000000 /  X /   -  / PIN, ACOKB (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > LPM > JUMP2K --> (-)(R)lpm (260301 13:01:40+0000) 
+[  35] 260227 14:13:32 / RP (  0) / ___ / N / S921BXXSCCZA1 10511755 / 3748mV( 32%)(-) / 54[0x000] 53[0x000] 54[0x000], 38 / 00000000000000 /  X /   -  / SOFT, INFORM3(12345600) > NORMAL > JUMP2K --> (C)(S)no power (260301 09:14:16-0300) 
+[  34] 260225 15:19:28 / NP (  0) / P__ / N / S921BXXSCCZA1 10511755 / 3758mV( 11%)(-) / 40[0x000] 39[0x000] 40[0x000], 30 / 00000000000000 /  X /   -  / PIN, PWRON (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > NORMAL > JUMP2K --> (C)(R)bixbyrequest (260227 11:13:21-0300) 
+[  33] 260225 15:19:19 / NP (  0) / ___ / N / S921BXXSCCZA1 10511755 / 3777mV( 11%)(-) / 40[0x000] 39[0x000] 39[0x000], 30 / 00000000000000 /  X /   -  / PIN, PWRON (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > NORMAL > PO_LONGPRESS [sec_debug_work_end]
+[  32] 260225 15:13:47 / NP (  0) / ___ / L / S921BXXSCCZA1 10511755 / 3497mV(  0%)(+) / 34[0x000] 34[0x000] 34[0x000], 26 / 00000000000000 /  X /   -  / PIN, ACOKB (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > LPM > JUMP2K --> (-)(S)lpm (260225 15:19:13+0000) 
+[  31] 260225 15:10:56 / NP (  0) / ___ / N / S921BXXSCCZA1 10511755 / 3232mV(  0%)(-) / 33[0x000] 33[0x000] 34[0x000], 26 / 00000000000000 /  X /   -  / PIN, PWRON (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > NORMAL > PO_LOW_BATTERY [sec_debug_work_end]
+[  30] 260213 21:39:19 / RP (  0) / P__ / N / S921BXXSCCZA1 10511755 / 3483mV(  1%)(-) / 49[0x000] 48[0x000] 49[0x000], 36 / 00000000000000 /  X /   -  / SOFT, INFORM3(12345600) > NORMAL > JUMP2K --> (C)(S)no power (260225 12:00:47-0300) 
+[  29] 260213 21:39:07 / NP (  0) / ___ / L / S921BXXSCCZA1 10511755 / 3499mV(  0%)(+) / 51[0x000] 50[0x000] 50[0x000], 37 / 00000000000000 /  X /   -  / PIN, ACOKB (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > LPM > JUMP2K --> (-)(R)lpm (260213 21:39:14+0000) 
+[  28] 260203 09:35:30 / RP (  0) / ___ / N / S921BXXSCCZA1 10511755 / 4405mV( 99%)(-) / 44[0x000] 43[0x000] 44[0x000], 33 / 00000000000000 /  X /   -  / SOFT, INFORM3(0) > NORMAL > JUMP2K --> (C)(S)no power (260213 18:37:06-0300) 
+[  27] 260203 09:35:25 / RP (  0) / ___ / N / S921BXXSBCYK8 10392342 / 4406mV(100%)(-) / 45[0x000] 45[0x000] 45[0x000], 33 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE0, OTA > NORMAL > rst_BOTA UPDATE Success [sec_debug_work_end]
+[  26] 260203 09:32:36 / RP (  0) / ___ / R / S921BXXSBCYK8 10392342 / 4404mV( 99%)(-) / 47[0x000] 46[0x000] 48[0x000], 33 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE4 > RECOVERY > , JUMP2K 
+[  25] 260129 11:58:13 / RP (  0) / P__ / N / S921BXXSBCYK8 10392342 / 3792mV(  6%)(+) / 45[0x000] 43[0x000] 43[0x000], 34 / 00000000000000 /  X /   -  / SOFT, INFORM3(12345600) > NORMAL > JUMP2K --> (C)(R)recovery (260203 06:32:27-0300) 
+[  24] 260129 11:54:59 / NP (  0) / ___ / L / S921BXXSBCYK8 10392342 / 3500mV(  0%)(+) / 39[0x000] 39[0x000] 40[0x000], 31 / 00000000000000 /  X /   -  / PIN, ACOKB (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > LPM > JUMP2K --> (-)(R)lpm (260129 11:58:08+0000) 
+[  23] 251228 23:45:35 / RP (  0) / ___ / N / S921BXXSBCYK8 10392342 / 3887mV( 51%)(-) / 47[0x000] 47[0x000] 46[0x000], 36 / 00000000000000 /  X /   -  / SOFT, INFORM3(0) > NORMAL > JUMP2K --> (C)(S)no power (260129 08:38:39-0300) 
+[  22] 251228 23:45:30 / RP (  0) / ___ / N / S921BXXSBCYK2 10324011 / 3887mV( 51%)(-) / 47[0x000] 46[0x000] 46[0x000], 36 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE0, OTA > NORMAL > rst_BOTA UPDATE Success [sec_debug_work_end]
+[  21] 251228 23:42:42 / RP (  0) / ___ / R / S921BXXSBCYK2 10324011 / 3929mV( 52%)(-) / 50[0x000] 50[0x000] 50[0x000], 38 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE4 > RECOVERY > , JUMP2K 
+[  20] 251207 17:00:01 / RP (  0) / ___ / N / S921BXXSBCYK2 10324011 / 3992mV( 65%)(-) / 48[0x000] 48[0x000] 49[0x000], 35 / 00000000000000 /  X /   -  / SOFT, INFORM3(12345600) > NORMAL > JUMP2K --> (C)(R)recovery (251228 20:42:30-0300) 
+[  19] 251206 23:03:11 / RP (  0) / ___ / N / S921BXXSBCYK2 10324011 / 4164mV( 80%)(-) / 44[0x000] 43[0x000] 43[0x000], 32 / 00000000000000 /  X /   -  / SOFT, INFORM3(0) > NORMAL > JUMP2K --> (C)(R)userrequested (251207 13:59:54-0300) 
+[  18] 251206 23:03:06 / RP (  0) / ___ / N / S921BXXSACYJ7 10265015 / 4163mV( 80%)(-) / 43[0x000] 42[0x000] 43[0x000], 32 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE0, OTA > NORMAL > rst_BOTA UPDATE Success [sec_debug_work_end]
+[  17] 251206 23:00:46 / RP (  0) / ___ / R / S921BXXSACYJ7 10265015 / 4170mV( 81%)(-) / 41[0x000] 41[0x000] 41[0x000], 29 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE4 > RECOVERY > , JUMP2K 
+[  16] 251206 14:59:43 / RP (  0) / ___ / N / S921BXXSACYJ7 10265015 / 4103mV( 58%)(+) / 49[0x000] 49[0x000] 49[0x000], 37 / 00000000000000 /  X /   -  / SOFT, INFORM3(12345600) > NORMAL > JUMP2K --> (C)(R)recovery (251206 20:00:36-0300) 
+[  15] 230101 12:00:20 / RP (  0) / P__ / N / S921BXXSACYJ7 10265015 / 4043mV( 54%)(+) / 41[0x000] 40[0x000] 41[0x000], 31 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE0 > NORMAL > JUMP2K --> (C)(R)TSS Activation (ZTO) (251206 11:59:34-0300) 
+[  14] 000101 12:03:48 / NP (  0) / ___ / L / S921BXXSACYJ7 10265015 / 4014mV( 54%)(+) / 38[0x000] 37[0x000] 37[0x000], 30 / 00000000000000 /  X /   -  / PIN, ACOKB (M) PWRHOLD (S) PWRHOLD,PWROND, INFORM3(0) > LPM > JUMP2K --> (-)(R)lpm (230101 12:00:16+0000) 
+[  13] 000101 12:00:05 / NP (  0) / ___ / N / S921BXXSACYJ7 10265015 / 3906mV( 54%)(-) / 37[0x000] 36[0x000] 37[0x000], 29 / 00000000000000 /  X /   -  / PIN, PWRON (S) UVLOB, INFORM3(0) > NORMAL > PO_LONGPRESS [sec_debug_work_end]
+[  12] 000101 12:00:09 / NP (  0) / ___ / N / S921BXXSACYJ7 10265015 / 3964mV( 58%)(+) / 43[0x000] 43[0x000] 43[0x000], 33 / 00000000000000 /  X /   -  / PIN, ACOKB (S) UVLOB, INFORM3(0) > NORMAL > JUMP2K --> (C)(S)[FactoryTest] powreset 0,1 (251022 08:15:29+0000) 
+[  11] 000101 12:00:07 / NP (  0) / ___ / D / FAU0_S921BFAU1AYB2 92189935 / 4389mV( 97%)(-) / 44[0x000] 42[0x000] 43[0x000], 32 / 00000000000000 /  X /   -  / PIN, JIGONB (M) , (S) UVLOB, INFORM3(0), JIG,  > DOWNLOAD >  [DOWNLOAD_COMPLETE]
+[  10] 250205 11:58:12 / NP (  0) / ___ / N / FAU0_S921BFAU1AYB2 92189935 / 3971mV( 60%)(-) / 32[0x000] 32[0x000] 32[0x000], 24 / 00000000000000 /  X /   -  / PIN, JIGONB (M) PWRHOLD, (S) PWRHOLD,PWROND, INFORM3(0) > NORMAL > JUMP2K 
+[   9] 000101 12:00:05 / NP (  0) / P__ / N / FAU0_S921BFAU1AYB2 92189935 / 3980mV( 61%)(-) / 32[0x000] 32[0x000] 32[0x000], 24 / 00000000000000 /  X /   -  / PIN, PWRON (M) , (S) UVLOB, INFORM3(0) > NORMAL > JUMP2K --> (S)userrequested (250205 04:35:59+0000) 
+[   8] 000101 12:00:12 / NP (  0) / ___ / N / FAU0_S921BFAU1AYB2 92189935 / 4388mV( 97%)(-) / 31[0x000] 30[0x000] 31[0x000],-20 / 00000000000000 /  X /   -  / PIN, ACOKB (M) , (S) UVLOB, INFORM3(0) > NORMAL > JUMP2K --> (S)[FactoryTest] powreset 0 (251106 13:06:51+0000) 
+[   7] 000101 12:00:12 / NP (  0) / ___ / N / FAU0_S921BFAU1AYB2 92189935 / 4388mV( 97%)(-) / 27[0x000] 27[0x000] 27[0x000],-20 / 00000000000000 /  X /   -  / PIN, ACOKB (M) , (S) UVLOB, INFORM3(0) > NORMAL > JUMP2K --> (S)[FactoryTest] powreset 0 (251105 23:13:03+0000) 
+[   6] 000101 12:03:14 / RP (  0) / ___ / N / FAU0_S921BFAU1AYB2 92189935 / 4388mV( 97%)(-) / 52[0x000] 51[0x000] 51[0x000],-20 / 00000000000000 /  X /   -  / SOFT, INFORM3(0) > NORMAL > JUMP2K 
+[   5] 000101 12:03:02 / 0P (  0) / ___ / N / FAU0_S921BFAU1AYB2 92189935 / 4389mV( 97%)(-) / 54[0x000] 54[0x000] 54[0x000],-20 / 00000000000000 /  X /   -  / SOFT, INFORM3(0) > NORMAL > rst_Fuse_secureboot_OTPs [Init ddi/efuse]
+[   4] 000101 12:00:08 / 0P (  0) / ___ / N / FAU0_S921BFAU1AYB2 92189935 / 4389mV( 97%)(-) / 41[0x000] 40[0x000] 40[0x000],-20 / 00000000000000 /  O /   -  / PIN, JIGONB,ACOKB (M) , (S) UVLOB > NORMAL >  [kq_nad_do_test]
+[   3] 000101 12:00:10 / NP (  0) / ___ / N / RAU0_S921BFAU0AXF2 83149900 / 4387mV( 97%)(-) / 26[0x000] 25[0x000] 25[0x000],-20 / 00000000000000 /  X /   -  / PIN, ACOKB (M) , (S) UVLOB, INFORM3(0) > NORMAL > JUMP2K 
+[   2] 240718 06:29:49 / RP (  0) / ___ / N / RAU0_S921BFAU0AXF2 83149900 / 4388mV( 97%)(-) / 42[0x000] 40[0x000] 41[0x000],-20 / 00000000000000 /  X /   -  / SOFT, REBOOTMODE0 > NORMAL > JUMP2K 
+[   1] 000101 12:04:43 / RP (  0) / ___ / N / RAU0_S921BFAU0AXF2 83149900 / 4388mV( 97%)(-) / 40[0x000] 39[0x000] 40[0x000],-20 / 00000000000000 /  X /   -  / SOFT, INFORM3(0) > NORMAL > JUMP2K --> (R)shell (240718 06:29:33+0000) 
+[   0] 000101 12:00:07 / 0P (  0) / ___ / N / RAU0_S921BFAU0AXF2 83149900 / 4388mV( 97%)(-) / 35[0x000] 35[0x000] 35[0x000],-20 / 00000000000000 /  O /   -  / PIN, JIGONB,ACOKB (M) , (S) UVLOB > NORMAL > rst_NAD [kq_nad_do_test]

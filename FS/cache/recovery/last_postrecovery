@@ -1,0 +1,1093 @@
+<7>[    7.401521] [2:  kworker/u20:4:  321] max77775_fg_read_avg_current: avg_current=-631mA
+<7>[    7.401526] [2:  kworker/u20:4:  321] max77775_get_fg_soc: soc(581)
+<6>[    7.401530] [2:  kworker/u20:4:  321] max77775_fg_get_scaled_capacity : capacity_max (1000) scaled capacity(58.1), raw_soc(58.1)
+<7>[    7.401734] [2:  kworker/u20:4:  321] max77775_fg_read_rawsoc: raw capacity (0.01%) (5817)
+<6>[    7.402127] [2:  kworker/u20:4:  321] max77775_fg_read_qh : QH(-2500)
+<6>[    7.402133] [2:  kworker/u20:4:  321] max77775_fg_check_vempty_recover_time: check vempty time(6, 1)
+<6>[    7.402138] [2:  kworker/u20:4:  321] max77775_fg_get_atomic_capacity : NOW(58), OLD(58)
+<6>[    7.402147] [2:  kworker/u20:4:  321] sec_bat_get_battery_info:Vnow(3880mV),Vavg(3939mV),Inow(-1353mA),Iavg(-631mA),Isysavg(1146mA),Imax(1800mA),Ichg(2100mA),SOC(58%),Tbat(332),Tusb(314),Tchg(384),Twpc(332),Tblkt(0),Tlrp(0),Tdchg(0)
+<6>[    7.402199] [2:  kworker/u20:4:  321] get_cc_cv_time: cap: 4000, soc:  581, T:   3818, avg: -631, cv soc:  920, i:    4, val: 1800, minimum:1
+<6>[    7.402208] [2:  kworker/u20:4:  321] sec-battery samsung_mobile_device:battery: sec_bat_calc_time_to_full: T:  3878| 3878 sec, passed time:     0, current: 1800
+<6>[    7.402220] [2:  kworker/u20:4:  321] max77775_chg_set_wdtmr_kick: WDT Kick
+<6>[    7.402679] [2:  kworker/u20:4:  321] max77775_get_charging_health: reg_data(0x3)
+<6>[    7.402856] [2:  kworker/u20:4:  321] max77775_get_charging_health: details00(0xe0)
+<6>[    7.403210] [2:  kworker/u20:4:  321] max77775_get_vbus_state: VBUS is valid. CHGIN < CHGIN_OVLO
+<6>[    7.403954] [2:  kworker/u20:4:  321] max77775_get_charging_health: vbus_state: 0x3, chg_dtls: 0x1, iin: 105mA, vbyp: 5717mV, health: 1, abnormal: false
+<3>[    7.403963] [2:  kworker/u20:4:  321] sec_bat_thermal_check: co_c3: 0, c3_c2: 50, c2_c1: 150, c1_no: 180, no_wa: 420, wa_ov: 500, tz(NORMAL)
+<6>[    7.403969] [2:  kworker/u20:4:  321] sec_usb_conn_gap_check: thm1_temp(314), thm2_temp(332), gap(0)
+<6>[    7.403974] [2:  kworker/u20:4:  321] sec-battery samsung_mobile_device:battery: sec_bat_fullcharged_check: Charging Mode : Normal
+<6>[    7.403980] [2:  kworker/u20:4:  321] sec_bat_set_current_event: current event before(0x40040004), after(0x40040000)
+<6>[    7.403988] [2:  kworker/u20:4:  321] sec_bat_check_mix_temp_v2: clear mix temp(0), lcd(1), ct(20)
+<6>[    7.403994] [2:  kworker/u20:4:  321] sec_bat_check_afc_temp: cable_type(20), chg_limit(0)
+<6>[    7.403999] [2:  kworker/u20:4:  321] sec_bat_check_lrp_step: st1(380), st2(390), recv_st1(370), recv_st2(380), lrp(0)
+<6>[    7.404004] [2:  kworker/u20:4:  321] sec_bat_check_lrp_temp: cable_type(20), lrp_step(0), lrp(0)
+<6>[    7.404008] [2:  kworker/u20:4:  321] sec_bat_check_temp_ctrl_by_cable: ct : UARTOFF
+<6>[    7.406052] [0:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio pre-state(0x00)
+<6>[    7.406553] [0:irq/560-max7777:  675] max77775:max77775_irq_thread: irq[560] 560/492/0 irq_src=0x08 (FW32.00)
+<6>[    7.407725] [0:irq/560-max7777:  675] max77775:max77775_irq_thread irq_reg, complete [1], uicI=10, ccI=0, pdI=0, vdmI=0, vdmM=f0, sprI=0
+<6>[    7.407735] [0:irq/560-max7777:  675] max77775:max77775_irq_thread dump_reg, S1=27, S2=5, bcS=80, fwrev2=0, ccS1=a1, ccS2=8, pdS1=43, pdS2=6, sp1S=2, sp2S=1
+<6>[    7.408266] [1:irq/560-max7777:  675] max77775:max77775_irq_thread ic_alt_mode=0
+<6>[    7.408274] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_irq irq:514 (muic-vbadc)
+<6>[    7.408898] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_detect_dev USBC1:0x27, USBC2:0x05, BC:0x80
+<6>[    7.408907] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_detect_dev adc:0x7 vbvolt:0x1 chgtyp:0x0 spchgtyp:0x0 sysmsg:0x5 vbadc:0x2 dcdtmo:0x0
+<6>[    7.408916] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_detect_dev vbadc irq(514), return
+<6>[    7.408924] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio post-state(0x01)
+<6>[    7.409579] [2:  kworker/u20:4:  321] max77775_charger max77775_test_read[B1~C8] : [0xb1]0x3a, [0xb2]0xdf, [0xb3]0xe0, [0xb4]0x31, [0xb5]0x00, [0xb6]0xff, [0xb7]0x15, [0xb8]0x78, [0xb9]0x5f, [0xba]0x83, [0xbb]0x28, [0xbc]0x30, [0xbd]0xec, [0xbe]0x34, [0xbf]0x1a, [0xc0]0xc7, [0xc1]0x03, [0xc2]0x00, [0xc3]0x28, [0xc4]0x33, [0xc5]0xa3, [0xc6]0xc2, [0xc7]0x8c, [0xc8]0x00, 
+<6>[    7.409921] [2:  kworker/u20:4:  321] max77775_chg_monitor_work: [CHG] MODE(0x5), B2SOVRC(0x0), otg_on(0)
+<6>[    7.409928] [2:  kworker/u20:4:  321] max77775_check_mode_status: cv_mode_check(0)
+<6>[    7.409936] [2:  kworker/u20:4:  321] pca9481_chg_get_property: CHARGER_STATUS(NO_CHARGING)
+<6>[    7.409941] [2:  kworker/u20:4:  321] [PASS-THROUGH]:sb_pt_monitor: end - step = None
+<6>[    7.410052] [2:  kworker/u20:4:  321] s2mps28-gpio s2mps28-2-gpio: [SUB2_PMIC] get_s2mps28_gpio_info: pin5: (0x4:0x8), (0xa:0x1)
+<6>[    7.410060] [2:  kworker/u20:4:  321] s2mps28-gpio s2mps28-2-gpio: [SUB2_PMIC] s2mps28_gpio_get: pin5: DAT(low)
+<6>[    7.410074] [2:  kworker/u20:4:  321] sec_bat_monitor_work: Status(Charging), mode(Normal), Health(Good), Cable(UARTOFF, UARTOFF, 22, 0), rp(2), HV(NONE), flash(0), mst(0), phm(0), lcd(1), slate(0), store(0), siop_level(100), sleep_mode(0), Cycle(-1, -1)
+<6>[    7.410087] [2:  kworker/u20:4:  321] sec-battery samsung_mobile_device:battery: sec_bat_set_polling: Polling time 10/30 sec.
+<7>[    7.410308] [2:    kworker/2:2:  483] max77775_fg_read_current: current=-1353mA
+<7>[    7.410650] [2:    kworker/2:2:  483] max77775_fg_read_avg_current: avg_current=-631mA
+<7>[    7.411004] [2:    kworker/2:2:  483] max77775_fg_read_current: current=-1353mA
+<7>[    7.411532] [2:    kworker/2:2:  483] max77775_fg_read_avg_current: avg_current=-631mA
+<6>[    7.884127] [0:  kworker/u20:6:  325] sec_bat_usb_conn_check_work: usb_conn_check_cnt(1)
+<6>[    7.886524] [0:  kworker/u20:6:  325] sec_usb_conn_slope_check: prev_usb_temp(314) -> cur_usb_temp(314), usb_temp_gap(0)
+<6>[    7.886530] [0:  kworker/u20:6:  325] sec_usb_conn_slope_check: usb_temp_sum(0), valid_temp_cnt(1)
+<6>[    7.886534] [0:  kworker/u20:6:  325] sec_usb_conn_gap_check: thm1_temp(314), thm2_temp(332), gap(0)
+<6>[    7.912107] [6:  kworker/u20:4:  321] [SHUB]      debug_work_func( 131) :  (2023/01/01 12:00:06) FW(0):25050800, Sensor state: 0x3f5fc7cfa4fc976, 0x0, En: 0x0, 0x0, Reset cnt: 0[0 : C 0(0, 0), N 0, 0, 0], Cal result : [M:N, P:N]
+<6>[    7.977614] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio pre-state(0x00)
+<6>[    7.977808] [1:irq/560-max7777:  675] max77775:max77775_irq_thread: irq[560] 560/492/0 irq_src=0x08 (FW32.00)
+<6>[    7.978590] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq_reg, complete [1], uicI=8, ccI=0, pdI=0, vdmI=0, vdmM=f0, sprI=0
+<6>[    7.978601] [1:irq/560-max7777:  675] max77775:max77775_irq_thread dump_reg, S1=27, S2=5, bcS=84, fwrev2=0, ccS1=a1, ccS2=8, pdS1=43, pdS2=6, sp1S=2, sp2S=1
+<6>[    7.978763] [1:irq/560-max7777:  675] max77775:max77775_irq_thread ic_alt_mode=0
+<6>[    7.978774] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_irq irq:515 (muic-dcdtmo)
+<6>[    7.979030] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_detect_dev USBC1:0x27, USBC2:0x05, BC:0x84
+<6>[    7.979039] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_detect_dev adc:0x7 vbvolt:0x1 chgtyp:0x0 spchgtyp:0x0 sysmsg:0x5 vbadc:0x2 dcdtmo:0x1
+<6>[    7.979048] [1:irq/560-max7777:  675] pdic_max77775: muic-max77775:max77775_muic_detect_dev DCD_TIMEOUT retry count: 1
+<6>[    7.979055] [1:irq/560-max7777:  675] pdic_param: is_lpcharge_pdic_param lpcharge=0
+<6>[    7.979215] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_update_adc_with_rid: adc(0x7->0x6) rid(6) rprd(0)
+<6>[    7.979224] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_check_new_dev vps table match found at i(2), JIG UART ON/VB
+<6>[    7.979231] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_check_new_dev 22->22 switch_val[0x92]
+<6>[    7.979239] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_detect_dev ATTACHED
+<6>[    7.979244] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_handle_attach
+<6>[    7.979250] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_handle_attach Duplicated(22), just ignore
+<6>[    7.979257] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_handle_vbus <2>
+<6>[    7.979263] [1:irq/560-max7777:  675] vbus_notifier_handle: (2)->(2)
+<6>[    7.979269] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio post-state(0x01)
+<6>[    8.062001] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio pre-state(0x00)
+<6>[    8.062187] [1:irq/560-max7777:  675] max77775:max77775_irq_thread: irq[560] 560/492/0 irq_src=0x08 (FW32.00)
+<6>[    8.062972] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq_reg, complete [1], uicI=2, ccI=0, pdI=0, vdmI=0, vdmM=f0, sprI=0
+<6>[    8.062982] [1:irq/560-max7777:  675] max77775:max77775_irq_thread dump_reg, S1=27, S2=5, bcS=85, fwrev2=0, ccS1=a1, ccS2=8, pdS1=43, pdS2=6, sp1S=2, sp2S=1
+<6>[    8.063152] [1:irq/560-max7777:  675] max77775:max77775_irq_thread ic_alt_mode=0
+<6>[    8.063161] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_irq irq:517 (muic-chgtyp)
+<6>[    8.063415] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_detect_dev USBC1:0x27, USBC2:0x05, BC:0x85
+<6>[    8.063423] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_detect_dev adc:0x7 vbvolt:0x1 chgtyp:0x1 spchgtyp:0x0 sysmsg:0x5 vbadc:0x2 dcdtmo:0x1
+<6>[    8.063432] [1:irq/560-max7777:  675] pdic_param: is_lpcharge_pdic_param lpcharge=0
+<6>[    8.063591] [1:irq/560-max7777:  675] pdic_max77775: max77775_resolve_chgtyp chgtyp(0x1) spchgtyp(0x0) dcdtmo(0x1) -> chgtyp(0x0)
+<6>[    8.063598] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_update_adc_with_rid: adc(0x7->0x6) rid(6) rprd(0)
+<6>[    8.063607] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_check_new_dev vps table match found at i(2), JIG UART ON/VB
+<6>[    8.063614] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_check_new_dev 22->22 switch_val[0x92]
+<6>[    8.063621] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_detect_dev ATTACHED
+<6>[    8.063627] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_handle_attach
+<6>[    8.063632] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_handle_attach Duplicated(22), just ignore
+<6>[    8.063638] [1:irq/560-max7777:  675] pdic_max77775: max77775_muic_handle_vbus <2>
+<6>[    8.063645] [1:irq/560-max7777:  675] vbus_notifier_handle: (2)->(2)
+<6>[    8.063651] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio post-state(0x01)
+<6>[    8.670101] [6:            iod:  618] !@   8,0 r 26626 3282676 w 4148 3136852 d 3 131068 f 44 304 iot 2568 0 th 0 0 0 pt 0 inp 0 1 8.657 
+<6>[    8.670240] [6:            iod:  618] !@ Read_top(KB): binder:582_2(582) 2818576 init(659) 117596 init(1) 17988 
+<6>[    8.670251] [6:            iod:  618] !@ Write_top(KB): kworker/u20:4(321) 1699964 kworker/u20:6(325) 1101824 init(659) 318964 
+<6>[    8.688157] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_burn: Start Flash(Config Block) Erasing
+<6>[    8.808159] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_burn: Start Flashing for Code
+<6>[    8.872133] [1:  kworker/u20:6:  325] cps4038_chg_get_property: fw_ver (param:0x4012, build:0x4012)
+<6>[    8.872147] [1:  kworker/u20:6:  325] sec_bat_fw_init_work: wireless firmware is already updated.
+<6>[    8.904105] [4:  kworker/u20:4:  321] sec_bat_usb_conn_check_work: usb_conn_check_cnt(2)
+<6>[    8.906237] [4:  kworker/u20:4:  321] sec_usb_conn_slope_check: prev_usb_temp(314) -> cur_usb_temp(314), usb_temp_gap(0)
+<6>[    8.906240] [4:  kworker/u20:4:  321] sec_usb_conn_slope_check: usb_temp_sum(0), valid_temp_cnt(2)
+<6>[    8.906242] [4:  kworker/u20:4:  321] sec_usb_conn_gap_check: thm1_temp(314), thm2_temp(333), gap(0)
+<6>[    9.016993] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_fillflash: Write 32768 Bytes
+<6>[    9.604903] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_fillflash: Write 32768 Bytes
+<6>[    9.928127] [1:  kworker/u20:6:  325] sec_bat_usb_conn_check_work: usb_conn_check_cnt(3)
+<6>[    9.930520] [1:  kworker/u20:6:  325] sec_usb_conn_slope_check: prev_usb_temp(314) -> cur_usb_temp(314), usb_temp_gap(0)
+<6>[    9.930526] [1:  kworker/u20:6:  325] sec_usb_conn_slope_check: usb_temp_sum(0), valid_temp_cnt(3)
+<6>[    9.930531] [1:  kworker/u20:6:  325] sec_usb_conn_gap_check: thm1_temp(314), thm2_temp(333), gap(0)
+<6>[   10.193219] [0:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_fillflash: Write 32768 Bytes
+<6>[   10.670633] [0:            iod:  618] !@   8,0 r 41236 5152596 w 6018 5050716 d 3 131068 f 44 304 iot 3764 0 th 0 0 0 pt 0 inp 0 1 10.658 
+<6>[   10.781265] [2:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_fillflash: Write 32768 Bytes
+<6>[   10.952108] [8:  kworker/u20:4:  321] sec_bat_usb_conn_check_work: usb_conn_check_cnt(4)
+<6>[   10.954228] [8:  kworker/u20:4:  321] sec_usb_conn_slope_check: prev_usb_temp(314) -> cur_usb_temp(314), usb_temp_gap(0)
+<6>[   10.954231] [8:  kworker/u20:4:  321] sec_usb_conn_slope_check: usb_temp_sum(0), valid_temp_cnt(4)
+<6>[   10.954232] [8:  kworker/u20:4:  321] sec_usb_conn_gap_check: thm1_temp(314), thm2_temp(333), gap(0)
+<6>[   11.369085] [2:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_fillflash: Write 32768 Bytes
+<6>[   11.496131] [5:  kworker/u20:4:  321] Displayport: notifier registered
+<6>[   11.496153] [5:  kworker/u20:4:  321] TCM: manager_notifier_register: listener=pdic_dp(24) register
+<6>[   11.496167] [5:  kworker/u20:4:  321] TCM: manager_notifier_register: [DP] dp.attach_state=0
+<6>[   11.496173] [5:  kworker/u20:4:  321] TCM: manager_set_alternate_mode : listener=pdic_dp(24)
+<6>[   11.496180] [5:  kworker/u20:4:  321] TCM: manager_set_alternate_mode : dp_is_support 1, alt_is_support 7
+<6>[   11.752118] [9:    kworker/9:3:  191] PM: Pending Wakeup Sources: sec-battery-usb-thm-check sec-battery-vbus regulator_init_ws 
+<6>[   11.878622] [2:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_fillflash: Write 20424 Bytes
+<6>[   11.976107] [5:  kworker/u20:4:  321] sec_bat_usb_conn_check_work: usb_conn_check_cnt(5)
+<6>[   11.978470] [5:  kworker/u20:4:  321] sec_usb_conn_slope_check: prev_usb_temp(314) -> cur_usb_temp(314), usb_temp_gap(0)
+<6>[   11.978474] [5:  kworker/u20:4:  321] sec_usb_conn_slope_check: usb_temp_sum(0), valid_temp_cnt(5)
+<6>[   11.978476] [5:  kworker/u20:4:  321] sec_usb_conn_gap_check: thm1_temp(314), thm2_temp(334), gap(0)
+<6>[   12.140173] [0:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_burn: Finished total flashing 184264 Bytes for Code
+<6>[   12.140190] [0:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_burn: Start Flashing for Config
+<6>[   12.166288] [0:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_fillflash: Write 4088 Bytes
+<6>[   12.244179] [2:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_burn: Finished total flashing 4088 Bytes for Config
+<6>[   12.452117] [0:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_systemreset
+<6>[   12.462295] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_ready: 49, 00, 10, 00, 00, 00, 00, 00
+<6>[   12.462405] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_get_version_info: [IC] Firmware Ver: 0x0093, Config Ver: 0x0013, Main Ver: 0x2A13
+<6>[   12.462416] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_get_version_info: [IC] Project ID: 0x2A, IC Name: 0x07, Module Ver: 0x00
+<6>[   12.462426] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_updater: Success Firmware update
+<6>[   12.462434] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_systemreset
+<6>[   12.472589] [0:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_ready: 49, 00, 10, 00, 00, 00, 00, 00
+<6>[   12.500185] [2:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, A0, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   12.500206] [2:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_set_scanmode: 0x00
+<6>[   12.671094] [0:            iod:  618] !@   8,0 r 54968 6910292 w 7757 6828404 d 3 131068 f 44 305 iot 5008 0 th 0 0 0 pt 0 inp 0 1 12.658 
+<6>[   12.671184] [0:            iod:  618] !@ Read_top(KB): binder:582_2(582) 3627488 
+<6>[   12.671209] [0:            iod:  618] !@ Write_top(KB): kworker/u20:4(321) 3691528 jbd2/sda34-8(606) 20 
+<6>[   12.776158] [3:  kworker/u20:1:   10] fps_qfs4008_work_func_debug: ldo:0,ipc:0,wuhb:0,tz:1,type:unknown,int:0,0,rst:0
+<6>[   12.816193] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, 62, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   12.876201] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, A4, 06, 90, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   12.876318] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] get_nvm_data_by_size: offset [0], length [31]
+<6>[   12.876333] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_fw_update_on_probe: tune_fix_ver [0011] afe_base [0005]
+<6>[   12.876343] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] sec_tclm_root_of_cal: root - 0(NONE)
+<6>[   12.876499] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_get_channel_info: RX:Sense(39) TX:Force(18) resolution:(IC)x:4095 y:4095, (DT)x:4095,y:4095
+<6>[   12.912154] [1:    kworker/1:1:  172] stm_ts_spi spi9.0: [sec_input] stm_ts_get_touch_function: touch_functions:61 ic_status:0
+<6>[   12.992218] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, 30, 61, 00, 00, 00, 03, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   13.000123] [4:  kworker/u20:4:  321] sec_bat_usb_conn_check_work: usb_conn_check_cnt(6)
+<6>[   13.002238] [4:  kworker/u20:4:  321] sec_usb_conn_slope_check: prev_usb_temp(314) -> cur_usb_temp(314), usb_temp_gap(0)
+<6>[   13.002241] [4:  kworker/u20:4:  321] sec_usb_conn_slope_check: usb_temp_sum(0), valid_temp_cnt(6)
+<6>[   13.002244] [4:  kworker/u20:4:  321] sec_usb_conn_gap_check: thm1_temp(314), thm2_temp(335), gap(0)
+<6>[   13.020193] [2:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 05, 02, 00, 00, 00, 00, 02, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   13.048182] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 15, 01, 00, 00, 00, 00, 01, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   13.076203] [0:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, 13, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   13.181483] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio pre-state(0x00)
+<6>[   13.181684] [1:irq/560-max7777:  675] max77775:max77775_irq_thread: irq[560] 560/492/0 irq_src=0x08 (FW32.00)
+<6>[   13.182472] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq_reg, complete [1], uicI=0, ccI=0, pdI=80, vdmI=0, vdmM=f0, sprI=0
+<6>[   13.182483] [1:irq/560-max7777:  675] max77775:max77775_irq_thread dump_reg, S1=27, S2=5, bcS=85, fwrev2=0, ccS1=a1, ccS2=8, pdS1=43, pdS2=6, sp1S=2, sp2S=1
+<6>[   13.182649] [1:irq/560-max7777:  675] max77775:max77775_irq_thread ic_alt_mode=0
+<6>[   13.182819] [1:irq/560-max7777:  675] max77775: max77775_pdmsg_irq: IRQ(520)_IN pdmsg: 43
+<6>[   13.182828] [1:irq/560-max7777:  675] max77775: max77775_pd_check_pdmsg:  pd_msg [43]
+<6>[   13.182835] [1:irq/560-max7777:  675] max77775: max77775_pdmsg_irq: IRQ(520)_OUT
+<6>[   13.182845] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio post-state(0x01)
+<6>[   13.184201] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, 62, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   13.187842] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio pre-state(0x00)
+<6>[   13.188011] [1:irq/560-max7777:  675] max77775:max77775_irq_thread: irq[560] 560/492/0 irq_src=0x08 (FW32.00)
+<6>[   13.188840] [2:irq/560-max7777:  675] max77775:max77775_irq_thread irq_reg, complete [1], uicI=0, ccI=0, pdI=1, vdmI=0, vdmM=f0, sprI=0
+<6>[   13.188853] [2:irq/560-max7777:  675] max77775:max77775_irq_thread dump_reg, S1=27, S2=5, bcS=85, fwrev2=0, ccS1=a1, ccS2=8, pdS1=43, pdS2=4, sp1S=2, sp2S=1
+<6>[   13.189033] [2:irq/560-max7777:  675] max77775:max77775_irq_thread ic_alt_mode=0
+<6>[   13.189211] [2:irq/560-max7777:  675] max77775: max77775_pd_rid:  RID_301K
+<6>[   13.189219] [2:irq/560-max7777:  675] max77775: max77775_ccic_event_work: usb: DIAES 4-2-4-0-0
+<6>[   13.189251] [2:irq/560-max7777:  675] max77775: max77775_check_rid: max77775_check_rid rid : 4, fct_id : 4
+<6>[   13.189261] [2:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio post-state(0x01)
+<6>[   13.189270] [3:  kworker/u20:1:   10] max77775: max77775_ccic_event_notifier: usb: dest=MUIC, id=ID_RID, attach=4, event=0
+<6>[   13.189281] [3:  kworker/u20:1:   10] pdic_notifier_notify: src:5 dest:4 id:02 rid:04
+<6>[   13.189289] [3:  kworker/u20:1:   10] TCM: manager_handle_pdic_notification: src:CCIC dest:MUIC id:ID_RID sub1:4 sub2:0 sub3:0
+<6>[   13.189300] [3:  kworker/u20:1:   10] TCM: manager_event_work src:CCIC dest:MUIC
+<6>[   13.189331] [3:  kworker/u20:1:   10] pdic_notifier_notify: notify done(0x0)
+<6>[   13.189338] [3:  kworker/u20:1:   10] TCM: manager_muic_event_notify: id:ID_RID sub1:4 sub2:0 sub3:0
+<6>[   13.189349] [3:  kworker/u20:1:   10] max77775_muic_handle_ccic_notification: Rcvd Noti=> action: 2 src:5 dest:4 id:2 sub[4 0 0]
+<6>[   13.189359] [3:  kworker/u20:1:   10] max77775_muic_handle_ccic_notification: PDIC_NOTIFY_ID_RID
+<6>[   13.189365] [3:  kworker/u20:1:   10] max77775_muic_handle_ccic_RID: src:5 dest:4 id:2 rid:4 sub2:0 sub3:0
+<6>[   13.189375] [3:  kworker/u20:1:   10] max77775_muic_handle_ccic_RID: do workqueue
+<6>[   13.189387] [3:  kworker/u20:1:   10] TCM: manager_muic_event_notify: done(0x0)
+<6>[   13.189400] [3:    kworker/3:1:  142] pdic_max77775: max77775_muic_handle_ccic_event
+<6>[   13.189667] [3:    kworker/3:1:  142] pdic_max77775: max77775_muic_detect_dev USBC1:0x27, USBC2:0x05, BC:0x85
+<6>[   13.189676] [3:    kworker/3:1:  142] pdic_max77775: max77775_muic_detect_dev adc:0x7 vbvolt:0x1 chgtyp:0x1 spchgtyp:0x0 sysmsg:0x5 vbadc:0x2 dcdtmo:0x1
+<6>[   13.189686] [3:    kworker/3:1:  142] pdic_param: is_lpcharge_pdic_param lpcharge=0
+<6>[   13.189857] [3:    kworker/3:1:  142] pdic_max77775: max77775_muic_update_adc_with_rid: adc(0x7->0x4) rid(4) rprd(0)
+<6>[   13.189867] [3:    kworker/3:1:  142] pdic_max77775: max77775_muic_check_new_dev vps table match found at i(4), JIG USB ON
+<6>[   13.189875] [3:    kworker/3:1:  142] pdic_max77775: max77775_muic_check_new_dev 22->24 switch_val[0x09]
+<6>[   13.189882] [3:    kworker/3:1:  142] pdic_max77775: max77775_muic_detect_dev ATTACHED
+<6>[   13.189889] [3:    kworker/3:1:  142] pdic_max77775: max77775_muic_handle_attach
+<6>[   13.189895] [3:    kworker/3:1:  142] pdic_max77775: max77775_muic_logically_detach attached(22)!=new(24), assume detach
+<6>[   13.189903] [3:    kworker/3:1:  142] [MUIC] muic_notifier_detach_attached_dev: (22)
+<6>[   13.189907] [3:    kworker/3:1:  142] [MUIC] muic_notifier_notify: CMD=0, DATA=22
+<6>[   13.189913] [3:    kworker/3:1:  142] muic_handle_cable_data_notification: MUIC uart type(0)
+<6>[   13.189983] [3:    kworker/3:1:  142] TCM: manager_handle_muic_notification: src:MUIC id:ID_ATTACH attach:0, cable_type:22
+<6>[   13.189992] [3:    kworker/3:1:  142] TCM: manager_event_work src:MUIC dest:BATTERY
+<6>[   13.190018] [3:    kworker/3:1:  142] exynos_cpupm_muic_notifier: JIG(22) is detached
+<6>[   13.190040] [4:  kworker/u20:1:   10] TCM: manager_event_notify: src:MUIC dest:BATTERY id:ID_ATTACH sub1:0 sub2:0 sub3:22
+<6>[   13.190055] [4:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: usb_typec_handle_notification: action:1 src:4, dest:2, id:1, sub1:0, sub2:0, sub3:22
+<6>[   13.190060] [4:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: usb_typec_handle_id_attach: cable_type:1, muic_cable_type:0
+<6>[   13.190064] [4:  kworker/u20:1:   10] sec_bat_set_misc_event: misc event before(0x0), after(0x0)
+<6>[   13.190084] [4:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: usb_typec_handle_notification: CMD[DETACH], CABLE_TYPE[1]
+<6>[   13.190089] [4:  kworker/u20:1:   10] TCM: manager_event_notify: notify done(0x0)
+<6>[   13.190095] [4:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: sec_bat_cable_work: Start
+<6>[   13.190097] [4:  kworker/u20:1:   10] sec_bat_set_current_event: current event before(0x40040000), after(0x40040004)
+<6>[   13.190099] [4:  kworker/u20:1:   10] sec_bat_set_misc_event: misc event before(0x0), after(0x0)
+<6>[   13.190230] [3:    kworker/3:1:  142] usb_notifier: muic_usb_handle_notification action=0, attached_dev=22
+<6>[   13.190237] [3:    kworker/3:1:  142] muic_handle_dock_notification: ignore(22)
+<6>[   13.190242] [3:    kworker/3:1:  142] [MUIC] muic_notifier_notify: notify done(0x0)
+<6>[   13.190246] [3:    kworker/3:1:  142] pdic_max77775: com_to_open
+<6>[   13.190253] [3:    kworker/3:1:  142] pdic_max77775: max77775_switch_path value(0x0)
+<6>[   13.190261] [3:    kworker/3:1:  142] max77775: is_empty_usbc_cmd_queue: usbc_cmd_queue Empty(T)
+<6>[   13.190268] [3:    kworker/3:1:  142] max77775: max77775_usbc_opcode_write: W->W opcode[0x06] write_length[2] read_length[0]
+<6>[   13.190276] [3:    kworker/3:1:  142] max77775: front_usbc_cmd: Opcode(0x06)
+<6>[   13.190283] [3:    kworker/3:1:  142] max77775: dequeue_usbc_cmd: Opcode(0x06) Response(0xff)
+<6>[   13.190291] [3:    kworker/3:1:  142] max77775: max77775_usbc_cmd_run: No ISR
+<6>[   13.190297] [3:    kworker/3:1:  142] max77775: max77775_i2c_opcode_write: opcode 0x6, write_length 3
+<6>[   13.190305] [3:    kworker/3:1:  142] max77775: opcode_write: 00000000: 06 00 00
+<6>[   13.190508] [0:  kworker/u20:1:   10] max77775_get_input_current_type: reg:(0x47), charging_current:(1800)
+<6>[   13.191036] [0:  kworker/u20:1:   10] max77775_set_charge_path : CHG_CNFG_12(0x68)
+<6>[   13.192867] [3:    kworker/3:1:  142] pdic_max77775: com_to_usb_ap
+<6>[   13.192879] [3:    kworker/3:1:  142] pdic_max77775: max77775_switch_path value(0x9)
+<6>[   13.192885] [0:  kworker/u20:1:   10] max77775: max77775_usbc_opcode_write: W->W opcode[0x57] write_length[1] read_length[0]
+<6>[   13.192895] [0:  kworker/u20:1:   10] max77775: front_usbc_cmd: Opcode(0xff)
+<6>[   13.192902] [0:  kworker/u20:1:   10] max77775: max77775_usbc_opcode_write: !!!current_cmd.opcode [0xff][0x06], read_op->opcode[0x57]
+<6>[   13.192910] [0:  kworker/u20:1:   10] max77775_set_fw_noautoibus : OPCODE(0x57) W_LENGTH(1) R_LENGTH(0) AUTOIBUS(0x1)
+<6>[   13.192911] [3:    kworker/3:1:  142] max77775: max77775_usbc_opcode_write: W->W opcode[0x06] write_length[2] read_length[0]
+<6>[   13.192918] [3:    kworker/3:1:  142] max77775: front_usbc_cmd: Opcode(0xff)
+<6>[   13.192923] [0:  kworker/u20:1:   10] max77775_irq_enable : irq: 502, en: 1, st: 0
+<6>[   13.192924] [3:    kworker/3:1:  142] max77775: max77775_usbc_opcode_write: !!!current_cmd.opcode [0xff][0x06], read_op->opcode[0x06]
+<6>[   13.192930] [3:    kworker/3:1:  142] [MUIC] muic_notifier_attach_attached_dev: (24)
+<6>[   13.192935] [3:    kworker/3:1:  142] [MUIC] muic_notifier_notify: CMD=1, DATA=24
+<6>[   13.192945] [3:    kworker/3:1:  142] muic_handle_cable_data_notification: MUIC uart type(1)
+<6>[   13.192985] [3:    kworker/3:1:  142] TCM: manager_handle_muic_notification: src:MUIC id:ID_ATTACH attach:1, cable_type:24
+<6>[   13.192994] [3:    kworker/3:1:  142] TCM: manager_handle_muic: JIG USB(24) Attached, PDIC: Attached
+<6>[   13.193001] [3:    kworker/3:1:  142] TCM: manager_usb_event_send(USB_ATTACH_UFP)
+<6>[   13.193008] [3:    kworker/3:1:  142] TCM: manager_event_work src:MANAGER dest:USB
+<6>[   13.193030] [3:    kworker/3:1:  142] TCM: manager_event_work src:MUIC dest:BATTERY
+<6>[   13.193034] [4:  kworker/u20:6:  325] TCM: manager_event_notify: src:MANAGER dest:USB id:ID_USB sub1:1 sub2:2 sub3:0
+<6>[   13.193041] [4:  kworker/u20:6:  325] usb_notifier: ccic_usb_handle_notification: Turn On Device(UFP)
+<6>[   13.193043] [4:  kworker/u20:6:  325] usb_notify: send_otg_notify event=vbus(1) enable=1
+<6>[   13.193048] [4:  kworker/u20:6:  325] usb_notify: send_otg_notify reserve event
+<6>[   13.193051] [4:  kworker/u20:6:  325] sec-battery samsung_mobile_device:battery: usb_typec_handle_notification: action:3 src:6, dest:1, id:3, sub1:1, sub2:2, sub3:0
+<6>[   13.193054] [4:  kworker/u20:6:  325] sec-battery samsung_mobile_device:battery: usb_typec_handle_notification: skip handler dest(1)
+<6>[   13.193054] [3:    kworker/3:1:  142] usb_notifier: muic_usb_handle_notification action=1, attached_dev=24
+<6>[   13.193057] [4:  kworker/u20:6:  325] TCM: manager_event_notify: notify done(0x0)
+<6>[   13.193060] [4:  kworker/u20:6:  325] TCM: manager_event_notify: src:MUIC dest:BATTERY id:ID_ATTACH sub1:1 sub2:0 sub3:24
+<6>[   13.193062] [3:    kworker/3:1:  142] muic_handle_dock_notification: ignore(24)
+<6>[   13.193064] [4:  kworker/u20:6:  325] sec-battery samsung_mobile_device:battery: usb_typec_handle_notification: action:1 src:4, dest:2, id:1, sub1:1, sub2:0, sub3:24
+<6>[   13.193066] [4:  kworker/u20:6:  325] [sec_bat_cable_check]ATTACHED(24)
+<6>[   13.193069] [3:    kworker/3:1:  142] [MUIC] muic_notifier_notify: notify done(0x0)
+<6>[   13.193070] [4:  kworker/u20:6:  325] sec-battery samsung_mobile_device:battery: usb_typec_handle_id_attach: cable_type:1, muic_cable_type:24
+<6>[   13.193071] [4:  kworker/u20:6:  325] sec_bat_set_misc_event: misc event before(0x0), after(0x0)
+<6>[   13.193074] [3:    kworker/3:1:  142] pdic_max77775: max77775_muic_handle_vbus <2>
+<6>[   13.193076] [4:  kworker/u20:6:  325] sec-battery samsung_mobile_device:battery: usb_typec_handle_notification: CMD[ATTACH], CABLE_TYPE[1]
+<6>[   13.193079] [4:  kworker/u20:6:  325] TCM: manager_event_notify: notify done(0x0)
+<6>[   13.193081] [3:    kworker/3:1:  142] vbus_notifier_handle: (2)->(2)
+<6>[   13.193725] [1:  kworker/u20:1:   10] max77775_set_sysovlo: check topsys irq mask(0xdf), enable(1)
+<6>[   13.193737] [1:  kworker/u20:1:   10] pca9481_chg_set_property: =========START=========
+<6>[   13.193742] [1:  kworker/u20:1:   10] pca9481_chg_set_property: prop=4, val=0
+<6>[   13.193766] [1:  kworker/u20:1:   10] pca9481_chg_set_property: End, ret=0
+<6>[   13.193777] [1:  kworker/u20:1:   10] CHGEN: refresh (VOTER_CABLE, 3, 0)
+<6>[   13.193783] [1:  kworker/u20:1:   10] sec_bat_set_charge set Charging-On mode
+<6>[   13.193868] [2:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio pre-state(0x00)
+<6>[   13.193965] [1:  kworker/u20:1:   10] sec_direct_chg_set_property: batt status(1)
+<6>[   13.193974] [1:  kworker/u20:1:   10] sec_direct_chg_check_charging_source: dc_retry_cnt(0)
+<6>[   13.193985] [1:  kworker/u20:1:   10] sec_direct_chg_check_charging_source:  S/C was selected! Not APDO(1, 1)
+<6>[   13.193992] [1:  kworker/u20:1:   10] sec_direct_chg_set_direct_charge: charger_mode is same(Charging-Off)
+<6>[   13.193999] [1:  kworker/u20:1:   10] sec_direct_chg_set_switching_charge: charger_mode(Charging-On->Charging-On)
+<6>[   13.194173] [2:irq/560-max7777:  675] max77775:max77775_irq_thread: irq[560] 560/492/0 irq_src=0x08 (FW32.00)
+<6>[   13.194358] [1:  kworker/u20:1:   10] max77775_chg_set_mode_state: current_mode(0x5), state(3)
+<6>[   13.194944] [1:  kworker/u20:5:  323] s2mps27-rtc s2mps27-rtc: s2m_rtc_read_time: 2023-01-01 12:00:11(0x01)PM
+<6>[   13.194954] [1:  kworker/u20:5:  323] pca9481_timer_work: timer id=0, charging_state=0, last_update_time=1672574411
+<6>[   13.194959] [1:  kworker/u20:5:  323] pca9481_timer_work: req_enable=0, timer id=0, charging_state=0
+<6>[   13.194970] [1:  kworker/u20:5:  323] pca9481_stop_charging: END, ret=0
+<6>[   13.195345] [0:  kworker/u20:1:   10] max77775_set_charge_path : CHG_CNFG_12(0x60)
+<6>[   13.195351] [0:  kworker/u20:1:   10] max77775_chg_set_mode_state: prev(0x5) -> current_mode(0x5)
+<6>[   13.196084] [2:irq/560-max7777:  675] max77775:max77775_irq_thread irq_reg, complete [1], uicI=80, ccI=0, pdI=0, vdmI=0, vdmM=f0, sprI=0
+<6>[   13.196097] [2:irq/560-max7777:  675] max77775:max77775_irq_thread dump_reg, S1=27, S2=5, bcS=85, fwrev2=0, ccS1=a1, ccS2=8, pdS1=43, pdS2=4, sp1S=2, sp2S=1
+<6>[   13.196272] [0:  kworker/u20:1:   10] max77775_chg_set_mode_state: CNFG_00 (0x15)
+<6>[   13.196282] [0:  kworker/u20:1:   10] sec_bat_cable_work: prev_cable_type(20)
+<6>[   13.196289] [0:  kworker/u20:1:   10] sec_bat_change_default_current: cable_type: 4(1,1), input: 475, output: 550
+<6>[   13.196295] [0:  kworker/u20:1:   10] sec_bat_change_default_current: cable_type: 3(1,1), input: 1800, output: 2100
+<6>[   13.196300] [0:  kworker/u20:1:   10] sec_bat_change_default_current: cable_type: 34(1,1), input: 400, output: 3400
+<6>[   13.196306] [0:  kworker/u20:1:   10] sec_bat_change_default_current: cable_type: 42(1,1), input: 400, output: 3400
+<6>[   13.196312] [0:  kworker/u20:1:   10] sec_bat_set_current_event: current event before(0x40040004), after(0x40040004)
+<6>[   13.196317] [0:  kworker/u20:1:   10] sec_bat_set_misc_event: misc event before(0x0), after(0x0)
+<6>[   13.196322] [0:  kworker/u20:1:   10] sec_bat_set_misc_event: misc event before(0x0), after(0x0)
+<6>[   13.196327] [0:  kworker/u20:1:   10] chg_retention_time_check: end time = 13
+<6>[   13.196331] [0:  kworker/u20:1:   10] chg_retention_time_check: retention time = 0 mins
+<6>[   13.196340] [0:  kworker/u20:1:   10] _sec_vote(cw_nocharge_type:5099): IV (VOTER_CABLE, 5000) -> (VOTER_DC_MODE, 9000)
+<6>[   13.196360] [0:  kworker/u20:1:   10] _sec_vote(cw_nocharge_type:5110): CHGEN (VOTER_CABLE, 3) -> (None, 1)
+<6>[   13.196366] [0:  kworker/u20:1:   10] sec_bat_set_charge set Charging-Off mode
+<6>[   13.196470] [2:irq/560-max7777:  675] max77775:max77775_irq_thread ic_alt_mode=0
+<6>[   13.196480] [2:irq/560-max7777:  675] max77775: max77775_apcmd_irq: IRQ(504)_IN
+<6>[   13.196683] [1:  kworker/u20:1:   10] sec_direct_chg_set_property: batt status(2)
+<6>[   13.196688] [1:  kworker/u20:1:   10] sec_bat_reset_step_charging
+<6>[   13.196694] [1:  kworker/u20:1:   10] sec_direct_chg_check_charging_source: dc_retry_cnt(0)
+<6>[   13.196698] [1:  kworker/u20:1:   10] sec_direct_chg_check_charging_source:  S/C was selected! charger_mode(1)
+<6>[   13.196704] [1:  kworker/u20:1:   10] sec_direct_chg_set_direct_charge: charger_mode is same(Charging-Off)
+<6>[   13.196714] [1:  kworker/u20:1:   10] sec_direct_chg_set_switching_charge: charger_mode(Charging-On->Charging-Off)
+<6>[   13.196876] [2:irq/560-max7777:  675] max77775: max77775_apcmd_irq:  [IN] sysmsg : 5
+<6>[   13.196885] [2:irq/560-max7777:  675] max77775: dequeue_usbc_cmd: Opcode(0xff) Response(0x06)
+<6>[   13.196894] [2:irq/560-max7777:  675] max77775: max77775_usbc_cmd_run: Apcmdres ISR !!!
+<6>[   13.197091] [0:  kworker/u20:1:   10] max77775_chg_set_mode_state: current_mode(0x5), state(1)
+<6>[   13.197605] [2:irq/560-max7777:  675] max77775: max77775_i2c_opcode_read: opcode 0x6, read_length 1, ret_error 0
+<6>[   13.197615] [2:irq/560-max7777:  675] max77775: opcode_read: 00000000: 06
+<6>[   13.197621] [2:irq/560-max7777:  675] max77775: dequeue_usbc_cmd: Opcode(0x57) Response(0xff)
+<6>[   13.197629] [2:irq/560-max7777:  675] max77775: max77775_usbc_cmd_run: No ISR
+<6>[   13.197635] [2:irq/560-max7777:  675] max77775: max77775_i2c_opcode_write: opcode 0x57, write_length 2
+<6>[   13.197643] [2:irq/560-max7777:  675] max77775: opcode_write: 00000000: 57 01
+<6>[   13.197814] [0:  kworker/u20:1:   10] max77775_set_charge_path : CHG_CNFG_12(0x60)
+<6>[   13.197819] [0:  kworker/u20:1:   10] max77775_chg_set_mode_state: prev(0x5) -> current_mode(0x4)
+<6>[   13.198416] [2:irq/560-max7777:  675] max77775: max77775_apcmd_irq: IRQ(504)_OUT
+<6>[   13.198427] [2:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio post-state(0x01)
+<6>[   13.198611] [0:  kworker/u20:1:   10] max77775_chg_set_mode_state: CNFG_00 (0x14)
+<6>[   13.198620] [0:  kworker/u20:1:   10] _sec_vote(cw_nocharge_type:5111): ICL (VOTER_CABLE, 1800) -> (None, 500)
+<6>[   13.198628] [0:  kworker/u20:1:   10] sec_direct_chg_set_input_current: called(500mA)
+<6>[   13.199103] [2:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio pre-state(0x00)
+<6>[   13.199134] [2:  kworker/u20:1:   10] [max77775_set_input_current] REG(0xc0) DATA(0x13), CURRENT(500)
+<6>[   13.199447] [1:  kworker/u20:1:   10] [max77775_set_input_current] REG(0xc1) DATA(0x13), CURRENT(500)
+<6>[   13.199640] [0:irq/560-max7777:  675] max77775:max77775_irq_thread: irq[560] 560/492/0 irq_src=0x08 (FW32.00)
+<6>[   13.200118] [1:  kworker/u20:1:   10] _sec_vote(cw_nocharge_type:5112): FCC (VOTER_CABLE, 2100) -> (None, 500)
+<6>[   13.200129] [1:  kworker/u20:1:   10] sec_direct_chg_set_charging_current: called(500mA) now_isApdo(0) cable_type(1)
+<6>[   13.200705] [0:irq/560-max7777:  675] max77775:max77775_irq_thread irq_reg, complete [1], uicI=80, ccI=0, pdI=0, vdmI=0, vdmM=f0, sprI=0
+<6>[   13.200716] [0:irq/560-max7777:  675] max77775:max77775_irq_thread dump_reg, S1=27, S2=5, bcS=85, fwrev2=0, ccS1=a1, ccS2=8, pdS1=43, pdS2=4, sp1S=2, sp2S=1
+<6>[   13.201198] [1:  kworker/u20:1:   10] [max77775_set_charge_current] REG(0xb9) DATA(0x07), CURRENT(500)
+<6>[   13.201204] [1:  kworker/u20:1:   10] sec_direct_chg_check_charging_source: dc_retry_cnt(0)
+<6>[   13.201208] [1:  kworker/u20:1:   10] sec_direct_chg_check_charging_source:  S/C was selected! charger_mode(1)
+<6>[   13.201212] [1:  kworker/u20:1:   10] set_charging_current: power(0), input(500), charge(500)
+<6>[   13.201228] [1:  kworker/u20:1:   10] _sec_vote(cw_nocharge_type:5099): IV (VOTER_DC_MODE, 9000) -> (None, 5000)
+<6>[   13.201240] [1:  kworker/u20:1:   10] _sec_vote(cw_nocharge_type:5119): FCC (None, 500) -> (VOTER_USB_100MA, 100)
+<6>[   13.201249] [1:  kworker/u20:1:   10] sec_direct_chg_set_charging_current: called(100mA) now_isApdo(0) cable_type(1)
+<6>[   13.201403] [0:irq/560-max7777:  675] max77775:max77775_irq_thread ic_alt_mode=0
+<6>[   13.201413] [0:irq/560-max7777:  675] max77775: max77775_apcmd_irq: IRQ(504)_IN
+<6>[   13.201885] [0:  kworker/u20:1:   10] [max77775_set_charge_current] REG(0xb9) DATA(0x01), CURRENT(100)
+<6>[   13.201891] [0:  kworker/u20:1:   10] sec_direct_chg_check_charging_source: dc_retry_cnt(0)
+<6>[   13.201896] [0:  kworker/u20:1:   10] sec_direct_chg_check_charging_source:  S/C was selected! charger_mode(1)
+<6>[   13.201900] [0:  kworker/u20:1:   10] set_charging_current: power(0), input(500), charge(100)
+<6>[   13.201906] [0:  kworker/u20:1:   10] _sec_vote(cw_nocharge_type:5120): ICL (None, 500) -> (VOTER_USB_100MA, 100)
+<6>[   13.201913] [0:  kworker/u20:1:   10] sec_direct_chg_set_input_current: called(100mA)
+<6>[   13.202063] [1:irq/560-max7777:  675] max77775: max77775_apcmd_irq:  [IN] sysmsg : 5
+<6>[   13.202070] [1:irq/560-max7777:  675] max77775: dequeue_usbc_cmd: Opcode(0xff) Response(0x57)
+<6>[   13.202078] [1:irq/560-max7777:  675] max77775: max77775_usbc_cmd_run: Apcmdres ISR !!!
+<6>[   13.202571] [1:  kworker/u20:1:   10] [max77775_set_input_current] REG(0xc0) DATA(0x03), CURRENT(100)
+<6>[   13.202775] [0:irq/560-max7777:  675] max77775: max77775_i2c_opcode_read: opcode 0x57, read_length 1, ret_error 0
+<6>[   13.202785] [0:irq/560-max7777:  675] max77775: opcode_read: 00000000: 57
+<6>[   13.202795] [0:irq/560-max7777:  675] max77775: dequeue_usbc_cmd: Opcode(0x06) Response(0xff)
+<6>[   13.202803] [0:irq/560-max7777:  675] max77775: max77775_usbc_cmd_run: No ISR
+<6>[   13.202810] [0:irq/560-max7777:  675] max77775: max77775_i2c_opcode_write: opcode 0x6, write_length 3
+<6>[   13.202817] [0:irq/560-max7777:  675] max77775: opcode_write: 00000000: 06 00 09
+<6>[   13.203091] [1:  kworker/u20:1:   10] [max77775_set_input_current] REG(0xc1) DATA(0x03), CURRENT(100)
+<6>[   13.203276] [1:  kworker/u20:1:   10] sec_bat_set_abnormal_ta_fcc: enable(0)
+<6>[   13.203279] [1:  kworker/u20:1:   10] sec_bat_reset_step_charging
+<6>[   13.203305] [1:  kworker/u20:1:   10] sec_bat_set_current_event: current event before(0x40040004), after(0x40040004)
+<6>[   13.203311] [1:  kworker/u20:1:   10] ICL: refresh (VOTER_USB_100MA, 100, 0)
+<6>[   13.203317] [1:  kworker/u20:1:   10] sec_direct_chg_set_input_current: called(100mA)
+<6>[   13.203585] [0:irq/560-max7777:  675] max77775: max77775_apcmd_irq: IRQ(504)_OUT
+<6>[   13.203596] [0:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio post-state(0x01)
+<6>[   13.204076] [2:  kworker/u20:1:   10] [max77775_set_input_current] REG(0xc0) DATA(0x03), CURRENT(100)
+<6>[   13.204266] [0:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio pre-state(0x00)
+<6>[   13.204418] [2:  kworker/u20:1:   10] [max77775_set_input_current] REG(0xc1) DATA(0x03), CURRENT(100)
+<6>[   13.204623] [0:  kworker/u20:1:   10] sec_wireless_otg_icl_control: is_otg_on=OFF
+<6>[   13.204630] [0:  kworker/u20:1:   10] _sec_vote(sec_bat_cable_work:5439): FCC (VOTER_USB_100MA, 100) -> (VOTER_USB_100MA, 100)
+<6>[   13.204637] [0:  kworker/u20:1:   10] _sec_vote(sec_bat_cable_work:5440): ICL (VOTER_USB_100MA, 100) -> (VOTER_USB_100MA, 100)
+<6>[   13.204655] [0:  kworker/u20:1:   10] sec_bat_cable_work: Status:Discharging, Sleep:No, Charging:No, Short Poll:No
+<6>[   13.204660] [0:  kworker/u20:1:   10] sec_bat_cable_work: Polling time is reset to 30 sec.
+<6>[   13.204687] [0:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: sec_bat_cable_work: End
+<6>[   13.204695] [0:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: sec_bat_cable_work: Start
+<6>[   13.204700] [0:  kworker/u20:1:   10] sec_bat_set_current_event: current event before(0x40040004), after(0x40040004)
+<6>[   13.204705] [0:  kworker/u20:1:   10] sec_bat_set_misc_event: misc event before(0x0), after(0x0)
+<6>[   13.204711] [0:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: cw_check_skip_condition: Cable is NOT Changed(1)
+<6>[   13.204717] [0:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: sec_bat_cable_work: End
+<6>[   13.204723] [0:  kworker/u20:1:   10] sec_bat_siop_level_work : set current by siop level(100), siop_step(1)
+<6>[   13.204807] [1:irq/560-max7777:  675] max77775:max77775_irq_thread: irq[560] 560/492/0 irq_src=0x08 (FW32.00)
+<6>[   13.206113] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq_reg, complete [1], uicI=80, ccI=0, pdI=0, vdmI=0, vdmM=f0, sprI=0
+<6>[   13.206124] [1:irq/560-max7777:  675] max77775:max77775_irq_thread dump_reg, S1=27, S2=5, bcS=85, fwrev2=0, ccS1=a1, ccS2=8, pdS1=43, pdS2=4, sp1S=2, sp2S=1
+<7>[   13.206350] [2:  kworker/u20:1:   10] max77775_fg_read_current: current=317mA
+<6>[   13.206766] [1:irq/560-max7777:  675] max77775:max77775_irq_thread ic_alt_mode=0
+<6>[   13.206775] [1:irq/560-max7777:  675] max77775: max77775_apcmd_irq: IRQ(504)_IN
+<7>[   13.207003] [0:  kworker/u20:1:   10] max77775_fg_read_avg_current: avg_current=-368mA
+<6>[   13.207424] [1:irq/560-max7777:  675] max77775: max77775_apcmd_irq:  [IN] sysmsg : 5
+<6>[   13.207432] [1:irq/560-max7777:  675] max77775: dequeue_usbc_cmd: Opcode(0xff) Response(0x06)
+<6>[   13.207439] [1:irq/560-max7777:  675] max77775: dequeue_usbc_cmd: front->next = NULL
+<6>[   13.207446] [1:irq/560-max7777:  675] max77775: is_empty_usbc_cmd_queue: usbc_cmd_queue Empty(T)
+<6>[   13.207458] [1:irq/560-max7777:  675] max77775: max77775_usbc_cmd_run: Apcmdres ISR !!!
+<7>[   13.207878] [0:  kworker/u20:1:   10] max77775_fg_read_avg_current: avg_current=-368mA
+<6>[   13.208062] [1:irq/560-max7777:  675] max77775: max77775_i2c_opcode_read: opcode 0x6, read_length 1, ret_error 0
+<6>[   13.208084] [1:irq/560-max7777:  675] max77775: opcode_read: 00000000: 06
+<6>[   13.208088] [1:irq/560-max7777:  675] max77775: is_empty_usbc_cmd_queue: usbc_cmd_queue Empty(T)
+<6>[   13.208094] [1:irq/560-max7777:  675] max77775: max77775_usbc_cmd_run: Queue, Empty
+<6>[   13.208101] [1:irq/560-max7777:  675] max77775: max77775_apcmd_irq: IRQ(504)_OUT
+<6>[   13.208109] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio post-state(0x01)
+<7>[   13.208535] [0:  kworker/u20:1:   10] max77775_fg_read_current: current=317mA
+<7>[   13.212996] [2:  kworker/u20:1:   10] max77775_fg_write_temp: temperature to (335, 0x2180)
+<7>[   13.213818] [3:  kworker/u20:1:   10] max77775_fg_read_avg_current: avg_current=-368mA
+<7>[   13.213823] [3:  kworker/u20:1:   10] max77775_get_fg_soc: soc(581)
+<6>[   13.213828] [3:  kworker/u20:1:   10] max77775_fg_get_scaled_capacity : capacity_max (1000) scaled capacity(58.1), raw_soc(58.1)
+<7>[   13.214043] [1:  kworker/u20:1:   10] max77775_fg_read_rawsoc: raw capacity (0.01%) (5816)
+<7>[   13.214050] [1:  kworker/u20:1:   10] max77775_fg_read_rawsoc: raw capacity (5816), data(0x3a2a)
+<6>[   13.214458] [1:  kworker/u20:1:   10] max77775_fg_read_qh : QH(-2500)
+<6>[   13.214464] [1:  kworker/u20:1:   10] max77775_fg_check_vempty_recover_time: check vempty time(6, 7)
+<6>[   13.214469] [1:  kworker/u20:1:   10] max77775_fg_get_atomic_capacity : NOW(58), OLD(58)
+<6>[   13.214479] [1:  kworker/u20:1:   10] sec_bat_get_battery_info:Vnow(3949mV),Vavg(3941mV),Inow(317mA),Iavg(-368mA),Isysavg(1329mA),Imax(100mA),Ichg(100mA),SOC(58%),Tbat(335),Tusb(313),Tchg(431),Twpc(335),Tblkt(0),Tlrp(0),Tdchg(0)
+<6>[   13.214952] [2:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: sec_bat_cisd_check: [CISD] CAP_NOM 3880mAh
+<6>[   13.214961] [2:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: sec_bat_cisd_check: [CISD] RC0 0x9
+<3>[   13.214971] [2:  kworker/u20:1:   10] sec_bat_thermal_check: co_c3: 0, c3_c2: 50, c2_c1: 150, c1_no: 180, no_wa: 420, wa_ov: 500, tz(NORMAL)
+<6>[   13.214980] [2:  kworker/u20:1:   10] sec_bat_set_current_event: current event before(0x40040004), after(0x40040004)
+<6>[   13.214987] [2:  kworker/u20:1:   10] sec_bat_set_current_event: current event before(0x40040004), after(0x40040000)
+<6>[   13.216221] [1:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 05, 01, 00, 00, 00, 00, 01, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   13.220545] [1:  kworker/u20:1:   10] max77775_charger max77775_test_read[B1~C8] : [0xb1]0x3a, [0xb2]0xdf, [0xb3]0xe0, [0xb4]0x31, [0xb5]0x00, [0xb6]0xff, [0xb7]0x14, [0xb8]0x78, [0xb9]0x41, [0xba]0x83, [0xbb]0x28, [0xbc]0x30, [0xbd]0xec, [0xbe]0x34, [0xbf]0x1a, [0xc0]0x83, [0xc1]0x03, [0xc2]0x00, [0xc3]0x60, [0xc4]0x33, [0xc5]0xa3, [0xc6]0xc2, [0xc7]0x8c, [0xc8]0x00, 
+<6>[   13.220998] [0:  kworker/u20:1:   10] max77775_chg_monitor_work: [CHG] MODE(0x4), B2SOVRC(0x0), otg_on(0)
+<6>[   13.221011] [0:  kworker/u20:1:   10] max77775_check_mode_status: cv_mode_check(0)
+<6>[   13.221023] [0:  kworker/u20:1:   10] pca9481_chg_get_property: CHARGER_STATUS(NO_CHARGING)
+<6>[   13.221030] [0:  kworker/u20:1:   10] [PASS-THROUGH]:sb_pt_monitor: end - step = None
+<6>[   13.221166] [0:  kworker/u20:1:   10] s2mps28-gpio s2mps28-2-gpio: [SUB2_PMIC] get_s2mps28_gpio_info: pin5: (0x4:0x8), (0xa:0x1)
+<6>[   13.221176] [0:  kworker/u20:1:   10] s2mps28-gpio s2mps28-2-gpio: [SUB2_PMIC] s2mps28_gpio_get: pin5: DAT(low)
+<6>[   13.221198] [0:  kworker/u20:1:   10] sec_bat_monitor_work: Status(Discharging), mode(None), Health(Good), Cable(NONE, NONE, 24, 0), rp(0), HV(NONE), flash(0), mst(0), phm(0), lcd(1), slate(0), store(0), siop_level(100), sleep_mode(0), Cycle(-1, -1)
+<6>[   13.221219] [0:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: sec_bat_set_polling: Polling time 30/30 sec.
+<7>[   13.221491] [0:    kworker/0:2:  667] max77775_fg_read_current: current=317mA
+<6>[   13.221896] [0:    kworker/0:2:  667] max77775_fg_read_vcell: VCELL(3949)mV, data(0xc57a)
+<7>[   13.221903] [0:    kworker/0:2:  667] max77775_fg_read_avg_current: avg_current=-368mA
+<7>[   13.222299] [0:    kworker/0:2:  667] max77775_fg_read_current: current=317mA
+<7>[   13.222896] [0:    kworker/0:2:  667] max77775_fg_read_avg_current: avg_current=-368mA
+<6>[   13.244192] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, A0, 00, 01, 00, 00, 01, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   13.244212] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_set_scanmode: 0x01
+<6>[   13.244220] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_hw_init: Initialized
+<6>[   13.244313] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_get_custom_library: aod_active_area - top:174, edge:75, bottom:174
+<6>[   13.244403] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] sec_input_set_fod_info: vi_event:0, x:18, y:19, size:43
+<6>[   13.244488] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_get_custom_library: sponge_mode 0x00
+<3>[   13.244497] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_set_custom_library: Sponge (0x00)
+<6>[   13.244611] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_set_custom_library: Sponge_01 (0x00)
+<6>[   13.244798] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_set_custom_library: sponge_inf_dump:1, sponge_dump_format:10, sponge_dump_event:37
+<6>[   13.244807] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_probe: request_irq = 449
+<6>[   13.245188] [3: irq/449-stm_ts:  683] stm_ts_spi spi9.0: [sec_input] stm_ts_irq_thread:  event 43 15 01 00 00 00 00 00 00 00 00 00 00 00 00 00
+<6>[   13.245571] [3:  kworker/u20:2:   87] [sec_input]: sec_cmd_init create sec_fac_attr_group: done
+<6>[   13.245593] [3:  kworker/u20:2:   87] [sec_input]: sec_cmd_init create vendor_attr_group: done
+<6>[   13.245601] [3:  kworker/u20:2:   87] [sec_input]: sec_cmd_init create sec_fac_common_attr_group: done
+<6>[   13.245605] [3:  kworker/u20:2:   87] tsp: [sec_input] sec_cmd_init: done
+<6>[   13.245611] [3:  kworker/u20:2:   87] tsp: [sec_input] sec_cmd_send_event_to_user: time:TIMESTAMP=13233, feature:FEATURE=TSP, test:TEST=NULL, result:RESULT=PROBE_DONE
+<6>[   13.245667] [3:  kworker/u20:2:   87] vbus_notifier_register: listener=1 register
+<6>[   13.245674] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_vbus_notification: enabled
+<3>[   13.245725] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_probe: done
+<6>[   13.245735] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_rawdata_init: sysfs_create_group: ret: 0
+<6>[   13.245831] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_rawdata_init: misc_register: ret: 0
+<6>[   13.245841] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_read_rawdata_address: alloc rawdata buffer
+<6>[   13.245867] [3:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_read_rawdata_address
+<6>[   13.247323] [0:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio pre-state(0x00)
+<6>[   13.247513] [0:irq/560-max7777:  675] max77775:max77775_irq_thread: irq[560] 560/492/0 irq_src=0x08 (FW32.00)
+<6>[   13.248292] [0:irq/560-max7777:  675] max77775:max77775_irq_thread irq_reg, complete [1], uicI=10, ccI=0, pdI=0, vdmI=0, vdmM=f0, sprI=0
+<6>[   13.248306] [0:irq/560-max7777:  675] max77775:max77775_irq_thread dump_reg, S1=37, S2=5, bcS=85, fwrev2=0, ccS1=a1, ccS2=8, pdS1=43, pdS2=4, sp1S=2, sp2S=1
+<6>[   13.248471] [0:irq/560-max7777:  675] max77775:max77775_irq_thread ic_alt_mode=0
+<6>[   13.248480] [0:irq/560-max7777:  675] pdic_max77775: max77775_muic_irq irq:514 (muic-vbadc)
+<6>[   13.248729] [0:irq/560-max7777:  675] pdic_max77775: max77775_muic_detect_dev USBC1:0x37, USBC2:0x05, BC:0x85
+<6>[   13.248738] [0:irq/560-max7777:  675] pdic_max77775: max77775_muic_detect_dev adc:0x7 vbvolt:0x1 chgtyp:0x1 spchgtyp:0x0 sysmsg:0x5 vbadc:0x3 dcdtmo:0x1
+<6>[   13.248747] [0:irq/560-max7777:  675] pdic_max77775: max77775_muic_detect_dev vbadc irq(514), return
+<6>[   13.248757] [0:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio post-state(0x01)
+<6>[   13.304233] [2:  kworker/u20:2:   87] stm_ts_spi spi9.0: [sec_input] stm_ts_read_rawdata_address: rawdata address 0x6F 0xCE
+<6>[   13.306928] [3: irq/449-stm_ts:  683] stm_ts_spi spi9.0: [sec_input] stm_ts_irq_thread: echo event 43 01 3F 01 00 00 00 01 00 00 00 00 00 00 00 00
+<6>[   13.306944] [3: irq/449-stm_ts:  683] stm_ts_spi spi9.0: [sec_input] stm_ts_irq_thread: echo event 43 01 A4 06 01 00 00 00 00 00 00 00 00 00 00 00
+<6>[   13.331299] [3: irq/449-stm_ts:  683] stm_ts_spi spi9.0: [sec_input] stm_ts_irq_thread:  event 43 11 01 00 00 00 00 00 00 00 00 00 00 00 00 00
+<6>[   13.388147] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, A0, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   13.388168] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_set_scanmode: 0x00
+<6>[   13.567431] [4:      watchdogd:  581] s3c2410-wdt 10040000.watchdog_cl0: Watchdog cluster 0 keepalive!, old_wtcnt = a9d4, wtcnt = fec2
+<6>[   13.568582] [4:      watchdogd:  581] s2mps27-rtc s2mps27-rtc: s2m_rtc_read_time: 2023-01-01 12:00:12(0x01)PM
+<6>[   13.568589] [4:      watchdogd:  581] Watchdog: secdbg_wdd_ping_handler RTC 2023-01-01 12:00:12 UTC
+<6>[   13.744150] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, 62, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   13.800113] [5:  kworker/u20:4:  321] [SHUB]      debug_work_func( 131) :  (2023/01/01 12:00:12) FW(0):25050800, Sensor state: 0x3f5fc7cfa4fc976, 0x0, En: 0x0, 0x0, Reset cnt: 0[0 : C 0(0, 0), N 0, 0, 0], Cal result : [M:N, P:N]
+<6>[   13.804143] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, A4, 06, 90, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   13.804239] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] get_nvm_data_by_size: offset [0], length [31]
+<6>[   13.804252] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] sec_tclm_get_nvm_all: cal_count:1, pos:4(LCIA), hist_count:1, lastp:0
+<6>[   13.804263] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] sec_tclm_position_history: [Now] LCIA1
+<6>[   13.804272] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] sec_tclm_position_history: [Old] O42
+<6>[   13.804281] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_read_info_work: sec_tclm_check_cal_case ret: 0 
+<6>[   14.024160] [5:  kworker/u20:4:  321] sec_bat_usb_conn_check_work: usb_conn_check_cnt(7)
+<6>[   14.027192] [5:  kworker/u20:4:  321] sec_usb_conn_slope_check: prev_usb_temp(313) -> cur_usb_temp(313), usb_temp_gap(0)
+<6>[   14.027195] [5:  kworker/u20:4:  321] sec_usb_conn_slope_check: usb_temp_sum(0), valid_temp_cnt(7)
+<6>[   14.027197] [5:  kworker/u20:4:  321] sec_usb_conn_gap_check: thm1_temp(313), thm2_temp(335), gap(0)
+<6>[   14.056092] [8:    kworker/8:3:  113] usb_notify: reserve_state_check +
+<6>[   14.056100] [8:    kworker/8:3:  113] usb_notify: reserve_state_check after wait
+<6>[   14.056104] [8:    kworker/8:3:  113] usb_notify: reserve_state_check booting delay finished
+<6>[   14.056107] [8:    kworker/8:3:  113] usb_notify: reserve_state_check event=vbus(1) enable=1
+<6>[   14.056110] [8:    kworker/8:3:  113] usb_notify: otg_notifier_callback event=vbus(1)
+<6>[   14.056123] [8:    kworker/8:3:  113] usb_notify: set_notify_disable prev=block_off(0) => disable=block_host(1)
+<6>[   14.056128] [8:    kworker/8:3:  113] usb_notify: send_external_notify: cmd=host_block_pre_fast(9), data=1
+<6>[   14.056132] [8:    kworker/8:3:  113] pdic_handle_usb_external_notifier_notification : action=9 , enable=1
+<6>[   14.056135] [5:  kworker/u20:4:  321] usb_notify: otg_notify_state+ event=vbus(1), enable=on
+<6>[   14.056136] [8:    kworker/8:3:  113] usb_notify: send_external_notify: notify done(0x0)
+<6>[   14.056138] [8:    kworker/8:3:  113] usb_notify: send_otg_notify event=disable_host_notify(16) enable=1
+<6>[   14.056140] [8:    kworker/8:3:  113] usb_notify: otg_notifier_callback event=disable_host_notify(16)
+<6>[   14.056153] [8:    kworker/8:3:  113] usb_notify: reserve_state_check -
+<6>[   14.062178] [5:  kworker/u20:4:  321] usb_notifier: exynos_set_peripheral usb attached
+<6>[   14.062182] [5:  kworker/u20:4:  321] usb_notifier: check_usb_vbus_state vbus state = 1
+<6>[   14.062964] [5:  kworker/u20:4:  321] usb_notifier: check_usb_vbus_state: get the 17900000.usb platform_device
+<6>[   14.062987] [5:    kworker/5:1:  174] exynos-dwc3 17900000.usb: dwc3_exynos_rsw_work
+<6>[   14.062991] [5:    kworker/5:1:  174] dwc3_otg_run_sm System resume Done!!
+<6>[   14.062993] [5:    kworker/5:1:  174] dwc3_otg_statemachine otg->state: 1 fsm->b_sess_vld 1
+<6>[   14.062997] [5:    kworker/5:1:  174] dwc3 17900000.dwc3: Turn on gadget
+<6>[   14.063003] [5:    kworker/5:1:  174] phy_exynos_usbdrd 178a0000.phy: exynos_usbdrd_utmi_tune
+<6>[   14.063006] [5:    kworker/5:1:  174] phy_exynos_usbdrd 178a0000.phy: exynos_usbdrd_pipe3_tune
+<6>[   14.063009] [5:    kworker/5:1:  174] dwc3 17900000.dwc3: pm_qos set hsi0 value = 200000
+<6>[   14.063027] [5:  kworker/u20:4:  321] usb_notify: otg_notify_state- event=vbus, cable=vbus
+<6>[   14.063034] [5:  kworker/u20:4:  321] usb_notify: otg_notify_state+ event=disable_host_notify(16), enable=on
+<6>[   14.063038] [5:  kworker/u20:4:  321] usb_notify: send_external_notify: cmd=host_block_pre(3), data=1
+<6>[   14.063042] [5:  kworker/u20:4:  321] pdic_handle_usb_external_notifier_notification : action=3 , enable=1
+<6>[   14.063045] [5:  kworker/u20:4:  321] max77775: max77775_set_enable_alternate_mode: is_first_booting  : 1 mode 4
+<6>[   14.063050] [5:  kworker/u20:4:  321] max77775: is_empty_usbc_cmd_queue: usbc_cmd_queue Empty(T)
+<6>[   14.063053] [5:  kworker/u20:4:  321] max77775: max77775_usbc_opcode_write: W->W opcode[0x55] write_length[1] read_length[1]
+<6>[   14.063057] [5:  kworker/u20:4:  321] max77775: front_usbc_cmd: Opcode(0x55)
+<6>[   14.063059] [5:  kworker/u20:4:  321] max77775: dequeue_usbc_cmd: Opcode(0x55) Response(0xff)
+<6>[   14.063063] [5:  kworker/u20:4:  321] max77775: max77775_usbc_cmd_run: No ISR
+<6>[   14.063065] [5:  kworker/u20:4:  321] max77775: max77775_i2c_opcode_write: opcode 0x55, write_length 2
+<6>[   14.063069] [5:  kworker/u20:4:  321] max77775: opcode_write: 00000000: 55 01
+<6>[   14.063211] [5:    kworker/5:1:  174] dwc3_otg_start_gadget: set BIT(20) event buffer flags
+<6>[   14.063353] [5:  kworker/u20:4:  321] max77775: max77775_set_enable_alternate_mode: alternate mode is stopped! enable srccap 
+<6>[   14.063358] [5:  kworker/u20:4:  321] usb_notify: send_external_notify: notify done(0x0)
+<6>[   14.063361] [5:  kworker/u20:4:  321] usb_notify: send_external_notify: cmd=host_block_post(4), data=1
+<6>[   14.063364] [5:  kworker/u20:4:  321] pdic_handle_usb_external_notifier_notification : action=4 , enable=1
+<6>[   14.063366] [5:  kworker/u20:4:  321] usb_notify: send_external_notify: notify done(0x0)
+<6>[   14.063369] [5:  kworker/u20:4:  321] usb_notify: otg_notify_state- event=disable_host_notify, cable=vbus
+<6>[   14.064037] [0:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio pre-state(0x00)
+<6>[   14.064240] [1:irq/560-max7777:  675] max77775:max77775_irq_thread: irq[560] 560/492/0 irq_src=0x08 (FW32.00)
+<6>[   14.065167] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq_reg, complete [1], uicI=80, ccI=0, pdI=0, vdmI=0, vdmM=f0, sprI=0
+<6>[   14.065182] [1:irq/560-max7777:  675] max77775:max77775_irq_thread dump_reg, S1=37, S2=5, bcS=85, fwrev2=0, ccS1=a1, ccS2=9, pdS1=43, pdS2=4, sp1S=2, sp2S=1
+<6>[   14.065381] [1:irq/560-max7777:  675] max77775:max77775_irq_thread ic_alt_mode=1
+<6>[   14.065395] [1:irq/560-max7777:  675] max77775: max77775_apcmd_irq: IRQ(504)_IN
+<6>[   14.065610] [1:irq/560-max7777:  675] max77775: max77775_apcmd_irq:  [IN] sysmsg : 5
+<6>[   14.065619] [1:irq/560-max7777:  675] max77775: dequeue_usbc_cmd: Opcode(0xff) Response(0x55)
+<6>[   14.065627] [1:irq/560-max7777:  675] max77775: dequeue_usbc_cmd: front->next = NULL
+<6>[   14.065635] [1:irq/560-max7777:  675] max77775: is_empty_usbc_cmd_queue: usbc_cmd_queue Empty(T)
+<6>[   14.065644] [1:irq/560-max7777:  675] max77775: max77775_usbc_cmd_run: Apcmdres ISR !!!
+<6>[   14.066064] [1:irq/560-max7777:  675] max77775: max77775_i2c_opcode_read: opcode 0x55, read_length 2, ret_error 0
+<6>[   14.066074] [1:irq/560-max7777:  675] max77775: opcode_read: 00000000: 55 11
+<6>[   14.066082] [1:irq/560-max7777:  675] max77775: is_empty_usbc_cmd_queue: usbc_cmd_queue Empty(T)
+<6>[   14.066089] [1:irq/560-max7777:  675] max77775: max77775_usbc_cmd_run: Queue, Empty
+<6>[   14.066096] [1:irq/560-max7777:  675] max77775: max77775_apcmd_irq: IRQ(504)_OUT
+<6>[   14.066107] [1:irq/560-max7777:  675] max77775:max77775_irq_thread irq gpio post-state(0x01)
+<6>[   14.120177] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, 62, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<3>[   14.172469] [5:    kworker/5:1:  174] Can't wait gadget start!
+<6>[   14.172482] [5:    kworker/5:1:  174] exynos RPM Usage Count: 0
+<6>[   14.172484] [5:    kworker/5:1:  174] core RPM Usage Count: 0
+<6>[   14.172487] [5:    kworker/5:1:  174] core RPM runtime_status: 2
+<6>[   14.172490] [5:    kworker/5:1:  174] dwc3_otg_start_gadget 804
+<6>[   14.172895] [5:    kworker/5:1:  174] exynos_usbdrd_get_struct: get the 178a0000.phy platform_device
+<6>[   14.172904] [5:    kworker/5:1:  174] exynos_usbdrd_ldo_external_control ldo = 1
+<6>[   14.172910] [5:    kworker/5:1:  174] phy_exynos_usbdrd 178a0000.phy: Turn on LDO
+<6>[   14.174750] [5:    kworker/5:1:  174] exynos-dwc3 17900000.usb: dwc3_exynos_runtime_resume
+<6>[   14.174777] [5:    kworker/5:1:  174] exynos-dwc3 17900000.usb: sclk_rate is not defined...Use default value(19.2Mhz)
+<6>[   14.174781] [5:    kworker/5:1:  174] exynos-dwc3 17900000.usb: Set USB Source clock to 19500000 hz
+<6>[   14.174806] [5:    kworker/5:1:  174] exynos-dwc3 17900000.usb: Changed USB Source clock 19200000
+<6>[   14.174811] [5:    kworker/5:1:  174] dwc3_otg_start_gadget 811
+<6>[   14.174816] [5:    kworker/5:1:  174] dwc3_runtime_resume+++
+<6>[   14.174825] [5:    kworker/5:1:  174] dwc3_core_init called
+<6>[   14.174835] [5:    kworker/5:1:  174] exynos_usbdrd_utmi_init: +++
+<6>[   14.178004] [5:    kworker/5:1:  174] [USB_PHY] ptn3222_power REV_ID=A4
+<6>[   14.178104] [5:    kworker/5:1:  174] [USB_PHY] usb2_rx_control : 0x30
+<6>[   14.178203] [5:    kworker/5:1:  174] [USB_PHY] usb2_tx_control1 : 0x21
+<6>[   14.178301] [5:    kworker/5:1:  174] [USB_PHY] usb2_tx_control2 : 0x62
+<6>[   14.178399] [5:    kworker/5:1:  174] [USB_PHY] usb2_termination : 0x2
+<6>[   14.178501] [5:    kworker/5:1:  174] [USB_PHY] usb2_disconnect_threshold : 0x0
+<6>[   14.178600] [5:    kworker/5:1:  174] [USB_PHY] squelch_delay_control : 0x5d
+<6>[   14.179627] [5:    kworker/5:1:  174] phy_exynos_eusb_initiate: 19.2
+<6>[   14.183184] [5:    kworker/5:1:  174] exynos_usbdrd_utmi_init: ---
+<6>[   14.183196] [5:    kworker/5:1:  174] phy_exynos_usbdrd 178a0000.phy: exynos_usbdrd_pipe3_init: phy port[1]
+<6>[   14.183629] [5:    kworker/5:1:  174]  PHY Boot mode :RAM mode
+<6>[   14.184145] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, A4, 06, 90, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   14.184193] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] get_nvm_data_by_size: offset [0], length [1]
+<6>[   14.184205] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_read_info_work: fac test result 00
+<6>[   14.212143] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 05, 01, 00, 00, 00, 00, 01, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   14.240141] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, A0, 00, 01, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   14.240159] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_set_scanmode: 0x01
+<6>[   14.240170] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] run_rawdata_read_all: start (noise:0, wet:0, tc:0)##
+<6>[   14.240181] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] run_high_frequency_rawcap_read
+<6>[   14.268144] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 15, 01, 00, 00, 00, 00, 01, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   14.272253] [5:    kworker/5:1:  174] PMA version:0x4604
+<6>[   14.272274] [5:    kworker/5:1:  174] PCS ID:0x6790
+<6>[   14.272312] [5:    kworker/5:1:  174] Firmware ID:0x60c3, 0x069e
+<6>[   14.272538] [5:    kworker/5:1:  174] dwc3_core_soft_reset
+<6>[   14.296159] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, A0, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   14.296178] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_set_scanmode: 0x00
+<6>[   14.300086] [5:    kworker/5:1:  174] dwc3_ref_clk_period period: 0x00000034
+<6>[   14.300089] [5:    kworker/5:1:  174] dwc3_ref_clk_period rate: 19200000
+<6>[   14.300092] [5:    kworker/5:1:  174] dwc3_ref_clk_period GUCTL: 0x0d016802
+<6>[   14.300094] [5:    kworker/5:1:  174] dwc3_ref_clk_period GFLADJ: 0x8c80c820
+<6>[   14.300103] [5:    kworker/5:1:  174] dwc3_runtime_resume---
+<6>[   14.300108] [5:    kworker/5:1:  174] dwc3_core_config: sclk is 19 MHz
+<6>[   14.300116] [5:    kworker/5:1:  174] dwc3_exynos_core_init: sclk is 19 MHz
+<6>[   14.300118] [5:    kworker/5:1:  174] dwc3_exynos_core_init GUCTL: 0x0d0168c8
+<6>[   14.300120] [5:    kworker/5:1:  174] dwc3_exynos_core_init GFLADJ: 0x8c80c820
+<6>[   14.300122] [5:    kworker/5:1:  174] usb_tpmon_open
+<6>[   14.300123] [5:    kworker/5:1:  174] Intialization USB TPMON data.
+<6>[   14.300124] [5:    kworker/5:1:  174] Disable USB U1/U2 for performance.
+<6>[   14.300126] [5:    kworker/5:1:  174] Set MO4/BL16
+<6>[   14.300129] [5:    kworker/5:1:  174] DWC3_GSBUSCFG0 0x 2222000f
+<6>[   14.300131] [5:    kworker/5:1:  174] DWC3_GSBUSCFG1 0x 00002f00
+<6>[   14.300133] [5:    kworker/5:1:  174] dwc3_otg_statemachine otg->state: 3 fsm->b_sess_vld 1
+<6>[   14.444148] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 03, 00, 00, 00, 00, 00, 00, 01, 00, 00, 00, 00, 00, 00, 00, 00
+<14>[   14.451211] [7:   binder:582_2:  582] MetadataCrypt: Mounting metadata-encrypted filesystem : /data
+<14>[   14.451311] [7:   binder:582_2:  582] MetadataCrypt: fs_mgr_do_mount ++
+<6>[   14.453364] [2:    kworker/2:2:  483] binder: binder_deferred_func start [2, 30853258, 0, 16407224, 0, 0, 10627426739, 0, 10625493962]
+<6>[   14.453417] [2:    kworker/2:2:  483] binder: binder_deferred_func end(count:2) [2, 30907399, 0, 16407224, 0, 0, 10627426739, 0, 10625493962]
+<6>[   14.455392] [2:    kworker/2:2:  483] binder: binder_deferred_func start [2, 30961187, 0, 16407224, 0, 0, 10629346935, 0, 10627414158]
+<6>[   14.455408] [2:    kworker/2:2:  483] binder: binder_deferred_func end(count:2) [2, 30977711, 0, 16407224, 0, 0, 10629346935, 0, 10627414158]
+<14>[   14.467788] [7:   binder:582_2:  582] fsck.f2fs: Info: Automatic fix mode enabled.
+<14>[   14.469303] [7:   binder:582_2:  582] fsck.f2fs: Info: not exist /proc/version!
+<14>[   14.469357] [7:   binder:582_2:  582] fsck.f2fs: Running fsck.f2fs on /dev/block/mapper/userdata
+<14>[   14.470448] [5:   binder:582_2:  582] fsck.f2fs: Info: MKFS version
+<14>[   14.470455] [5:   binder:582_2:  582] fsck.f2fs:   "6.8.0-52-generic"
+<14>[   14.470459] [5:   binder:582_2:  582] fsck.f2fs: Info: FSCK version
+<14>[   14.470462] [5:   binder:582_2:  582] fsck.f2fs:   from "6.1.138-android14-11"
+<14>[   14.470464] [5:   binder:582_2:  582] fsck.f2fs:     to "6.1.138-android14-11"
+<14>[   14.470468] [5:   binder:582_2:  582] fsck.f2fs: Info: superblock features = 3499 : encrypt extra_attr project_quota quota verity casefold compression
+<14>[   14.470496] [5:   binder:582_2:  582] fsck.f2fs: Info: superblock encrypt level = 0, salt = 00000000000000000000000000000000
+<14>[   14.470529] [5:   binder:582_2:  582] fsck.f2fs: Info: Segments per section = 1
+<14>[   14.470533] [5:   binder:582_2:  582] fsck.f2fs: Info: Sections per zone = 1
+<14>[   14.470557] [5:   binder:582_2:  582] fsck.f2fs: Info: total FS sectors = 58734592 (229432 MB)
+<14>[   14.470845] [5:   binder:582_2:  582] fsck.f2fs: 	Invalid CP CRC offset: 0
+<14>[   14.471095] [5:   binder:582_2:  582] fsck.f2fs: Info: CKPT version = 4322
+<14>[   14.471100] [5:   binder:582_2:  582] fsck.f2fs: Info: version timestamp cur: 0, prev: 0
+<14>[   14.471377] [5:   binder:582_2:  582] fsck.f2fs: [update_superblock: 933] Info: Done to update superblock
+<6>[   14.472191] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, A4, 04, FF, 01, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   14.472221] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_read_nonsync_frame
+<6>[   14.472411] [3: irq/449-stm_ts:  683] stm_ts_spi spi9.0: [sec_input] stm_ts_irq_thread: echo event 43 01 A4 06 01 00 00 00 00 00 00 00 00 00 00 00
+<14>[   14.473407] [5:   binder:582_2:  582] fsck.f2fs: Info: SPO 0/23
+<14>[   14.473411] [5:   binder:582_2:  582] fsck.f2fs: Info: checkpoint state = 81 : nat_bits unmount
+<14>[   14.473471] [5:   binder:582_2:  582] fsck.f2fs: Info: No error was reported
+<14>[   14.473474] [5:   binder:582_2:  582] fsck.f2fs: Info: /dev/block/mapper/userdata 58734592 blocks, 18 files, 1730/12812800 nodes, 1740351/58378752 blocks, 0 SPO cnt
+<14>[   14.473723] [5:   binder:582_2:  582] fsck.f2fs: Done: 0.005000 secs
+<14>[   14.473726] [5:   binder:582_2:  582] fsck.f2fs: 
+<14>[   14.473761] [5:   binder:582_2:  582] fsck.f2fs: c, u, RA, CH, CM, Repl=
+<14>[   14.473765] [5:   binder:582_2:  582] fsck.f2fs: 10000 12 12 0 12 0
+<11>[   14.474803] [5:           init:  423] init: Unable to set property 'ro.boottime.init.fsck.data' from uid:0 gid:0 pid:582: Read-only property was already set
+<11>[   14.475010] [5:           init:  423] init: Unable to set property 'ro.boottime.init.fsck.data' from uid:0 gid:0 pid:582: Read-only property was already set
+<11>[   14.475158] [5:           init:  423] init: Unable to set property 'ro.boottime.init.fsck.data' from uid:0 gid:0 pid:582: Read-only property was already set
+<6>[   14.475407] [5:   binder:582_2:  582] f2fs_fill_super: +++
+<6>[   14.475709] [5:   binder:582_2:  582] F2FS-fs (dm-60): Using encoding defined by superblock: utf8-12.1.0 with flags 0x0
+<4>[   14.475901] [5:   binder:582_2:  582] F2FS-fs (dm-60): invalid crc_offset: 0
+<3>[   14.475906] [5:   binder:582_2:  582] As F2FS-fs error, printing data in hex
+<3>[   14.475908] [5:   binder:582_2:  582]  [partition info] s_id : dm-60, start sector# : 0
+<3>[   14.475911] [5:   binder:582_2:  582]  dump block# : 512, start offset(byte) : 0
+<3>[   14.475913] [5:   binder:582_2:  582]  length(byte) : 4096, data_to_dump 0x000000008f994fa9
+<3>[   14.475917] [5:   binder:582_2:  582] -------------------------------------------------
+<3>[   14.475920] [5:   binder:582_2:  582] 0x0000 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475923] [5:   binder:582_2:  582] 0x0010 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475925] [5:   binder:582_2:  582] 0x0020 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475928] [5:   binder:582_2:  582] 0x0030 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475931] [5:   binder:582_2:  582] 0x0040 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475933] [5:   binder:582_2:  582] 0x0050 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475935] [5:   binder:582_2:  582] 0x0060 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475937] [5:   binder:582_2:  582] 0x0070 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475940] [5:   binder:582_2:  582] 0x0080 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475942] [5:   binder:582_2:  582] 0x0090 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475944] [5:   binder:582_2:  582] 0x00a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475946] [5:   binder:582_2:  582] 0x00b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475949] [5:   binder:582_2:  582] 0x00c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475951] [5:   binder:582_2:  582] 0x00d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475953] [5:   binder:582_2:  582] 0x00e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475956] [5:   binder:582_2:  582] 0x00f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475958] [5:   binder:582_2:  582] 0x0100 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475960] [5:   binder:582_2:  582] 0x0110 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475962] [5:   binder:582_2:  582] 0x0120 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475964] [5:   binder:582_2:  582] 0x0130 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475967] [5:   binder:582_2:  582] 0x0140 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475969] [5:   binder:582_2:  582] 0x0150 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475971] [5:   binder:582_2:  582] 0x0160 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475973] [5:   binder:582_2:  582] 0x0170 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475976] [5:   binder:582_2:  582] 0x0180 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475978] [5:   binder:582_2:  582] 0x0190 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475980] [5:   binder:582_2:  582] 0x01a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475982] [5:   binder:582_2:  582] 0x01b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475984] [5:   binder:582_2:  582] 0x01c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475987] [5:   binder:582_2:  582] 0x01d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475989] [5:   binder:582_2:  582] 0x01e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475991] [5:   binder:582_2:  582] 0x01f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475993] [5:   binder:582_2:  582] 0x0200 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475996] [5:   binder:582_2:  582] 0x0210 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.475998] [5:   binder:582_2:  582] 0x0220 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476000] [5:   binder:582_2:  582] 0x0230 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476002] [5:   binder:582_2:  582] 0x0240 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476004] [5:   binder:582_2:  582] 0x0250 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476007] [5:   binder:582_2:  582] 0x0260 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476009] [5:   binder:582_2:  582] 0x0270 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476011] [5:   binder:582_2:  582] 0x0280 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476013] [5:   binder:582_2:  582] 0x0290 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476015] [5:   binder:582_2:  582] 0x02a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476018] [5:   binder:582_2:  582] 0x02b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476020] [5:   binder:582_2:  582] 0x02c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476022] [5:   binder:582_2:  582] 0x02d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476024] [5:   binder:582_2:  582] 0x02e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476026] [5:   binder:582_2:  582] 0x02f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476029] [5:   binder:582_2:  582] 0x0300 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476031] [5:   binder:582_2:  582] 0x0310 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476033] [5:   binder:582_2:  582] 0x0320 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476035] [5:   binder:582_2:  582] 0x0330 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476037] [5:   binder:582_2:  582] 0x0340 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476040] [5:   binder:582_2:  582] 0x0350 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476042] [5:   binder:582_2:  582] 0x0360 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476044] [5:   binder:582_2:  582] 0x0370 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476046] [5:   binder:582_2:  582] 0x0380 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476049] [5:   binder:582_2:  582] 0x0390 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476051] [5:   binder:582_2:  582] 0x03a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476053] [5:   binder:582_2:  582] 0x03b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476055] [5:   binder:582_2:  582] 0x03c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476057] [5:   binder:582_2:  582] 0x03d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476059] [5:   binder:582_2:  582] 0x03e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476061] [5:   binder:582_2:  582] 0x03f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476083] [5:   binder:582_2:  582] 0x0400 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476085] [5:   binder:582_2:  582] 0x0410 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476087] [5:   binder:582_2:  582] 0x0420 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476090] [5:   binder:582_2:  582] 0x0430 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476092] [5:   binder:582_2:  582] 0x0440 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476094] [5:   binder:582_2:  582] 0x0450 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476096] [5:   binder:582_2:  582] 0x0460 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476098] [5:   binder:582_2:  582] 0x0470 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476101] [5:   binder:582_2:  582] 0x0480 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476103] [5:   binder:582_2:  582] 0x0490 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476105] [5:   binder:582_2:  582] 0x04a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476107] [5:   binder:582_2:  582] 0x04b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476109] [5:   binder:582_2:  582] 0x04c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476111] [5:   binder:582_2:  582] 0x04d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476114] [5:   binder:582_2:  582] 0x04e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476116] [5:   binder:582_2:  582] 0x04f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476118] [5:   binder:582_2:  582] 0x0500 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476120] [5:   binder:582_2:  582] 0x0510 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476122] [5:   binder:582_2:  582] 0x0520 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476125] [5:   binder:582_2:  582] 0x0530 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476127] [5:   binder:582_2:  582] 0x0540 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476129] [5:   binder:582_2:  582] 0x0550 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476131] [5:   binder:582_2:  582] 0x0560 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476133] [5:   binder:582_2:  582] 0x0570 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476136] [5:   binder:582_2:  582] 0x0580 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476138] [5:   binder:582_2:  582] 0x0590 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476140] [5:   binder:582_2:  582] 0x05a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476142] [5:   binder:582_2:  582] 0x05b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476144] [5:   binder:582_2:  582] 0x05c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476146] [5:   binder:582_2:  582] 0x05d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476149] [5:   binder:582_2:  582] 0x05e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476151] [5:   binder:582_2:  582] 0x05f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476153] [5:   binder:582_2:  582] 0x0600 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476155] [5:   binder:582_2:  582] 0x0610 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476157] [5:   binder:582_2:  582] 0x0620 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476159] [5:   binder:582_2:  582] 0x0630 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476162] [5:   binder:582_2:  582] 0x0640 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476164] [5:   binder:582_2:  582] 0x0650 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476166] [5:   binder:582_2:  582] 0x0660 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476168] [5:   binder:582_2:  582] 0x0670 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476170] [5:   binder:582_2:  582] 0x0680 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476173] [5:   binder:582_2:  582] 0x0690 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476175] [5:   binder:582_2:  582] 0x06a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476177] [5:   binder:582_2:  582] 0x06b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476179] [5:   binder:582_2:  582] 0x06c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476182] [5:   binder:582_2:  582] 0x06d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476184] [5:   binder:582_2:  582] 0x06e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476186] [5:   binder:582_2:  582] 0x06f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476188] [5:   binder:582_2:  582] 0x0700 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476190] [5:   binder:582_2:  582] 0x0710 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476193] [5:   binder:582_2:  582] 0x0720 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476195] [5:   binder:582_2:  582] 0x0730 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476197] [5:   binder:582_2:  582] 0x0740 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476199] [5:   binder:582_2:  582] 0x0750 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476201] [5:   binder:582_2:  582] 0x0760 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476203] [5:   binder:582_2:  582] 0x0770 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476205] [5:   binder:582_2:  582] 0x0780 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476208] [5:   binder:582_2:  582] 0x0790 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476210] [5:   binder:582_2:  582] 0x07a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476212] [5:   binder:582_2:  582] 0x07b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476214] [5:   binder:582_2:  582] 0x07c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476216] [5:   binder:582_2:  582] 0x07d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476218] [5:   binder:582_2:  582] 0x07e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476220] [5:   binder:582_2:  582] 0x07f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476223] [5:   binder:582_2:  582] 0x0800 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476225] [5:   binder:582_2:  582] 0x0810 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476227] [5:   binder:582_2:  582] 0x0820 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476229] [5:   binder:582_2:  582] 0x0830 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476231] [5:   binder:582_2:  582] 0x0840 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476234] [5:   binder:582_2:  582] 0x0850 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476236] [5:   binder:582_2:  582] 0x0860 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476238] [5:   binder:582_2:  582] 0x0870 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476240] [5:   binder:582_2:  582] 0x0880 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476242] [5:   binder:582_2:  582] 0x0890 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476244] [5:   binder:582_2:  582] 0x08a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476247] [5:   binder:582_2:  582] 0x08b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476249] [5:   binder:582_2:  582] 0x08c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476251] [5:   binder:582_2:  582] 0x08d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476253] [5:   binder:582_2:  582] 0x08e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476255] [5:   binder:582_2:  582] 0x08f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476257] [5:   binder:582_2:  582] 0x0900 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476260] [5:   binder:582_2:  582] 0x0910 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476262] [5:   binder:582_2:  582] 0x0920 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476264] [5:   binder:582_2:  582] 0x0930 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476266] [5:   binder:582_2:  582] 0x0940 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476268] [5:   binder:582_2:  582] 0x0950 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476270] [5:   binder:582_2:  582] 0x0960 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476273] [5:   binder:582_2:  582] 0x0970 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476275] [5:   binder:582_2:  582] 0x0980 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476277] [5:   binder:582_2:  582] 0x0990 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476279] [5:   binder:582_2:  582] 0x09a0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476281] [5:   binder:582_2:  582] 0x09b0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476284] [5:   binder:582_2:  582] 0x09c0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476286] [5:   binder:582_2:  582] 0x09d0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476288] [5:   binder:582_2:  582] 0x09e0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476290] [5:   binder:582_2:  582] 0x09f0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476292] [5:   binder:582_2:  582] 0x0a00 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476294] [5:   binder:582_2:  582] 0x0a10 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476296] [5:   binder:582_2:  582] 0x0a20 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476299] [5:   binder:582_2:  582] 0x0a30 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476301] [5:   binder:582_2:  582] 0x0a40 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476303] [5:   binder:582_2:  582] 0x0a50 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476305] [5:   binder:582_2:  582] 0x0a60 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476307] [5:   binder:582_2:  582] 0x0a70 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476309] [5:   binder:582_2:  582] 0x0a80 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476311] [5:   binder:582_2:  582] 0x0a90 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476314] [5:   binder:582_2:  582] 0x0aa0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476316] [5:   binder:582_2:  582] 0x0ab0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476318] [5:   binder:582_2:  582] 0x0ac0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476320] [5:   binder:582_2:  582] 0x0ad0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476322] [5:   binder:582_2:  582] 0x0ae0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476324] [5:   binder:582_2:  582] 0x0af0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476326] [5:   binder:582_2:  582] 0x0b00 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476329] [5:   binder:582_2:  582] 0x0b10 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476331] [5:   binder:582_2:  582] 0x0b20 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476333] [5:   binder:582_2:  582] 0x0b30 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476335] [5:   binder:582_2:  582] 0x0b40 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476337] [5:   binder:582_2:  582] 0x0b50 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476340] [5:   binder:582_2:  582] 0x0b60 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476342] [5:   binder:582_2:  582] 0x0b70 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476344] [5:   binder:582_2:  582] 0x0b80 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476346] [5:   binder:582_2:  582] 0x0b90 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476348] [5:   binder:582_2:  582] 0x0ba0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476350] [5:   binder:582_2:  582] 0x0bb0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476353] [5:   binder:582_2:  582] 0x0bc0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476355] [5:   binder:582_2:  582] 0x0bd0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476357] [5:   binder:582_2:  582] 0x0be0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476359] [5:   binder:582_2:  582] 0x0bf0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476361] [5:   binder:582_2:  582] 0x0c00 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476363] [5:   binder:582_2:  582] 0x0c10 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476365] [5:   binder:582_2:  582] 0x0c20 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476368] [5:   binder:582_2:  582] 0x0c30 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476370] [5:   binder:582_2:  582] 0x0c40 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476372] [5:   binder:582_2:  582] 0x0c50 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476374] [5:   binder:582_2:  582] 0x0c60 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476376] [5:   binder:582_2:  582] 0x0c70 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476378] [5:   binder:582_2:  582] 0x0c80 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476381] [5:   binder:582_2:  582] 0x0c90 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476383] [5:   binder:582_2:  582] 0x0ca0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476385] [5:   binder:582_2:  582] 0x0cb0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476387] [5:   binder:582_2:  582] 0x0cc0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476389] [5:   binder:582_2:  582] 0x0cd0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476391] [5:   binder:582_2:  582] 0x0ce0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476394] [5:   binder:582_2:  582] 0x0cf0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476396] [5:   binder:582_2:  582] 0x0d00 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476398] [5:   binder:582_2:  582] 0x0d10 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476400] [5:   binder:582_2:  582] 0x0d20 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476402] [5:   binder:582_2:  582] 0x0d30 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476404] [5:   binder:582_2:  582] 0x0d40 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476407] [5:   binder:582_2:  582] 0x0d50 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476409] [5:   binder:582_2:  582] 0x0d60 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476411] [5:   binder:582_2:  582] 0x0d70 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476413] [5:   binder:582_2:  582] 0x0d80 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476415] [5:   binder:582_2:  582] 0x0d90 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476417] [5:   binder:582_2:  582] 0x0da0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476420] [5:   binder:582_2:  582] 0x0db0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476422] [5:   binder:582_2:  582] 0x0dc0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476424] [5:   binder:582_2:  582] 0x0dd0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476426] [5:   binder:582_2:  582] 0x0de0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476428] [5:   binder:582_2:  582] 0x0df0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476430] [5:   binder:582_2:  582] 0x0e00 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476433] [5:   binder:582_2:  582] 0x0e10 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476435] [5:   binder:582_2:  582] 0x0e20 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476437] [5:   binder:582_2:  582] 0x0e30 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476439] [5:   binder:582_2:  582] 0x0e40 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476441] [5:   binder:582_2:  582] 0x0e50 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476444] [5:   binder:582_2:  582] 0x0e60 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476446] [5:   binder:582_2:  582] 0x0e70 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476448] [5:   binder:582_2:  582] 0x0e80 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476450] [5:   binder:582_2:  582] 0x0e90 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476452] [5:   binder:582_2:  582] 0x0ea0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476455] [5:   binder:582_2:  582] 0x0eb0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476457] [5:   binder:582_2:  582] 0x0ec0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476459] [5:   binder:582_2:  582] 0x0ed0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476461] [5:   binder:582_2:  582] 0x0ee0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476463] [5:   binder:582_2:  582] 0x0ef0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476465] [5:   binder:582_2:  582] 0x0f00 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476467] [5:   binder:582_2:  582] 0x0f10 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476469] [5:   binder:582_2:  582] 0x0f20 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476472] [5:   binder:582_2:  582] 0x0f30 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476474] [5:   binder:582_2:  582] 0x0f40 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476476] [5:   binder:582_2:  582] 0x0f50 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476478] [5:   binder:582_2:  582] 0x0f60 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476480] [5:   binder:582_2:  582] 0x0f70 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476482] [5:   binder:582_2:  582] 0x0f80 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476484] [5:   binder:582_2:  582] 0x0f90 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476487] [5:   binder:582_2:  582] 0x0fa0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476489] [5:   binder:582_2:  582] 0x0fb0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476491] [5:   binder:582_2:  582] 0x0fc0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476493] [5:   binder:582_2:  582] 0x0fd0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476495] [5:   binder:582_2:  582] 0x0fe0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476497] [5:   binder:582_2:  582] 0x0ff0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  | ................
+<3>[   14.476499] [5:   binder:582_2:  582] -------------------------------------------------
+<6>[   14.476928] [5:   binder:582_2:  582] f2fs_fill_super: f2fs_start_ckpt_thread!!
+<5>[   14.509940] [5:   binder:582_2:  582] F2FS-fs (dm-60): Found nat_bits in checkpoint
+<6>[   14.534774] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input]    Rx00 Rx01 Rx02 Rx03 Rx04 Rx05 Rx06 Rx07 Rx08 Rx09 Rx10 Rx11 Rx12 Rx13 Rx14 Rx15 Rx16 Rx17 Rx18 Rx19 Rx20 Rx21 Rx22 Rx23 Rx24 Rx25 Rx26 Rx27 Rx28 Rx29 Rx30 Rx31 Rx32 Rx33 Rx34 Rx35 Rx36 Rx37 Rx38 
+<6>[   14.534795] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input]  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+<6>[   14.534819] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx00 |  898  991 1023 1019 1026 1027 1016 1011  998 1007 1007 1008 1005  999  993 1001  984  996  988  983 1068 1050 1049 1055 1042 1021 1029 1018 1014 1015 1030 1026 1030 1030 1014  997 1003  969  795
+<6>[   14.534841] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx01 |  953 1064 1050 1047 1051 1054 1042 1038 1026 1035 1032 1030 1032 1027 1020 1029 1011 1022 1015 1007 1032 1029 1031 1042 1033 1014 1023 1012 1005 1006 1022 1019 1019 1019 1005  988  994  999  904
+<6>[   14.534863] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx02 |  959 1054 1044 1043 1048 1049 1037 1033 1021 1031 1027 1030 1027 1021 1015 1026 1010 1019 1010 1006 1021 1018 1023 1033 1026 1008 1016 1004  999 1002 1017 1015 1017 1016 1001  985  990  993  919
+<6>[   14.534884] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx03 |  963 1053 1044 1042 1050 1049 1036 1029 1019 1032 1030 1030 1025 1021 1017 1027 1009 1019 1011 1006 1019 1020 1021 1033 1024 1006 1012 1004  998 1001 1016 1013 1015 1014 1000  983  990  993  923
+<6>[   14.534906] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx04 |  958 1050 1041 1040 1044 1047 1035 1027 1016 1030 1027 1028 1024 1019 1015 1024 1008 1017 1011 1004 1012 1013 1016 1027 1021 1001 1009 1002  994  995 1013 1007 1010 1012  996  981  987  989  921
+<6>[   14.534927] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx05 |  959 1049 1040 1036 1043 1044 1034 1027 1013 1026 1024 1025 1025 1018 1012 1024 1004 1017 1011 1002 1009 1009 1014 1023 1016  996 1004  998  992  993 1008 1004 1006 1008  994  979  985  989  918
+<6>[   14.534950] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx06 |  966 1048 1039 1037 1043 1044 1036 1026 1013 1027 1026 1025 1021 1018 1011 1022 1006 1015 1010 1002 1008 1006 1011 1022 1014  998 1003  994  990  992 1006 1002 1004 1008  992  976  983  988  917
+<6>[   14.534971] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx07 |  971 1045 1035 1035 1039 1043 1033 1024 1010 1025 1022 1023 1021 1016 1009 1020 1004 1014 1006  999 1003 1002 1010 1018 1010  993  999  990  985  987 1003  997 1000 1001  987  975  983  985  913
+<6>[   14.534993] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx08 |  976 1043 1034 1033 1039 1039 1031 1022 1009 1020 1018 1022 1019 1013 1006 1016 1002 1012 1005  998  999 1001 1005 1016 1005  987  996  987  982  984  999  992  996  996  983  970  976  820  732
+<6>[   14.535015] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx09 |  982 1047 1039 1038 1041 1044 1033 1026 1014 1026 1024 1025 1022 1015 1009 1020 1007 1017 1008 1002 1001 1000 1005 1017 1007  990  997  989  982  983  997  993  995  997  983  968  978  813  717
+<6>[   14.535037] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx10 |  976 1050 1040 1037 1042 1043 1034 1025 1015 1027 1026 1025 1025 1017 1013 1023 1006 1018 1011 1001 1001 1000 1005 1018 1009  991  998  989  982  983  998  993  996  997  983  968  977  982  914
+<6>[   14.535059] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx11 |  964 1044 1035 1035 1039 1042 1031 1020 1011 1023 1022 1021 1018 1013 1007 1017 1003 1015 1007  996  993  994 1000 1010 1003  983  991  983  976  976  990  986  991  992  977  963  969  971  898
+<6>[   14.535081] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx12 |  957 1040 1030 1029 1034 1038 1027 1020 1008 1020 1017 1019 1014 1010 1003 1015  999 1011 1004  992  988  988  994 1005  997  980  985  976  971  971  985  979  985  985  971  958  964  963  894
+<6>[   14.535101] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx13 |  958 1039 1030 1026 1031 1036 1026 1017 1006 1017 1017 1016 1013 1005 1000 1013  999 1010 1003  993  985  986  992 1002  994  976  982  972  966  966  979  977  982  983  967  953  957  957  887
+<6>[   14.535122] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx14 | 1054 1042 1082 1029 1036 1036 1027 1019 1008 1017 1015 1016 1014 1007 1001 1013 1001 1009 1002  994  984  984  990 1000  992  974  980  971  963  963  978  974  981  981  965  950  954  955  883
+<6>[   14.535142] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx15 |  977 1132 1104 1039 1042 1043 1032 1026 1012 1024 1021 1022 1018 1011 1005 1018 1004 1017 1009  999  987  988  995 1005  996  978  987  975  967  967  980  976  983  983  967  952  956  956  884
+<6>[   14.535161] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx16 |  985 1057 1092 1045 1051 1048 1038 1031 1018 1029 1024 1024 1022 1015 1010 1021 1006 1017 1010 1000  985  986  992 1003  995  977  985  973  966  965  979  979  980  982  966  952  955  954  855
+<6>[   14.535180] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx17 |  977  997 1051 1012 1042 1012 1005  995  983  995  991  994  990  985  980  989  975  987  980  974  934  936  943  952  944  927  934  923  915  916  931  925  930  932  916  901  902  869  706
+<6>[   14.535190] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_print_frame, min:706, max:1132
+<5>[   14.559480] [7:   binder:582_2:  582] F2FS-fs (dm-60): Mounted with checkpoint version = 4322Opts: discard,usrquota,grpquota,fsync_mode=nobarrier,reserve_root=32768,resgid=5678,inlinecrypt
+<6>[   14.559487] [7:   binder:582_2:  582] New pool created id:22
+<11>[   14.559954] [7:           init:  423] init: Unable to set property 'ro.boottime.init.mount.data' from uid:0 gid:0 pid:582: Read-only property was already set
+<11>[   14.560131] [7:           init:  423] init: Unable to set property 'ro.boottime.init.mount.data' from uid:0 gid:0 pid:582: Read-only property was already set
+<6>[   14.560154] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 05, 01, 00, 00, 00, 00, 01, 00, 00, 00, 00, 00, 00, 00, 00
+<11>[   14.560269] [7:           init:  423] init: Unable to set property 'ro.boottime.init.mount.data' from uid:0 gid:0 pid:582: Read-only property was already set
+<6>[   14.560879] [7:   binder:582_2:  582] pdic_max77775: muic_lookup_vps_table Last sysmsg = 0x05
+<6>[   14.560888] [7:   binder:582_2:  582] pdic_max77775: muic_lookup_vps_table (24) vps table match found at i(4), JIG USB ON
+<14>[   14.561012] [7:   binder:582_2:  582] MetadataCrypt: fs_mgr_do_mount --
+<14>[   14.561094] [7:   binder:582_2:  582] MetadataCrypt: Mounted
+<14>[   14.561248] [7:   binder:582_2:  582] MetadataCrypt: fscrypt_mount_metadata_encrypted ---
+<14>[   14.561290] [7:   binder:582_2:  582] voldUtils: PROP : security.fbe.fail_cause : , value M00K00R
+<6>[   14.562275] [7:    kworker/7:1:  107] binder: binder_deferred_func start [2, 3013582, 0, 7343241, 0, 0, 10771617347, 0, 10771617347]
+<6>[   14.562287] [7:    kworker/7:1:  107] binder: binder_deferred_func end(count:2) [2, 3025457, 0, 7343241, 0, 0, 10771617347, 0, 10771617347]
+<14>[   14.563405] [6:           init:    1] init: [libfs_mgr] read streamid sysfs node done
+<6>[   14.563515] [6:           init:    1] softdog: softdog_ping: 600
+<6>[   14.563523] [6:           init:    1] softdog: softdog_ping: 600
+<14>[   14.563529] [6:           init:    1] init: [softdog] !@Success to enable, do_mount_all
+<2>[   14.563537] [6:           init:    1] watchdog: watchdog1: watchdog did not stop!
+<6>[   14.563539] [6:           init:    1] softdog: softdog_ping: 600
+<11>[   14.563690] [6:           init:    1] init: queue_fs_event, code is <6>
+<14>[   14.563824] [6:           init:    1] init: Command 'mount_all /vendor/etc/fstab.${ro.hardware} --late' action=late-fs (/vendor/etc/init/init.s5e9945.rc:516) took 9440ms and succeeded
+<14>[   14.564139] [6:           init:    1] init: Service 'insthk' (pid 655) exited with status 0 oneshot service took 9.441000 seconds in background
+<14>[   14.564150] [6:           init:    1] init: Sending signal 9 to service 'insthk' (pid 655) process group...
+<14>[   14.564287] [6:           init:    1] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_655
+<14>[   14.568883] [6:           init:    1] init: processing action (vendor.tzdaemon=Ready && late-fs) from (/vendor/etc/init/pa_daemon_teegris.rc:11)
+<14>[   14.569053] [6:           init:    1] init: starting service 'proca'...
+<14>[   14.571404] [5:           init:    1] init: ... started service 'proca' has pid 689
+<14>[   14.571429] [5:           init:    1] init: processing action (late-fs) from (/vendor/etc/init/vaultkeeper_common.rc:14)
+<14>[   14.571946] [5:           init:    1] init: starting service 'vaultkeeper'...
+<14>[   14.573986] [5:           init:    1] init: ... started service 'vaultkeeper' has pid 690
+<14>[   14.574148] [5:           init:    1] init: processing action (post-fs-data) from (/system/etc/init/hw/init.rc:961)
+<14>[   14.574435] [5:           init:    1] init: starting service 'exec 4 (/system/bin/vdc checkpoint prepareCheckpoint)'...
+<14>[   14.575917] [5:           init:    1] init: ... started service 'exec 4 (/system/bin/vdc checkpoint prepareCheckpoint)' has pid 691
+<14>[   14.575939] [5:           init:    1] init: SVC_EXEC service 'exec 4 (/system/bin/vdc checkpoint prepareCheckpoint)' pid 691 (uid 1000 gid 1000+0 context default) started; waiting...
+<6>[   14.576594] [4:    kworker/4:0:   43] PROCA: Certificate for '/vendor/bin/vendor.samsung.hardware.security.proca@2.0-service' is found.
+<4>[   14.576607] [4:    kworker/4:0:   43] PROCA: file path /system/bin/init and cert app name /vendor/bin/vendor.samsung.hardware.security.proca@2.0-service doesn't match
+<6>[   14.578763] [6:    kworker/6:3:  308] PROCA: Certificate for '/vendor/bin/vaultkeeperd' is found.
+<4>[   14.578775] [6:    kworker/6:3:  308] PROCA: file path /system/bin/init and cert app name /vendor/bin/vaultkeeperd doesn't match
+<6>[   14.579311] [4:vendor.samsung.:  689] PROCA: Certificate for '/vendor/bin/vendor.samsung.hardware.security.proca@2.0-service' is found.
+<6>[   14.579343] [4:    kworker/4:0:   43] PROCA: Certificate for '/vendor/bin/vendor.samsung.hardware.security.proca@2.0-service' is found.
+<6>[   14.579607] [6:   vaultkeeperd:  690] PROCA: Certificate for '/vendor/bin/vaultkeeperd' is found.
+<6>[   14.579637] [6:    kworker/6:3:  308] PROCA: Certificate for '/vendor/bin/vaultkeeperd' is found.
+<6>[   14.579785] [6:   vaultkeeperd:  690] PROCA: Certificate for '/vendor/bin/vaultkeeperd' is found.
+<6>[   14.579796] [6:   vaultkeeperd:  690] PROCA: Certificate for '/vendor/bin/vaultkeeperd' is found.
+<6>[   14.579804] [4:vendor.samsung.:  689] PROCA: Certificate for '/vendor/bin/vendor.samsung.hardware.security.proca@2.0-service' is found.
+<6>[   14.579818] [4:vendor.samsung.:  689] PROCA: Certificate for '/vendor/bin/vendor.samsung.hardware.security.proca@2.0-service' is found.
+<6>[   14.588178] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_wait_for_echo_event: event 43, 01, A0, 00, 01, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00, 00
+<6>[   14.588206] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_set_scanmode: 0x01
+<6>[   14.588220] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] run_high_frequency_rawcap_read: rawcap:813,1132 rawcap_edge:706,1068
+<6>[   14.589127] [6:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(3)
+<5>[   14.589132] [5:tz_iwlog_thread:  298] SW> NOTE: acsd[21]: ACSD_APPDB_UPDATE: access granted (root_task)
+<6>[   14.589908] [6:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(3)
+<6>[   14.592531] [3: irq/449-stm_ts:  683] stm_ts_spi spi9.0: [sec_input] stm_ts_irq_thread:  event 43 15 01 00 00 00 00 00 00 00 00 00 00 00 00 00
+<6>[   14.601100] [8:    kworker/8:3:  113] binder: binder_deferred_func start [2, 100968596, 0, 759571, 0, 0, 10930829759, 0, 10930829759]
+<6>[   14.601110] [8:    kworker/8:3:  113] binder: binder_deferred_func end(count:2) [2, 100979338, 0, 759571, 0, 0, 10930829759, 0, 10930829759]
+<6>[   14.601138] [8:    kworker/8:3:  113] binder: binder_deferred_func start [2, 100987268, 0, 759571, 0, 0, 10930850110, 0, 10930850110]
+<6>[   14.601147] [8:    kworker/8:3:  113] binder: binder_deferred_func end(count:2) [2, 100996370, 0, 759571, 0, 0, 10930850110, 0, 10930850110]
+<14>[   14.601281] [6:           init:    1] init: Service 'exec 4 (/system/bin/vdc checkpoint prepareCheckpoint)' (pid 691) exited with status 0 waiting took 0.025000 seconds
+<14>[   14.601293] [6:           init:    1] init: Sending signal 9 to service 'exec 4 (/system/bin/vdc checkpoint prepareCheckpoint)' (pid 691) process group...
+<14>[   14.601438] [6:           init:    1] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_691
+<14>[   14.602974] [6:           init:    1] init: FBE will be enabled!
+<11>[   14.603425] [6:           init:    1] init: unencrypted_dir:/data/unencrypted / ret:1 / errorno:2
+<14>[   14.603585] [6:           init:    1] init: case backup,unencrypted_dir:/data/sec_backup_unencrypted / ret:1 / errorno:2
+<14>[   14.603666] [6:           init:    1] init: starting service 'exec 5 (/system/bin/vdc --wait cryptfs enablefilecrypto)'...
+<14>[   14.605492] [6:           init:    1] init: ... started service 'exec 5 (/system/bin/vdc --wait cryptfs enablefilecrypto)' has pid 692
+<14>[   14.605516] [6:           init:    1] init: SVC_EXEC service 'exec 5 (/system/bin/vdc --wait cryptfs enablefilecrypto)' pid 692 (uid 0 gid 0+0 context default) started; waiting...
+<6>[   14.610363] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(1)
+<6>[   14.611068] [3:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(1)
+<12>[   14.614458] [9:            vdc:  692] vdc: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+<15>[   14.614470] [9:            vdc:  692] vdc: Waited 0ms for vold
+<6>[   14.616288] [2:tz_iwlog_thread:  298] SW> [CM] TA: driver open: success
+<6>[   14.616295] [2:tz_iwlog_thread:  298] SW> [CM] DRV: driver open success
+<6>[   14.616299] [2:tz_iwlog_thread:  298] SW> [CM] DRV: uuid:  0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x4b 0x45 0x59 0x4d 0x53 0x54
+<6>[   14.618808] [0:tz_iwlog_thread:  298] SW> [CM] DRV: driver close success
+<6>[   14.618819] [0:tz_iwlog_thread:  298] SW> [CM] TA: driver close: success
+<6>[   14.618823] [0:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_generate_fbe_key:42) swd_generate_fbe_key(0)
+<6>[   14.618827] [0:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_run_cb:267) swd_generate_key() returns 0
+<11>[   14.619246] [8:   binder:582_2:  582] KeyStorage: storeKey /data/unencrypted/temp
+<6>[   14.622245] [0:tz_iwlog_thread:  298] SW> keymint [ERR] (_km_check_key_params:655) Not support KM_TAG_ROLLBACK_RESISTANCE tag
+<6>[   14.622257] [0:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_run_cb:267) swd_generate_key() returns -67
+<6>[   14.622291] [7:android.hardwar:  647] !@nwd_unpack_cmd error. ret : -67 
+<6>[   14.623358] [0:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_run_cb:267) swd_generate_key() returns 0
+<6>[   14.626178] [0:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_run_cb:267) swd_begin() returns 0
+<6>[   14.627385] [0:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_run_cb:267) swd_update() returns 0
+<6>[   14.628528] [0:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_run_cb:267) swd_finish() returns 0
+<6>[   14.631555] [5:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: start rpmb workqueue with command(2)
+<6>[   14.632043] [5:  kworker/u21:0:   95] exynos-ufs-srpmb ufs-srpmb: finish rpmb workqueue with command(2)
+<6>[   14.639011] [0:tz_iwlog_thread:  298] SW> [CM] DRV: driver open success
+<6>[   14.639023] [0:tz_iwlog_thread:  298] SW> [CM] DRV: uuid:  0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x4b 0x45 0x59 0x4d 0x53 0x54
+<6>[   14.639027] [0:tz_iwlog_thread:  298] SW> [CM] TA: driver open: success
+<6>[   14.639031] [0:tz_iwlog_thread:  298] SW> [CM] DRV: driver close success
+<6>[   14.639035] [0:tz_iwlog_thread:  298] SW> [CM] TA: driver close: success
+<6>[   14.639039] [0:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_export_fbe_key:125) swd_export_fbe_key(0)
+<6>[   14.639042] [0:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_run_cb:267) swd_export_key() returns 0
+<6>[   14.644202] [0:tz_iwlog_thread:  298] SW> [CM] DRV: driver open success
+<6>[   14.644211] [0:tz_iwlog_thread:  298] SW> [CM] DRV: uuid:  0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x4b 0x45 0x59 0x4d 0x53 0x54
+<6>[   14.644215] [0:tz_iwlog_thread:  298] SW> [CM] TA: driver open: success
+<6>[   14.644219] [0:tz_iwlog_thread:  298] SW> [CM] DRV: driver close success
+<6>[   14.644223] [0:tz_iwlog_thread:  298] SW> [CM] TA: driver close: success
+<6>[   14.644227] [0:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_generate_fbe_key:42) swd_generate_fbe_key(0)
+<6>[   14.644980] [3:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_run_cb:267) swd_generate_key() returns 0
+<6>[   14.648654] [3:tz_iwlog_thread:  298] SW> [CM] DRV: driver open success
+<6>[   14.648667] [3:tz_iwlog_thread:  298] SW> [CM] DRV: uuid:  0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x4b 0x45 0x59 0x4d 0x53 0x54
+<6>[   14.648672] [3:tz_iwlog_thread:  298] SW> [CM] TA: driver open: success
+<6>[   14.649117] [0:tz_iwlog_thread:  298] SW> [CM] DRV: driver close success
+<6>[   14.649129] [0:tz_iwlog_thread:  298] SW> [CM] TA: driver close: success
+<6>[   14.649133] [0:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_export_fbe_key:125) swd_export_fbe_key(0)
+<6>[   14.649137] [0:tz_iwlog_thread:  298] SW> keymint [WRN] (swd_run_cb:267) swd_export_key() returns 0
+<6>[   14.651015] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] [Raw Data]
+<6>[   14.651049] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input]    Rx00 Rx01 Rx02 Rx03 Rx04 Rx05 Rx06 Rx07 Rx08 Rx09 Rx10 Rx11 Rx12 Rx13 Rx14 Rx15 Rx16 Rx17 Rx18 Rx19 Rx20 Rx21 Rx22 Rx23 Rx24 Rx25 Rx26 Rx27 Rx28 Rx29 Rx30 Rx31 Rx32 Rx33 Rx34 Rx35 Rx36 Rx37 Rx38 
+<6>[   14.651065] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input]  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+<6>[   14.651090] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx00 |  -34  167   34 -218 -238   83  185   67   79  147  301   26  120  314  319  337  103  -39 -103  -28  210  -36   38  -31  142    8  -94 -210  -35   71  -13  -62 -100  -23  109  139  267  288  140
+<6>[   14.651111] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx01 |   54   61  -24   76  134   -3   83   81  163  253  385  106   56   36  137  251  187  129 -123 -206   12  -72 -204  -83   84  -46   -2 -132  -31  -35  -87  122   68   79  101  131  153  120  -46
+<6>[   14.651132] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx02 |   -2  -41   52  172   38  -11  183  255  163   89   11  194  118   56  235   87   17   33 -107  176  152   28  -94 -549 -482 -110  266  334  339   81  -97  -60 -100  153  121  137  183  172   26
+<6>[   14.651153] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx03 |   38   33   42   94   34  271  261  229   75    3  -61   98  202  330   53   -7  -79   21   89  -10  -46   40   -4  -77  -24  -44   -6 -104 -213   -9    1  112   84   71  113  133   93    8   32
+<6>[   14.651175] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx04 |   -9   27   71  175  304 -130  164  183   63  246  163   29  116  181    1  175   98   -7  120   12 -272 -272  -50  208   24   80   83 -187 -223 -108 -101   11  125  319  195  129   -7 -171 -184
+<6>[   14.651196] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx05 |  -29   -1   65  257   44  130  272  179   57   54  165  121  220  179   85   91   -4  -89 -150  -90 -118    8  140  106 -158  -98   83   -9  -29 -124  -89   15  137  131  205  127   89  -75 -102
+<6>[   14.651217] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx06 |   31   93   -9  273   30  150  196   71  155   66  163  205  126  179  175    1   30   81   42  -80 -166 -188 -120 -178  212   22  -17  -17 -105 -208  -95   13  229   47   29  133  103  213   18
+<6>[   14.651238] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx07 |   51   -3  -19    3  306  238  104   75  161  254  157  129   30  173   83   97  -64  -13  -52 -166   -8  100   58  -72   18    8  -13  -19 -111 -204  -95   17  225   51   39  155    7  113  -80
+<6>[   14.651259] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx08 |   28 -144  177 -109   86   39  238  128   15  174  290  130  217  120  225  218  -22  -94  173  196   84 -175 -128 -255  -44  -45  -50  117   57 -117 -113 -256 -140   35  161  171  286  287   44
+<6>[   14.651280] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx09 |   34   50   65   -5   70   43  134   46  115  182  298  212  133  112  143  132 -108   -2   75  -74  170   85 -134 -157  -38  -35   24   33 -127  -29  -15  -78  -58   37  169  331   24   33  -26
+<6>[   14.651301] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx10 |   16  -22   -9   -7   72   45  140  136  223  110   16   94   53  208  327  132   82  106   85   98   44 -105 -132  -67 -110   47  218  209 -125  -31  -91 -262  -36  -47 -109  145   22  115  132
+<6>[   14.651322] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx11 |  198 -132   83  -91   76   53  244  198  143  106   32    0  133  232   49  214  180   10   -9   -4  106    3   62 -173 -100   41  144  -67   63 -123  -17  -72 -122  -45 -113  -23   92   65  -66
+<6>[   14.651343] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx12 |  116   18  -21  -25  -50  103  275  356  175  278  216   24   69   41  -46  -45  155  -31   31   34   20  -37  -36  -70  -13   41   33  -35   26 -265 -155  -22   54  -15  311  241  175  -20  -64
+<6>[   14.651365] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx13 |  -22   24  161   57  134  193  283  250   81  -10  132   98  167  313  -46  -31  -27   41   43  -60 -162 -127  -42   22   77  -59  -61   55   28  -87   25  -16 -112  -15   13   59   73    4  -10
+<6>[   14.651386] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx14 |   86   20   89  247  150   93   91  -90   71   -4  110  200  171  303  -48  -33  -77   39  123   58   50 -133 -132  104   -7   43  119  159  -86 -175 -315 -108   70  181  119   47  169  178  -60
+<6>[   14.651406] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx15 |  108  -50  167  217  310  175  103    4  157  280  198  114   81   31  -56  -23   93  -45  -61  -40 -132 -219 -306    8  243  143   45 -127  -76   19 -147 -118 -112  -23   37  237  255  182    2
+<6>[   14.651427] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx16 |   59  180  125  157   50  -91  -79  141  160   95  135  152   81  117   92   42   37  177   -7  176   48   -1 -127 -448 -388 -256  114  185  434  185  130   28    3  -91 -158   95  243  211 -101
+<6>[   14.651447] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] Tx17 |   41   66  209  -31  -18  -63  -57  111  180   79  159   66   73  315  204  114  137  179   11   18   66    7   59 -164 -208  -82   42 -195  160  201  120  -90 -255 -349 -258   99  151  367  197
+<6>[   14.651457] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_print_frame, min:-549, max:434
+<6>[   14.651474] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] run_rawcap_read: -549,434
+<6>[   14.651483] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] run_self_raw_read
+<6>[   14.651864] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input]  TX    00    01    02    03    04    05    06    07    08    09    10    11    12    13    14    15    16    17
+<6>[   14.651876] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input]  +------------------------------------------------------------------------------------------------------------
+<6>[   14.651890] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input]  |   2806   461  -316  -226   197   415  -372  -202  -156   383   273   487   225  -202  -436   427  -266  -342
+<6>[   14.651904] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input]  RX    00    01    02    03    04    05    06    07    08    09    10    11    12    13    14    15    16    17
+<6>[   14.651914] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input]  +------------------------------------------------------------------------------------------------------------
+<6>[   14.651927] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input]  |    391  -166    35    73   -68   143   129    93  -158   167    69     5    81   -52    69   145   103  -246
+<6>[   14.651940] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input]  |   -132  -170   111  -180    57    47     3    29   -42   151  -120     7    51   -48  -176   157   -62   201
+<6>[   14.651950] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input]  |    -92    47   147
+<6>[   14.651964] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_read_self_raw_frame: MIN_TX_SELF_RAW: -436 MAX_TX_SELF_RAW : 487
+<6>[   14.651975] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_read_self_raw_frame: MIN_RX_SELF_RAW : -246 MIN_RX_SELF_RAW : 201
+<6>[   14.651988] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_read_self_raw_frame: -436,487,-246,201
+<6>[   14.651996] [2:    kworker/2:0:   31] stm_ts_spi spi9.0: [sec_input] stm_ts_systemreset
+<14>[   14.652154] [6:   binder:582_2:  582] voldUtils: PROP : security.fbe.fail_cause : , value K00R
+<6>[   14.654082] [6:    kworker/6:3:  308] binder: binder_deferred_func start [2, 2418199, 0, 1296911, 0, 0, 11034458832, 0, 11034458832]
+<6>[   14.654102] [6:    kworker/6:3:  308] binder: binder_deferred_func end(count:2) [2, 2439449, 0, 1296911, 0, 0, 11034458832, 0, 11034458832]
+<6>[   14.654181] [6:    kworker/6:3:  308] binder: binder_deferred_func start [2, 2450582, 0, 1296911, 0, 0, 11034527621, 0, 11034527621]
+<6>[   14.654197] [6:    kworker/6:3:  308] binder: binder_deferred_func end(count:2) [2, 2465894, 0, 1296911, 0, 0, 11034527621, 0, 11034527621]
+<14>[   14.654459] [7:           init:    1] init: Service 'exec 5 (/system/bin/vdc --wait cryptfs enablefilecrypto)' (pid 692) exited with status 0 waiting took 0.049000 seconds
+<14>[   14.654485] [7:           init:    1] init: Sending signal 9 to service 'exec 5 (/system/bin/vdc --wait cryptfs enablefilecrypto)' (pid 692) process group...
+<14>[   14.654722] [7:           init:    1] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_692
+<14>[   14.656001] [7:           init:    1] init: starting service 'clear-fota'...
+<14>[   14.658563] [7:           init:    1] init: ... started service 'clear-fota' has pid 694
+<14>[   14.658594] [7:           init:    1] init: !@postrecovery do_postrecovery()
+<11>[   14.658649] [7:           init:    1] init: !@postrecovery /efs/sec_efs/apn-changes.xml is not exist, skip delete_apn_changes()
+<14>[   14.658655] [7:           init:    1] init: Clearing BCB
+<6>[   14.658866] [3:tz_iwlog_thread:  298] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.7 is in FIPS approved mode
+<6>[   14.658874] [3:tz_iwlog_thread:  298] SW> [PA_TZ_DRV] [INF] [TA_CreateEntryPoint:135] Driver registered
+<6>[   14.658878] [3:tz_iwlog_thread:  298] SW> [PA_TZ_DRV] [INF] [PrintVersion:28] Version: PA_Driver,teegris,version_2.6.10,release,dpi
+<6>[   14.658883] [3:tz_iwlog_thread:  298] SW> [PA_TZ_DRV] [INF] [ConfigInit:309] GAF is loaded.
+<14>[   14.660313] [7:           init:    1] init: !@postrecovery remove recovery cache command successfully
+ 

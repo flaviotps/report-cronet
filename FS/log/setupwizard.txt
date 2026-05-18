@@ -1,0 +1,1091 @@
+10-22 08:13:50:466 NetworkDataSource : init NetworkDataSource
+10-22 08:13:50:473 NetworkRepository : init NetworkRepository
+10-22 08:13:50:474 SetupWizardApplication : onCreate setConfiguration
+10-22 08:13:50:476 SetupWizardApplication : isNetworkConnected false
+10-22 08:13:50:485 SetupWizardPreActionActivity : onCreate
+10-22 08:13:50:488 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+10-22 08:13:50:488 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+10-22 08:13:50:492 Utils : getSharedPreferences() : SharedPreferences(pref) is created.
+10-22 08:13:50:492 Utils : getSharedPreferencesEdit() : SharedPreferences.Editor is created.
+10-22 08:13:50:494 Utils : put Boolean in SharedPreferences [UseWizardScript] : true
+10-22 08:13:50:494 WizardSystemBarHelper : hideNavigationBar : window = com.android.internal.policy.PhoneWindow@5e169d6
+10-22 08:13:50:496 WizardSystemBarHelper : disableNotifications disable : 61145088
+10-22 08:13:50:500 Utils : put Int in SharedPreferences [currentStep] : 0
+10-22 08:13:52:074 WizardSystemBarHelper : hideNavigationBar : window = com.android.internal.policy.PhoneWindow@5e169d6
+10-22 08:13:53:896 SetupWizardPreActionActivity : maybeNext : run processSetupWizardPreAction
+10-22 08:13:53:911 SetupWizardPreActionActivity : [CATCH] failed to enable/ disable com.sec.android.app.setupwizard.OemPostSetupActivity
+10-22 08:13:53:913 Utils : [SET] Component is enable : com.sec.android.app.SecSetupWizard.SecureInterceptActivity
+10-22 08:13:53:917 SetupWizardPreActionActivity : [DB] get mobile_data : true
+10-22 08:13:53:918 SetupWizardPreActionActivity : [DB] set device_provisioning_mobile_data to 1
+10-22 08:13:53:919 SetupWizardPreActionActivity : processSetupWizardPreAction, isActivatedServerAID false, isSupportLanguageSelection false, isSupportCountrySelectionStep false
+10-22 08:13:53:921 SetupWizardPreActionActivity : For smart switch - action  : com.sec.android.easyMover.Agent.ACTION_SSM_POST_POSITION
+10-22 08:13:53:934 SetupWizardPreActionActivity : EM token (MODE_ALLOW_GET_GA_SCREENSHOT) is NOT installed.
+10-22 08:13:54:229 SetupWizardPreActionActivity : call com.android.wizard.NEXT and finish
+10-22 08:13:54:242 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId oem_pre_setup, mIsSetupFlow true, mIsSetupComplete false
+10-22 08:13:54:243 TSSutils : getActivationStatus: 0
+10-22 08:13:54:243 TSSutils : ActivationRebootFlow: 0
+10-22 08:13:54:243 TSSutils : isSupportCountrySelectionActivationRebootFlow: false
+10-22 08:13:54:243 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId sec_welcome, resultCode -1
+10-22 08:13:54:243 SetupWizardPreActionActivity : start SettingsObserverService
+10-22 08:13:54:269 SystemActivity : disableSetupWizardComponentsForSoftwareUpdate()
+10-22 08:13:54:268 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+10-22 08:13:54:270 Utils : [SET] Component is disable : com.sec.android.app.SecSetupWizard.fota.SoftwareUpdateFor80Wrapper
+10-22 08:13:54:271 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:13:54:272 SettingsObserverService : onCreate
+10-22 08:13:54:273 SettingsObserverService : registerDeviceProvisionedObserver
+10-22 08:13:54:274 SettingsObserverService : startForeground
+10-22 08:13:54:402 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.WELCOME pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.UI.IntroLanguageSpinnerActivity }, com.sec.android.app.SecSetupWizard
+10-22 08:13:54:426 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+10-22 08:13:54:449 IntroLanguageActivity : start Intro page
+10-22 08:13:54:453 Utils : [INFO] Timeout alarm pending event setted
+10-22 08:13:54:455 LocaleManager : initialize LocaleManager
+10-22 08:13:54:455 IntroLanguageActivity : Call from SecSetupWizard false
+10-22 08:13:54:553 WizardSystemBarHelper : hideNavigationBar : window = com.android.internal.policy.PhoneWindow@1f2561d
+10-22 08:13:54:695 LocaleManager : getLocales() START, localeInfos size : 103
+10-22 08:13:54:698 LocaleManager : getLocales() END, size of mLocales : 103
+10-22 08:13:54:698 IntroLanguageActivity : initViews : mCurrentLocale pt_BR, mCurrentLocaleIndex 51, localeMatchDetection true
+10-22 08:13:54:698 Utils : fontScale=1.0, maxFontScale=1.3, textSize=15, text=Português (Brasil)
+10-22 08:13:54:716 Utils : fontScale=1.0, maxFontScale=1.0, textSize=45, text=Boas-vindas
+10-22 08:13:54:717 IntroLanguageActivity : initViews : mWelcomeTitle Boas-vindas
+10-22 08:13:54:717 Utils : fontScale=1.0, maxFontScale=1.3, textSize=17, text=Iniciar
+10-22 08:13:54:717 Utils : fontScale=1.0, maxFontScale=1.3, textSize=17, text=
+10-22 08:13:54:718 Utils : fontScale=1.0, maxFontScale=1.3, textSize=15, text=Emergência
+10-22 08:13:54:718 Utils : fontScale=1.0, maxFontScale=1.3, textSize=15, text=Acessibilidade
+10-22 08:13:54:718 Utils : SetupWizard isSupportEmergencyButton : true
+10-22 08:13:55:077 IntroHelper : updateBackgroundView
+10-22 08:13:55:596 IntroHelper : [-864.0, 0.0], [0, 0, 2808, 2340]
+10-22 08:13:55:597 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DTVariantNoSimLock> : false
+10-22 08:13:56:137 KmeManager :  checkDeviceSupportsKme true
+10-22 08:13:56:138 IntroLanguageActivity : Initializing Plus Gesture Detector
+10-22 08:13:56:142 IntroLanguageActivity : onResume : IsStartedAnimation false
+10-22 08:13:56:143 IntroLanguageActivity : DevicePolicyManager getUserProvisioningState : 0
+10-22 08:13:56:144 IntroHelper : playVideoIn
+10-22 08:13:56:144 IntroLanguageActivity : startAnimation
+10-22 08:13:56:145 IntroLanguageActivity : startSpreadingCircleAnimation
+10-22 08:13:56:145 IntroLanguageActivity : startSpreadingCircleAnimation : display size getting from WindowMetrics is (1080, 2340)
+10-22 08:13:56:145 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:13:56:308 IntroHelper : playVideoIn onPrepared : mp4 play start
+10-22 08:13:58:493 IntroHelper : playVideoIn onCompletion : mp4 play done
+10-22 08:13:58:502 IntroLanguageActivity : mHandler msg what : 100
+10-22 08:14:00:241 IntroLanguageActivity : animationHandler msg what : 1000
+10-22 08:14:00:242 IntroLanguageActivity : animationHandler : playStartButtonAnimation
+10-22 08:14:02:602 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:02:603 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:08:378 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:08:379 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:09:197 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+10-22 08:14:09:200 SecSetupWizardIntentReceiver : isAllSetupWizardDone : enabled suw activity =com.sec.android.app.SecSetupWizard.SecSetupWizardActivity
+10-22 08:14:09:201 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=false
+10-22 08:14:13:479 LogHelper : onActivityStarting, Intent { cmp=com.sidia.suframa.notification/.NotificationActivity }, com.sidia.suframa.notification
+10-22 08:14:13:526 IntroLanguageActivity : onPause
+10-22 08:14:13:528 IntroSpreadingCircleAnimation : cancelTitleAnimation : str = Boas-vindas
+10-22 08:14:15:635 IntroLanguageActivity : onResume : IsStartedAnimation true
+10-22 08:14:15:637 IntroLanguageActivity : DevicePolicyManager getUserProvisioningState : 0
+10-22 08:14:15:647 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:15:648 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:21:432 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:21:432 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:27:212 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:27:212 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:32:987 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:32:988 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:38:778 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:38:780 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:44:572 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:44:576 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:50:365 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:50:367 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:53:452 LogHelper : onActivityStarting, Intent { cmp=com.sem.factoryapp/com.sem.factory.SemFactoryActivity }, com.sem.factoryapp
+10-22 08:14:53:468 IntroLanguageActivity : onPause
+10-22 08:14:53:468 IntroSpreadingCircleAnimation : cancelTitleAnimation : str = Boas-vindas
+10-22 08:14:53:759 IntroLanguageActivity : onResume : IsStartedAnimation true
+10-22 08:14:53:759 IntroLanguageActivity : DevicePolicyManager getUserProvisioningState : 0
+10-22 08:14:53:770 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:53:770 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:59:545 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:59:547 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:15:01:029 LogHelper : onActivityStarting, Intent { cmp=com.sem.factoryapp/com.sem.factory.SemFactoryActivity }, com.sem.factoryapp
+10-22 08:15:01:051 IntroLanguageActivity : onPause
+10-22 08:15:01:052 IntroSpreadingCircleAnimation : cancelTitleAnimation : str = Boas-vindas
+10-22 08:15:02:696 IntroLanguageActivity : onResume : IsStartedAnimation true
+10-22 08:15:02:697 IntroLanguageActivity : DevicePolicyManager getUserProvisioningState : 0
+10-22 08:15:02:707 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:15:02:707 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:15:08:483 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:15:08:486 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:15:14:273 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:15:14:277 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:15:20:063 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:15:20:066 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:15:25:850 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:15:25:850 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:15:27:305 IntroLanguageActivity : onPause
+10-22 08:15:27:305 IntroSpreadingCircleAnimation : cancelTitleAnimation : str = Boas-vindas
+10-22 08:13:40:381 NetworkDataSource : init NetworkDataSource
+10-22 08:13:40:386 NetworkRepository : init NetworkRepository
+10-22 08:13:40:387 SetupWizardApplication : onCreate setConfiguration
+10-22 08:13:40:390 SetupWizardApplication : isNetworkConnected false
+10-22 08:13:40:401 SetupWizardPreActionActivity : onCreate
+10-22 08:13:40:404 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+10-22 08:13:40:404 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+10-22 08:13:40:421 Utils : getSharedPreferences() : SharedPreferences(pref) is created.
+10-22 08:13:40:422 Utils : getSharedPreferencesEdit() : SharedPreferences.Editor is created.
+10-22 08:13:40:449 Utils : put Boolean in SharedPreferences [UseWizardScript] : true
+10-22 08:13:40:449 WizardSystemBarHelper : hideNavigationBar : window = com.android.internal.policy.PhoneWindow@7090fe6
+10-22 08:13:40:450 WizardSystemBarHelper : disableNotifications disable : 61145088
+10-22 08:13:40:453 Utils : put Int in SharedPreferences [currentStep] : 0
+10-22 08:13:41:394 WizardSystemBarHelper : hideNavigationBar : window = com.android.internal.policy.PhoneWindow@7090fe6
+10-22 08:13:42:366 SetupWizardPreActionActivity : maybeNext : run processSetupWizardPreAction
+10-22 08:13:42:372 SetupWizardPreActionActivity : [CATCH] failed to enable/ disable com.sec.android.app.setupwizard.OemPostSetupActivity
+10-22 08:13:42:373 Utils : [SET] Component is enable : com.sec.android.app.SecSetupWizard.SecureInterceptActivity
+10-22 08:13:42:376 SetupWizardPreActionActivity : [DB] get mobile_data : true
+10-22 08:13:42:376 SetupWizardPreActionActivity : [DB] set device_provisioning_mobile_data to 1
+10-22 08:13:42:376 SetupWizardPreActionActivity : processSetupWizardPreAction, isActivatedServerAID false, isSupportLanguageSelection false, isSupportCountrySelectionStep false
+10-22 08:13:42:380 SetupWizardPreActionActivity : For smart switch - action  : com.sec.android.easyMover.Agent.ACTION_SSM_POST_POSITION
+10-22 08:13:42:388 SetupWizardPreActionActivity : EM token (MODE_ALLOW_GET_GA_SCREENSHOT) is NOT installed.
+10-22 08:13:42:680 SetupWizardPreActionActivity : call com.android.wizard.NEXT and finish
+10-22 08:13:42:681 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId oem_pre_setup, mIsSetupFlow true, mIsSetupComplete false
+10-22 08:13:42:681 TSSutils : getActivationStatus: 0
+10-22 08:13:42:681 TSSutils : ActivationRebootFlow: 0
+10-22 08:13:42:681 TSSutils : isSupportCountrySelectionActivationRebootFlow: false
+10-22 08:13:42:681 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId sec_welcome, resultCode -1
+10-22 08:13:42:681 SetupWizardPreActionActivity : start SettingsObserverService
+10-22 08:13:42:691 SystemActivity : disableSetupWizardComponentsForSoftwareUpdate()
+10-22 08:13:42:691 Utils : [SET] Component is disable : com.sec.android.app.SecSetupWizard.fota.SoftwareUpdateFor80Wrapper
+10-22 08:13:42:704 SettingsObserverService : onCreate
+10-22 08:13:42:704 SettingsObserverService : registerDeviceProvisionedObserver
+10-22 08:13:42:705 SettingsObserverService : startForeground
+10-22 08:13:42:789 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+10-22 08:13:42:789 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:13:43:021 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+10-22 08:13:43:022 SecSetupWizardIntentReceiver : isAllSetupWizardDone : enabled suw activity =com.sec.android.app.SecSetupWizard.SecSetupWizardActivity
+10-22 08:13:43:023 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=false
+10-22 08:13:43:047 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.WELCOME pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.UI.IntroLanguageSpinnerActivity }, com.sec.android.app.SecSetupWizard
+10-22 08:13:43:056 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+10-22 08:13:43:069 IntroLanguageActivity : start Intro page
+10-22 08:13:43:070 Utils : [INFO] Timeout alarm pending event setted
+10-22 08:13:43:072 LocaleManager : initialize LocaleManager
+10-22 08:13:43:072 IntroLanguageActivity : Call from SecSetupWizard false
+10-22 08:13:43:150 WizardSystemBarHelper : hideNavigationBar : window = com.android.internal.policy.PhoneWindow@83e6416
+10-22 08:13:43:235 LocaleManager : getLocales() START, localeInfos size : 103
+10-22 08:13:43:237 LocaleManager : getLocales() END, size of mLocales : 103
+10-22 08:13:43:237 IntroLanguageActivity : initViews : mCurrentLocale pt_BR, mCurrentLocaleIndex 51, localeMatchDetection true
+10-22 08:13:43:237 Utils : fontScale=1.0, maxFontScale=1.3, textSize=15, text=Português (Brasil)
+10-22 08:13:43:239 Utils : fontScale=1.0, maxFontScale=1.0, textSize=45, text=Boas-vindas
+10-22 08:13:43:239 IntroLanguageActivity : initViews : mWelcomeTitle Boas-vindas
+10-22 08:13:43:239 Utils : fontScale=1.0, maxFontScale=1.3, textSize=17, text=Iniciar
+10-22 08:13:43:239 Utils : fontScale=1.0, maxFontScale=1.3, textSize=17, text=
+10-22 08:13:43:240 Utils : fontScale=1.0, maxFontScale=1.3, textSize=15, text=Emergência
+10-22 08:13:43:240 Utils : fontScale=1.0, maxFontScale=1.3, textSize=15, text=Acessibilidade
+10-22 08:13:43:240 Utils : SetupWizard isSupportEmergencyButton : true
+10-22 08:13:43:716 IntroHelper : updateBackgroundView
+10-22 08:13:43:966 IntroHelper : [-864.0, 0.0], [0, 0, 2808, 2340]
+10-22 08:13:43:966 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DTVariantNoSimLock> : false
+10-22 08:13:44:770 KmeManager :  checkDeviceSupportsKme true
+10-22 08:13:44:770 IntroLanguageActivity : Initializing Plus Gesture Detector
+10-22 08:13:44:773 IntroLanguageActivity : onResume : IsStartedAnimation false
+10-22 08:13:44:773 IntroLanguageActivity : DevicePolicyManager getUserProvisioningState : 0
+10-22 08:13:44:773 IntroHelper : playVideoIn
+10-22 08:13:44:774 IntroLanguageActivity : startAnimation
+10-22 08:13:44:774 IntroLanguageActivity : startSpreadingCircleAnimation
+10-22 08:13:44:774 IntroLanguageActivity : startSpreadingCircleAnimation : display size getting from WindowMetrics is (1080, 2340)
+10-22 08:13:44:774 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:13:45:022 IntroHelper : playVideoIn onPrepared : mp4 play start
+10-22 08:13:47:136 IntroHelper : playVideoIn onCompletion : mp4 play done
+10-22 08:13:47:143 IntroLanguageActivity : mHandler msg what : 100
+10-22 08:13:48:862 IntroLanguageActivity : animationHandler msg what : 1000
+10-22 08:13:48:863 IntroLanguageActivity : animationHandler : playStartButtonAnimation
+10-22 08:13:50:893 LogHelper : onActivityStarting, Intent { cmp=com.sidia.suframa.notification/.NotificationActivity }, com.sidia.suframa.notification
+10-22 08:13:50:906 IntroLanguageActivity : onPause
+10-22 08:13:50:906 IntroSpreadingCircleAnimation : cancelTitleAnimation : str = Boas-vindas
+10-22 08:13:52:969 IntroLanguageActivity : onResume : IsStartedAnimation true
+10-22 08:13:52:970 IntroLanguageActivity : DevicePolicyManager getUserProvisioningState : 0
+10-22 08:13:52:979 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:13:52:980 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:13:58:755 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:13:58:755 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:04:529 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:04:530 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:10:302 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:10:303 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:16:084 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:16:086 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:17:580 IntroLanguageActivity : onPause
+10-22 08:14:17:580 IntroSpreadingCircleAnimation : cancelTitleAnimation : str = Boas-vindas
+10-22 08:14:24:659 IntroLanguageActivity : onResume : IsStartedAnimation true
+10-22 08:14:24:660 IntroLanguageActivity : DevicePolicyManager getUserProvisioningState : 0
+10-22 08:14:24:688 IntroLanguageActivity : mHandler msg what : 11
+10-22 08:14:24:688 IntroSpreadingCircleAnimation : playTitleAnimation : str = Boas-vindas
+10-22 08:14:26:580 Utils : kernel: 6.1.138-android14-11
+10-22 08:14:26:581 Utils : kernel is Samsung
+10-22 08:14:26:582 Utils : Package not found : com.samsung.android.activation
+10-22 08:14:26:582 IntroLanguageActivity : Language is applied for the first time: pt-BR
+10-22 08:14:26:607 Utils : put Boolean in SharedPreferences [isLanguageSetByUser] : true
+10-22 08:14:26:609 Utils : INFO : The toast about no sim is not provided in models that supports eSIM step.
+10-22 08:14:26:609 Utils : INFO : isSimMissingToastRequired : false
+10-22 08:14:26:618 Utils : [SET] persist.sys.knox.provisioning_in_progress : 0
+10-22 08:14:26:618 Utils : put Int in SharedPreferences [currentStep] : 1
+10-22 08:14:26:619 Utils : Timeout alarm pending event canceled
+10-22 08:14:26:619 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId sec_welcome, mIsSetupFlow true, mIsSetupComplete false
+10-22 08:14:26:620 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId sec_eula, resultCode -1
+10-22 08:14:26:621 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+10-22 08:14:26:629 IntroLanguageActivity : onPause
+10-22 08:14:26:629 IntroSpreadingCircleAnimation : cancelTitleAnimation : str = Boas-vindas
+10-22 08:14:26:750 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.TERMS pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.UI.TermsAndConditionActivity }, com.sec.android.app.SecSetupWizard
+10-22 08:14:26:760 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+10-22 08:14:26:827 ChildrenAgreement : ChildrenAgreement, state = INIT
+10-22 08:14:26:828 ChildrenAgreement : [false, false, 2131820688, 9]
+10-22 08:14:26:828 ChildrenAgreement : ChildrenAgreement, state = INIT
+10-22 08:14:26:828 ChildrenAgreement : [false, false, 2131820688, 9]
+10-22 08:14:26:828 EULAPPMainActivity : countryCode=null
+10-22 08:14:26:828 ChildrenAgreement : ChildrenAgreement, state = INIT
+10-22 08:14:26:828 ChildrenAgreement : [false, false, 2131820688, 9]
+10-22 08:14:26:828 EULAPPMainActivity : Call from setupWizard false
+10-22 08:14:26:828 TnCutils : isDisablePrivacyPolicyAgreement : return true, countryiso_code = BR
+10-22 08:14:26:828 EULAPPMainActivity : The sentence of 'I agree to' is used in GDPR, LDPR and China.
+10-22 08:14:26:977 EULAPPMainActivity : If Auto Update is supported or not : true
+10-22 08:14:26:978 TnCutils : isDisablePrivacyPolicyAgreement : return true, countryiso_code = BR
+10-22 08:14:26:978 TnCutils : getTncSummaryType: TNC summaryType 1
+10-22 08:14:26:980 TnCutils : isSupportAntiMalware : false
+10-22 08:14:26:981 KmeManager :  checkDeviceSupportsKme already mKmeInitialized=true
+10-22 08:14:26:981 EULAPPMainActivity : IntroLanguageSpinnerActivity  KME bindToKmeService
+10-22 08:14:26:981 KmeManager : KME_Analysis: Binding to KmeService Elapsed Time: 58586 mIsBoundToKmeService = false
+10-22 08:14:26:983 KmeManager : Binding to KmeService: true
+10-22 08:14:27:083 KmeManager : KME_Analysis: Connected to IEnrollmentCheckService Elapsed Time: 58688 mCurrentKmeStatus = CHECK_NOT_STARTED
+10-22 08:14:32:563 EULAPPMainActivity : EULA is saved
+10-22 08:14:32:629 EULAPPMainActivity : PP is saved
+10-22 08:14:32:630 EULAPPMainActivity : [DB-LOG] put samsung_eula_agree_hqm DB to 1
+10-22 08:14:32:632 EULAPPMainActivity : Saved DIAG is deleted
+10-22 08:14:32:637 TnCutils : sendBroadcastForEulaAgreement is Done
+10-22 08:14:32:637 TnCutils : isSupportAntiMalware : false
+10-22 08:14:32:637 Utils : [GET] persist.sys.knox.provisioning_in_progress : 0
+10-22 08:14:32:637 Utils : put Int in SharedPreferences [currentStep] : 2
+10-22 08:14:32:638 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId sec_eula, mIsSetupFlow true, mIsSetupComplete false
+10-22 08:14:32:638 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <VZW_ACT> : false
+10-22 08:14:32:638 CustomerRegionChecker : isVzwActivationStepOnlyDevice:false
+10-22 08:14:32:638 KmeManager :  checkDeviceSupportsKme already mKmeInitialized=true
+10-22 08:14:32:645 KmeManager :  isB2bDeviceBeforeFactoryReset false
+10-22 08:14:32:645 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId check_quick_start, resultCode 106
+10-22 08:14:32:647 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+10-22 08:14:32:691 LogHelper : onActivityStarting, Intent { act=com.android.setupwizard.CHECK_QUICK_START pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.quickstart.CheckQuickStartActivity }, com.google.android.setupwizard
+10-22 08:14:32:695 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:14:32:711 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+10-22 08:14:32:713 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:14:32:725 LogHelper : onActivityStarting, Intent { act=com.android.wizard.LOAD cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+10-22 08:14:32:726 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:14:32:733 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.CHECK_FRP pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.account.CheckFrp }, com.google.android.setupwizard
+10-22 08:14:32:736 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:14:32:770 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+10-22 08:14:32:781 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:14:32:785 LogHelper : onActivityStarting, Intent { act=com.android.setupwizard.DEVICE_PAIRING pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.pairing.DevicePairingWrapper }, com.google.android.setupwizard
+10-22 08:14:32:789 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:14:32:802 LogHelper : onActivityStarting, Intent { act=com.google.android.gms.smartdevice.quickstart.TARGET_DEVICE_SETUP cmp=com.google.android.gms/.smartdevice.quickstart.ui.TargetQuickStartActivity }, com.google.android.gms
+10-22 08:15:17:001 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:15:17:111 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+10-22 08:15:17:119 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:15:17:169 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.TRANSFER_WIFI_INFO pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.network.TransferWifiInfo }, com.google.android.setupwizard
+10-22 08:15:17:180 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:15:24:177 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, false, true, false]
+10-22 08:15:24:177 NetworkDataSource : updateValue true
+10-22 08:15:24:178 SetupWizardApplication : isNetworkConnected true
+10-22 08:15:24:317 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+10-22 08:15:24:324 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:15:24:344 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.SECWIFISETUP pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.wrapper.SecWifiSetupWrapper }, com.sec.android.app.SecSetupWizard
+10-22 08:15:24:353 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+10-22 08:15:24:385 SecWifiSetupWrapper : isQuickStart=true, isWifiConnected = true
+10-22 08:15:24:385 SecWifiSetupWrapper : call com.android.wizard.NEXT and finish
+10-22 08:15:24:385 Utils : put Int in SharedPreferences [currentStep] : 3
+10-22 08:15:24:385 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId sec_wifi_setup, mIsSetupFlow true, mIsSetupComplete false
+10-22 08:15:24:386 KmeManager :  checkDeviceSupportsKme already mKmeInitialized=true
+10-22 08:15:24:386 Utils : isNetworkConnected : Wi-Fi
+10-22 08:15:24:386 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId kme_check_dialog, resultCode 302
+10-22 08:15:24:388 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+10-22 08:15:24:415 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.NETWORK_CHECK pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.network.NetworkCheck }, com.google.android.setupwizard
+10-22 08:15:24:447 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:15:24:453 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+10-22 08:15:24:460 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:15:24:479 LogHelper : onActivityStarting, Intent { act=com.android.wizard.LOAD cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+10-22 08:15:24:486 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:15:24:502 LogHelper : onActivityStarting, Intent { act=com.android.setupwizard.PROV_PROFILE_CHECKING pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.network.ProvisioningProfileCheckerFragment }, com.google.android.setupwizard
+10-22 08:15:24:506 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:15:24:555 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+10-22 08:15:24:561 LogHelper : onActivityResuming, com.google.android.setupwizard
+10-22 08:15:24:576 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.PRE_CHECKIN_AND_UPDATE pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.network.CompatCheckinAndEarlyUpdate }, com.google.android.setupwizard
+10-22 08:15:24:581 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 11:59:07:502 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 11:59:07:512 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 11:59:07:543 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.POST_CHECKIN_AND_UPDATE pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.update.PostCheckinAndUpdateActivity }, com.google.android.setupwizard
+12-06 11:59:07:552 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 11:59:07:579 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 11:59:07:584 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 11:59:07:600 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.NETWORK_CHECK pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.network.NetworkCheck }, com.google.android.setupwizard
+12-06 11:59:07:607 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 11:59:07:640 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 11:59:07:645 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 11:59:07:664 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.B2B_CHECK_PROGRESS pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.kme.B2bDeviceCheckActivity }, com.sec.android.app.SecSetupWizard
+12-06 11:59:07:672 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 11:59:07:683 B2bDeviceCheckActivity : KME_Analysis: B2B check dialog: onCreatefalse
+12-06 11:59:07:683 B2bDeviceCheckActivity : KME_Analysis: B2B check dialog: onCreatecom.sec.android.app.secsetupwizard.B2B_CHECK_PROGRESS
+12-06 11:59:07:703 KmeManager : Adding listener: B2bDeviceCheckActivity
+12-06 11:59:07:703 Utils : [GET] persist.sys.knox.provisioning_in_progress : 0
+12-06 11:59:07:704 Poller : Step: 1
+12-06 11:59:07:705 Poller : poller started
+12-06 11:59:07:705 B2bDeviceCheckActivity : Small width : 360
+12-06 11:59:07:705 KmeManager : Starting b2b device check ...
+12-06 11:59:07:707 Utils : isNetworkConnected : Wi-Fi
+12-06 11:59:07:707 KmeManager : isNetworkAvailable: true
+12-06 11:59:07:707 KmeManager : KME_Analysis: startEnrollmentCheck() Elapsed Time: 141699
+12-06 11:59:07:707 B2bDeviceCheckActivity : KME_Analysis: B2B check dialog:Start Elapsed Time : 141700
+12-06 11:59:08:705 Poller : Step: 2
+12-06 11:59:09:089 KmeManager : KME_Analysis: onEnrollmentStatusReceived: false mSwipeEnrollStatus =false Elapsed Time: 143082
+12-06 11:59:09:090 KmeManager : KME_Analysis: updateB2BDeviceStatus: false mSwipeEnrollStatus =false
+12-06 11:59:09:090 B2bDeviceCheckActivity : Receiving result: NOT_B2B_DEVICE from class com.sec.android.app.SecSetupWizard.kme.B2bDeviceCheckActivity
+12-06 11:59:09:090 Poller : poller stopped
+12-06 11:59:09:090 KmeManager : KME_Analysis: updateB2BDeviceStatus: false mSwipeEnrollStatus =false
+12-06 11:59:09:091 KmeManager : Removing listener: B2bDeviceCheckActivity
+12-06 11:59:09:092 Utils : isGoogleFrpEnabled() ret : false
+12-06 11:59:09:093 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId kme_check_dialog, mIsSetupFlow true, mIsSetupComplete false
+12-06 11:59:09:093 KmeManager : KME_Analysis: Binding to KmeService Elapsed Time: 143086 mIsBoundToKmeService = true
+12-06 11:59:09:095 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId zero_touch, resultCode -1
+12-06 11:59:09:097 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 11:59:09:104 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 11:59:09:113 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.CHECK_TSS_CONDITION pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.google.TssConditionCheckActivity }, com.sec.android.app.SecSetupWizard
+12-06 11:59:09:119 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 11:59:09:126 TssConditionCheckActivity : call com.android.wizard.NEXT and finish
+12-06 11:59:09:126 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId check_tss_condition, mIsSetupFlow true, mIsSetupComplete false
+12-06 11:59:09:127 Utils : isNetworkConnected : Wi-Fi
+12-06 11:59:09:127 TSSutils : getActivationStatus: 1
+12-06 11:59:09:132 TSSutils : isSupportTssSetupStep: true, isNetworkConnected true, isSmartSwitchRunning FALSE
+12-06 11:59:09:132 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId net_tss_setup, resultCode 207
+12-06 11:59:09:134 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 11:59:09:157 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.NET_TSS_SETUP pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.wrapper.TssSetupWrapper }, com.sec.android.app.SecSetupWizard
+12-06 11:59:09:163 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 11:59:09:172 TssSetupWrapper : onCreate() TssSetupWrapper
+12-06 11:59:09:173 TssSetupWrapper : Start TSS setup ...
+12-06 11:59:09:174 LogHelper : onActivityStarting, Intent { act=com.samsung.android.sdm.config.TSS_SETUPWIZARD cmp=com.samsung.android.sdm.config/.suw.TssSetupActivity }, com.samsung.android.sdm.config
+12-06 11:59:09:845 B2bDeviceCheckActivity : KME_Analysis: B2B check dialog: Stop
+12-06 11:59:57:383 NetworkDataSource : init NetworkDataSource
+12-06 11:59:57:386 NetworkRepository : init NetworkRepository
+12-06 11:59:57:386 SetupWizardApplication : onCreate setConfiguration
+12-06 11:59:57:388 SetupWizardApplication : isNetworkConnected false
+12-06 11:59:57:397 SetupWizardPreActionActivity : onCreate
+12-06 11:59:57:398 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+12-06 11:59:57:399 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+12-06 11:59:57:404 Utils : getSharedPreferences() : SharedPreferences(pref) is created.
+12-06 11:59:57:405 Utils : getSharedPreferencesEdit() : SharedPreferences.Editor is created.
+12-06 11:59:57:413 Utils : put Boolean in SharedPreferences [UseWizardScript] : true
+12-06 11:59:57:413 WizardSystemBarHelper : hideNavigationBar : window = com.android.internal.policy.PhoneWindow@a7a94a3
+12-06 11:59:57:414 WizardSystemBarHelper : disableNotifications disable : 61145088
+12-06 11:59:57:422 SetupWizardPreActionActivity : Before TSS activation the step is run by 3
+12-06 11:59:57:422 Utils : put Int in SharedPreferences [currentStep] : 2
+12-06 11:59:57:424 NetworkCallbackUtils : registerNetworkCallback
+12-06 11:59:58:602 WizardSystemBarHelper : hideNavigationBar : window = com.android.internal.policy.PhoneWindow@a7a94a3
+12-06 12:00:00:437 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+12-06 12:00:00:438 SecSetupWizardIntentReceiver : isAllSetupWizardDone : enabled suw activity =com.sec.android.app.SecSetupWizard.SecSetupWizardActivity
+12-06 12:00:00:438 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=false
+12-06 12:00:04:454 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, false, true, false]
+12-06 12:00:04:455 NetworkDataSource : updateValue true
+12-06 12:00:04:455 SetupWizardApplication : isNetworkConnected true
+12-06 12:00:04:455 NetworkCallbackUtils : onAvailable 100
+12-06 12:00:04:457 SetupWizardPreActionActivity : maybeNext : run processSetupWizardPreAction
+12-06 12:00:04:459 SetupWizardPreActionActivity : [CATCH] failed to enable/ disable com.sec.android.app.setupwizard.OemPostSetupActivity
+12-06 12:00:04:462 Utils : [SET] Component is enable : com.sec.android.app.SecSetupWizard.SecureInterceptActivity
+12-06 12:00:04:467 SetupWizardPreActionActivity : [DB] get mobile_data : true
+12-06 12:00:04:467 SetupWizardPreActionActivity : [DB] set device_provisioning_mobile_data to 1
+12-06 12:00:04:468 SetupWizardPreActionActivity : processSetupWizardPreAction, isActivatedServerAID true, isSupportLanguageSelection false, isSupportCountrySelectionStep false
+12-06 12:00:04:470 SetupWizardPreActionActivity : For smart switch - action  : com.sec.android.easyMover.Agent.ACTION_SSM_POST_POSITION
+12-06 12:00:04:491 SetupWizardPreActionActivity : EM token (MODE_ALLOW_GET_GA_SCREENSHOT) is NOT installed.
+12-06 12:00:05:446 SetupWizardPreActionActivity : call com.android.wizard.NEXT and finish
+12-06 12:00:05:447 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId oem_pre_setup, mIsSetupFlow true, mIsSetupComplete false
+12-06 12:00:05:447 TSSutils : getActivationStatus: 2
+12-06 12:00:05:447 TSSutils : ActivationRebootFlow: 1
+12-06 12:00:05:447 WizardScriptManager : TssSetupActivationRebootFlow will be started...
+12-06 12:00:05:448 Utils : [GET] persist.sys.knox.provisioning_in_progress : 0
+12-06 12:00:05:448 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId check_quick_start, resultCode 106
+12-06 12:00:05:448 SetupWizardPreActionActivity : start SettingsObserverService
+12-06 12:00:05:508 SystemActivity : disableSetupWizardComponentsForSoftwareUpdate()
+12-06 12:00:05:509 Utils : [SET] Component is disable : com.sec.android.app.SecSetupWizard.fota.SoftwareUpdateFor80Wrapper
+12-06 12:00:05:511 SettingsObserverService : onCreate
+12-06 12:00:05:511 SettingsObserverService : registerDeviceProvisionedObserver
+12-06 12:00:05:512 SettingsObserverService : startForeground
+12-06 12:00:05:515 NetworkCallbackUtils : unregisterNetworkCallback
+12-06 12:00:05:799 SecWifiSetupWrapper : isQuickStart=true, isWifiConnected = true
+12-06 12:00:05:800 SecWifiSetupWrapper : call com.android.wizard.NEXT and finish
+12-06 12:00:05:800 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId sec_wifi_setup, mIsSetupFlow true, mIsSetupComplete false
+12-06 12:00:05:840 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:05:840 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:05:840 LogHelper : onActivityStarting, Intent { act=com.android.setupwizard.CHECK_QUICK_START pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.quickstart.CheckQuickStartActivity }, com.google.android.setupwizard
+12-06 12:00:05:840 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityStarting, Intent { act=com.android.wizard.LOAD cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.CHECK_FRP pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.account.CheckFrp }, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityStarting, Intent { act=com.android.setupwizard.DEVICE_PAIRING pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.pairing.DevicePairingWrapper }, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.TRANSFER_WIFI_INFO pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.network.TransferWifiInfo }, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:05:841 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.SECWIFISETUP pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.wrapper.SecWifiSetupWrapper }, com.sec.android.app.SecSetupWizard
+12-06 12:00:05:841 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:00:06:600 KmeManager :  checkDeviceSupportsKme true
+12-06 12:00:06:600 Utils : isNetworkConnected : Wi-Fi
+12-06 12:00:06:601 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId kme_check_dialog, resultCode 302
+12-06 12:00:06:602 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:06:658 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.NETWORK_CHECK pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.network.NetworkCheck }, com.google.android.setupwizard
+12-06 12:00:06:659 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:06:835 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:06:835 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:06:847 LogHelper : onActivityStarting, Intent { act=com.android.wizard.LOAD cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:06:856 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:06:869 LogHelper : onActivityStarting, Intent { act=com.android.setupwizard.PROV_PROFILE_CHECKING pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.network.ProvisioningProfileCheckerFragment }, com.google.android.setupwizard
+12-06 12:00:06:869 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:06:887 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:06:891 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:06:904 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.PRE_CHECKIN_AND_UPDATE pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.network.CompatCheckinAndEarlyUpdate }, com.google.android.setupwizard
+12-06 12:00:06:917 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:14:340 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:14:354 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:14:365 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.POST_CHECKIN_AND_UPDATE pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.update.PostCheckinAndUpdateActivity }, com.google.android.setupwizard
+12-06 12:00:14:376 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:14:405 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:14:413 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:14:426 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.NETWORK_CHECK pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.network.NetworkCheck }, com.google.android.setupwizard
+12-06 12:00:14:431 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:14:469 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:14:480 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:14:503 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.B2B_CHECK_PROGRESS pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.kme.B2bDeviceCheckActivity }, com.sec.android.app.SecSetupWizard
+12-06 12:00:14:503 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:00:14:507 B2bDeviceCheckActivity : KME_Analysis: B2B check dialog: onCreatefalse
+12-06 12:00:14:507 B2bDeviceCheckActivity : KME_Analysis: B2B check dialog: onCreatecom.sec.android.app.secsetupwizard.B2B_CHECK_PROGRESS
+12-06 12:00:14:514 KmeManager : Adding listener: B2bDeviceCheckActivity
+12-06 12:00:14:515 Utils : [GET] persist.sys.knox.provisioning_in_progress : 0
+12-06 12:00:14:517 Poller : Step: 1
+12-06 12:00:14:517 Poller : poller started
+12-06 12:00:14:517 B2bDeviceCheckActivity : Small width : 360
+12-06 12:00:14:517 KmeManager : KME_Analysis: Binding to KmeService Elapsed Time: 29733 mIsBoundToKmeService = false
+12-06 12:00:14:518 B2bDeviceCheckActivity : KME_Analysis: B2B check dialog:Start Elapsed Time : 29734
+12-06 12:00:14:540 KmeManager : Binding to KmeService: true
+12-06 12:00:14:576 KmeManager : KME_Analysis: Connected to IEnrollmentCheckService Elapsed Time: 29792 mCurrentKmeStatus = CHECK_NOT_STARTED
+12-06 12:00:15:465 LogHelper : onActivityStarting, Intent { cmp=com.sidia.suframa.notification/.NotificationActivity }, com.sidia.suframa.notification
+12-06 12:00:15:518 Poller : Step: 2
+12-06 12:00:16:520 Poller : Step: 3
+12-06 12:00:17:521 Poller : Step: 4
+12-06 12:00:18:523 Poller : Step: 5
+12-06 12:00:19:526 B2bDeviceCheckActivity : Could not verify device b2b status. Timer expired KMEstaus= CHECK_NOT_STARTED
+12-06 12:00:19:526 KmeManager : KME_Analysis: updateB2BDeviceStatus: false mSwipeEnrollStatus =false
+12-06 12:00:19:526 KmeManager : Removing listener: B2bDeviceCheckActivity
+12-06 12:00:19:530 Utils : isGoogleFrpEnabled() ret : false
+12-06 12:00:19:532 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId kme_check_dialog, mIsSetupFlow true, mIsSetupComplete false
+12-06 12:00:19:532 KmeManager : KME_Analysis: Binding to KmeService Elapsed Time: 34748 mIsBoundToKmeService = true
+12-06 12:00:19:534 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId zero_touch, resultCode -1
+12-06 12:00:19:535 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:19:573 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.CHECK_TSS_CONDITION pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.google.TssConditionCheckActivity }, com.sec.android.app.SecSetupWizard
+12-06 12:00:19:583 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:00:19:589 TssConditionCheckActivity : call com.android.wizard.NEXT and finish
+12-06 12:00:19:590 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId check_tss_condition, mIsSetupFlow true, mIsSetupComplete false
+12-06 12:00:19:590 Utils : isNetworkConnected : Wi-Fi
+12-06 12:00:19:590 TSSutils : getActivationStatus: 2
+12-06 12:00:19:592 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:00:19:593 Poller : poller stopped
+12-06 12:00:19:772 TSSutils : isSupportTssSetupStep: false, isNetworkConnected true, isSmartSwitchRunning FALSE
+12-06 12:00:19:772 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId quick_start_transfer_account_flow, resultCode -1
+12-06 12:00:19:774 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:19:814 LogHelper : onActivityStarting, Intent { act=com.android.wizard.LOAD cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:19:814 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:19:830 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.ZERO_TOUCH_SETUP pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.user.ZeroTouchWrapper }, com.google.android.setupwizard
+12-06 12:00:19:833 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:19:871 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:19:874 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:19:889 LogHelper : onActivityStarting, Intent { act=com.android.wizard.LOAD cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:19:892 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:19:900 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.CHECK_FRP pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.account.CheckFrp }, com.google.android.setupwizard
+12-06 12:00:19:905 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:19:927 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:19:927 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:19:936 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.LOAD_ADD_ACCOUNT_INTENT pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.account.LoadAddAccountIntent }, com.google.android.setupwizard
+12-06 12:00:19:944 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:20:485 B2bDeviceCheckActivity : KME_Analysis: B2B check dialog: Stop
+12-06 12:00:21:471 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:00:21:478 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:21:492 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.ACCOUNT_SETUP pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.account.AccountSetupWrapper }, com.google.android.setupwizard
+12-06 12:00:21:499 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:00:21:521 LogHelper : onActivityStarting, Intent { act=com.google.android.gms.ui.UNPACKING_REDIRECT dat=intent://com.google.android.gms.auth.uiflows.common/... pkg=com.google.android.gms cmp=com.google.android.gms/.auth.uiflows.common.UnpackingRedirectActivity }, com.google.android.gms
+12-06 12:00:21:815 LogHelper : onActivityStarting, Intent { cat=[FLAG_ACTIVITY_FORWARD_RESULT,defaultPendingIntent,categoryhack:sessionid=fc119e94-e549-4ec1-837f-d36a3e449729] cmp=com.google.android.gms/.auth.uiflows.addaccount.AccountIntroActivity }, com.google.android.gms
+12-06 12:00:21:820 LogHelper : onActivityResuming, com.google.android.gms
+12-06 12:00:21:844 LogHelper : onActivityStarting, Intent { cmp=com.google.android.gms/.auth.uiflows.addaccount.WrapperControlledActivity }, com.google.android.gms
+12-06 12:00:21:849 LogHelper : onActivityResuming, com.google.android.gms
+12-06 12:00:21:925 LogHelper : onActivityStarting, Intent { act=com.google.android.gms.auth.addaccount.PRE_ADD_ACCOUNT cmp=com.google.android.gms/.auth.uiflows.addaccount.PreAddAccountActivity }, com.google.android.gms
+12-06 12:00:26:897 LogHelper : onActivityResuming, com.google.android.gms
+12-06 12:00:26:917 LogHelper : onActivityStarting, Intent { cmp=com.google.android.gms/.auth.setup.d2d.SmartDeviceActivity }, com.google.android.gms
+12-06 12:00:26:930 LogHelper : onActivityResuming, com.google.android.gms
+12-06 12:00:26:957 LogHelper : onActivityStarting, Intent { cmp=com.google.android.gms/.smartdevice.quickstart.ui.TargetQuickStartActivity }, com.google.android.gms
+12-06 12:01:45:274 LogHelper : onActivityResuming, com.google.android.gms
+12-06 12:01:45:305 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:01:45:360 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:01:45:412 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.GMS_ACCOUNT_CHECKIN pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.account.GmsAccountCheckin }, com.google.android.setupwizard
+12-06 12:01:45:420 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:01:46:967 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:01:46:985 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:01:47:947 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.ESIM_SETUP pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.wrapper.SecEsimSetupWrapper }, com.sec.android.app.SecSetupWizard
+12-06 12:01:47:956 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:01:48:019 SecEsimSetupWrapper : onCreate
+12-06 12:01:48:021 SecEsimSetupWrapper : isEnabledSimDetected : no pSIM
+12-06 12:01:48:021 SecEsimSetupWrapper : isESimDetected : exception java.nio.file.NoSuchFileException: /efs/sec_efs/pn
+12-06 12:01:48:021 SecEsimSetupWrapper : isESimDetected : no eSim
+12-06 12:01:48:022 Utils : isNetworkConnected : Wi-Fi
+12-06 12:01:48:022 SecEsimSetupWrapper : Start e-SIM setup ...
+12-06 12:01:48:023 LogHelper : onActivityStarting, Intent { act=com.samsung.android.app.telephonyui.action.SUW_ADD_MOBILE_PLAN cmp=com.samsung.android.app.telephonyui/.netsettings.ui.esim.SuwAddMobilePlanActivity }, com.samsung.android.app.telephonyui
+12-06 12:05:43:212 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:05:43:295 SecEsimSetupWrapper : onActivityResult : -1
+12-06 12:05:43:299 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId sec_esim_setup, mIsSetupFlow true, mIsSetupComplete false
+12-06 12:05:43:300 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <VZW_ACT> : false
+12-06 12:05:43:300 CustomerRegionChecker : isVzwActivationStepOnlyDevice:false
+12-06 12:05:43:300 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId sec_esim_post_setup, resultCode -1
+12-06 12:05:43:305 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:05:43:376 LogHelper : onActivityStarting, Intent { act=com.android.wizard.LOAD cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:05:43:385 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:05:43:398 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.CHECK_DEVICE_MANAGEMENT pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.provision.CheckDeviceManagementActivity }, com.google.android.setupwizard
+12-06 12:05:43:400 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:05:43:419 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:05:43:422 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:05:43:429 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.CHECK_PLAY_EU_STATUS pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.update.CheckPlayEarlyUpdate }, com.google.android.setupwizard
+12-06 12:05:43:433 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:05:43:451 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:05:43:454 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:05:43:462 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.ACTION_START_RESTORE pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.restore.StartRestoreWrapper }, com.google.android.setupwizard
+12-06 12:05:43:466 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:05:43:536 LogHelper : onActivityStarting, Intent { act=com.google.android.apps.restore.qs.START_RESTORE pkg=com.google.android.apps.restore cmp=com.google.android.apps.restore/.qs.startrestore.StartRestore }, com.google.android.apps.restore
+12-06 12:05:43:639 LogHelper : onActivityStarting, Intent { act=android.intent.action.MAIN cat=[android.intent.category.INFO] pkg=com.google.android.apps.restore cmp=com.google.android.apps.restore/.qs.navroot.NavRootActivity }, com.google.android.apps.restore
+12-06 12:05:43:643 LogHelper : onActivityResuming, com.google.android.apps.restore
+12-06 12:05:45:723 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:05:45:745 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:05:45:786 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.CHECK_SMART_SWITCH_CONDITION pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.google.SmartSwitchConditionCheckActivity }, com.sec.android.app.SecSetupWizard
+12-06 12:05:45:796 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:05:45:807 SmartSwitchConditionCheckActivity : call com.android.wizard.NEXT and finish
+12-06 12:05:45:807 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId check_smart_switch_condition, mIsSetupFlow true, mIsSetupComplete false
+12-06 12:05:45:807 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId start_smart_switch, resultCode 204
+12-06 12:05:45:810 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:05:45:835 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.SEC_RESTORE pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.wrapper.SecRestoreDataWrapper }, com.sec.android.app.SecSetupWizard
+12-06 12:05:45:843 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:05:45:855 SecRestoreDataWrapper : onCreate : SecRestoreDataWrapper
+12-06 12:05:45:857 SecRestoreDataWrapper : Start launchSecRestore...
+12-06 12:05:45:861 LogHelper : onActivityStarting, Intent { act=com.sec.android.easyMover.agent.SETUP_WIZARD_SMART_SWITCH cmp=com.sec.android.easyMover.Agent/.FastTrackActivity }, com.sec.android.easyMover.Agent
+12-06 12:05:46:020 LogHelper : onActivityStarting, Intent { act=com.sec.android.easyMover.SETUP_WIZARD_SMART_SWITCH_UNIFIED pkg=com.sec.android.easyMover cmp=com.sec.android.easyMover/.ui.OOBELauncherActivity }, com.sec.android.easyMover
+12-06 12:05:46:026 LogHelper : onActivityResuming, com.sec.android.easyMover
+12-06 12:05:46:138 LogHelper : onActivityStarting, Intent { cmp=com.sec.android.easyMover/.ui.WelcomeActivity }, com.sec.android.easyMover
+12-06 12:05:47:971 LogHelper : onActivityStarting, Intent { cmp=com.sec.android.easyMover/.ui.RuntimePermissionActivity }, com.sec.android.easyMover
+12-06 12:05:47:985 LogHelper : onActivityResuming, com.sec.android.easyMover
+12-06 12:05:50:507 LogHelper : onActivityStarting, Intent { cmp=com.sec.android.easyMover/.ui.GoogleQuickSetupActivity }, com.sec.android.easyMover
+12-06 12:05:50:520 LogHelper : onActivityResuming, com.sec.android.easyMover
+12-06 12:05:52:449 LogHelper : onActivityStarting, Intent { cmp=com.sec.android.easyMover/.ui.ConnectionActivity }, com.sec.android.easyMover
+12-06 12:07:00:305 LogHelper : onActivityStarting, Intent { cmp=com.sec.android.easyMover/.ui.WirelessConnectingActivity }, com.sec.android.easyMover
+12-06 12:07:08:549 LogHelper : onActivityStarting, Intent { act=SelectByReceiverLoading cmp=com.sec.android.easyMover/.ui.D2DSearchActivity }, com.sec.android.easyMover
+12-06 12:07:44:308 LogHelper : onActivityStarting, Intent { act=SelectByReceiverLoading cmp=com.sec.android.easyMover/.ui.D2DContentsListActivity }, com.sec.android.easyMover
+12-06 12:07:44:315 LogHelper : onActivityResuming, com.sec.android.easyMover
+12-06 12:08:08:441 LogHelper : onActivityStarting, Intent { cmp=com.sec.android.easyMover/.ui.TransferCheckerActivity }, com.sec.android.easyMover
+12-06 12:08:12:103 LogHelper : onActivityResuming, com.sec.android.easyMover
+12-06 12:08:12:168 LogHelper : onActivityStarting, Intent { cmp=com.sec.android.easyMover/.ui.PreTransportActivity }, com.sec.android.easyMover
+12-06 12:08:12:230 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:09:35:012 SecRestoreDataWrapper : onActivityResult : requestCode 2, resultCode -1
+12-06 12:09:35:014 SecRestoreDataWrapper : onActivityResult : Restore is normally started.
+12-06 12:09:35:015 SecRestoreDataWrapper : finishAction: isBack false
+12-06 12:09:35:015 Utils : put Boolean in SharedPreferences [selectSmartSwitch] : true
+12-06 12:09:35:016 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId sec_restore, mIsSetupFlow true, mIsSetupComplete false
+12-06 12:09:35:018 Utils : isNetworkConnected : Wi-Fi
+12-06 12:09:35:018 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId setup_as_new_flow, resultCode -1
+12-06 12:09:35:020 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:09:35:081 LogHelper : onActivityStarting, Intent { act=com.android.wizard.LOAD cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:09:35:086 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:09:35:096 LogHelper : onActivityStarting, Intent { act=com.android.setupwizard.DATE_TIME pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.time.DateTimeActivity }, com.google.android.setupwizard
+12-06 12:09:35:100 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:09:35:119 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:09:35:122 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:09:35:129 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.GED_LOCK_SCREEN pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.wrapper.SecLockSetupWrapper }, com.sec.android.app.SecSetupWizard
+12-06 12:09:35:134 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:09:35:151 SecLockSetupWrapper : onCreate() SecLockSetupWrapper
+12-06 12:09:35:156 SecLockSetupWrapper : Start LockScreen with 3P lock...
+12-06 12:09:35:158 LogHelper : onActivityStarting, Intent { act=com.android.settings.SETUP_LOCK_SCREEN cmp=com.android.settings/.password.SetupChooseLockGeneric }, com.android.settings
+12-06 12:09:39:331 LogHelper : onActivityStarting, Intent { cmp=com.android.settings/com.samsung.android.settings.biometrics.fingerprint.FingerprintLockSettings }, com.android.settings
+12-06 12:09:39:359 LogHelper : onActivityStarting, Intent { cmp=com.android.settings/com.samsung.android.settings.biometrics.SetupBiometricsChooseLockGeneric }, com.android.settings
+12-06 12:09:44:079 LogHelper : onActivityStarting, Intent { cmp=com.android.settings/.password.SetupChooseLockPassword }, com.android.settings
+12-06 12:09:54:785 LogHelper : onActivityResuming, com.android.settings
+12-06 12:09:54:795 LogHelper : onActivityResuming, com.android.settings
+12-06 12:09:54:808 LogHelper : onActivityResuming, com.android.settings
+12-06 12:09:54:824 LogHelper : onActivityStarting, Intent { cmp=com.android.settings/com.samsung.android.settings.biometrics.SuwBiometricsSetScreenLockActivity }, com.android.settings
+12-06 12:09:57:022 LogHelper : onActivityResuming, com.android.settings
+12-06 12:09:57:046 LogHelper : onActivityStarting, Intent { cmp=com.android.settings/com.samsung.android.settings.biometrics.SuwBiometricsDisclaimerActivity }, com.android.settings
+12-06 12:09:58:680 LogHelper : onActivityResuming, com.android.settings
+12-06 12:09:58:706 LogHelper : onActivityStarting, Intent { cmp=com.android.settings/com.samsung.android.settings.biometrics.fingerprint.RegisterFingerprint }, com.android.settings
+12-06 12:09:58:754 LogHelper : onActivityStarting, Intent { cmp=com.samsung.android.biometrics.app.setting/.fingerprint.enroll.FingerprintEnrollActivity }, com.samsung.android.biometrics.app.setting
+12-06 12:10:27:684 LogHelper : onActivityResuming, com.android.settings
+12-06 12:10:27:743 LogHelper : onActivityResuming, com.android.settings
+12-06 12:10:27:755 LogHelper : onActivityStarting, Intent { cmp=com.samsung.android.biometrics.app.setting/.fingerprint.enroll.FingerprintEnrollActivity }, com.samsung.android.biometrics.app.setting
+12-06 12:10:55:161 LogHelper : onActivityResuming, com.android.settings
+12-06 12:10:55:202 LogHelper : onActivityResuming, com.android.settings
+12-06 12:10:55:238 LogHelper : onActivityResuming, com.android.settings
+12-06 12:10:55:324 LogHelper : onActivityStarting, Intent { cmp=com.android.settings/com.samsung.android.settings.biometrics.fingerprint.SuwFingerprintUsefulFeature }, com.android.settings
+12-06 12:10:59:271 LogHelper : onActivityResuming, com.android.settings
+12-06 12:10:59:430 LogHelper : onActivityResuming, com.android.settings
+12-06 12:10:59:456 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:10:59:474 SecLockSetupWrapper : onActivityResult : -1
+12-06 12:10:59:475 SecLockSetupWrapper : onActivityResult finishAction
+12-06 12:10:59:475 SecLockSetupWrapper : call com.android.wizard.NEXT and finish
+12-06 12:10:59:476 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId lock_screen, mIsSetupFlow true, mIsSetupComplete false
+12-06 12:10:59:476 WizardScriptManager : getNextIntentFromWizardScript : [Next] use default intent
+12-06 12:10:59:490 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:10:59:521 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.GOOGLE_SERVICES pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.user.GoogleServicesWrapper }, com.google.android.setupwizard
+12-06 12:10:59:524 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:10:59:540 LogHelper : onActivityStarting, Intent { act=com.google.android.gms.auth.GOOGLE_SERVICES pkg=com.google.android.gms cmp=com.google.android.gms/.setupservices.GoogleServicesActivity }, com.google.android.gms
+12-06 12:11:07:663 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:11:07:693 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:11:07:732 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.ACCOUNT_CHECK pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.account.AccountCheck }, com.google.android.setupwizard
+12-06 12:11:07:736 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:11:07:769 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:11:07:774 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:11:07:788 LogHelper : onActivityStarting, Intent { act=com.android.wizard.LOAD cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:11:07:798 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:11:07:813 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.OPA_OPT_IN pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.account.OpaWrapper }, com.google.android.setupwizard
+12-06 12:11:07:818 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:11:07:841 LogHelper : onActivityStarting, Intent { act=com.google.android.apps.gsa.opa.OPA_OPT_IN_WRAPPED cmp=com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.opa.setupwizard.SetupWizardActivity }, com.google.android.googlequicksearchbox
+12-06 12:11:07:895 LogHelper : onActivityStarting, Intent { act=com.google.android.apps.search.assistant.SUW_WRAPPED cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.assistant.surfaces.onboarding.setupwizard.SetupWizardActivity }, com.google.android.googlequicksearchbox
+12-06 12:11:08:867 LogHelper : onActivityStarting, Intent { act=com.google.android.apps.search.assistant.SUW_WRAPPED cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.assistant.surfaces.onboarding.setupwizard.SetupWizardActivity }, com.google.android.googlequicksearchbox
+12-06 12:11:08:871 LogHelper : onActivityResuming, com.google.android.googlequicksearchbox
+12-06 12:11:10:800 LogHelper : onActivityStarting, Intent { act=com.google.android.apps.search.assistant.SUW_WRAPPED cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.assistant.surfaces.onboarding.setupwizard.SetupWizardActivity }, com.google.android.googlequicksearchbox
+12-06 12:11:13:203 LogHelper : onActivityResuming, com.google.android.googlequicksearchbox
+12-06 12:11:13:234 LogHelper : onActivityResuming, com.google.android.googlequicksearchbox
+12-06 12:11:13:267 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:11:13:296 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:11:13:332 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.GED_PAI_SCREEN pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.wrapper.GooglePAIWrapper }, com.sec.android.app.SecSetupWizard
+12-06 12:11:13:343 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:11:13:355 GooglePAIWrapper : onCreate() GooglePAIWrapper
+12-06 12:11:13:355 GooglePAIWrapper : New model launched after U OS supports Galaxy Store Restore.
+12-06 12:11:13:355 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <GooglePAI> : false
+12-06 12:11:13:355 GooglePAIWrapper : PAI step is not provided in new models with Galaxy Store Restore.
+12-06 12:11:13:355 GooglePAIWrapper : call com.android.wizard.NEXT and finish
+12-06 12:11:13:355 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId google_pai, mIsSetupFlow true, mIsSetupComplete false
+12-06 12:11:13:355 WizardScriptManager : getNextIntentFromWizardScript : [Next] use default intent
+12-06 12:11:13:356 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:11:13:374 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.ACTION_FINISH_RESTORE pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.restore.FinishRestoreWrapper }, com.google.android.setupwizard
+12-06 12:11:13:387 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:11:13:407 LogHelper : onActivityStarting, Intent { act=com.google.android.apps.restore.qs.FINISH_RESTORE pkg=com.google.android.apps.restore cmp=com.google.android.apps.restore/.qs.finishrestore.FinishRestore }, com.google.android.apps.restore
+12-06 12:11:13:441 LogHelper : onActivityStarting, Intent { act=android.intent.action.MAIN cat=[android.intent.category.INFO] pkg=com.google.android.apps.restore cmp=com.google.android.apps.restore/.qs.navroot.NavRootActivity }, com.google.android.apps.restore
+12-06 12:11:13:444 LogHelper : onActivityResuming, com.google.android.apps.restore
+12-06 12:11:15:590 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:11:15:616 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:11:15:623 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:11:15:653 LogHelper : onActivityStarting, Intent { act=com.android.setupwizard.OEM_POST_SETUP pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.WizardFlowManager }, com.sec.android.app.SecSetupWizard
+12-06 12:11:15:660 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:11:15:668 SequenceList : SequenceList()
+12-06 12:11:15:668 SequenceList : sequence list is made
+12-06 12:11:15:669 WizardFlowManager : ===== start WizardFlowManager =====
+12-06 12:11:15:675 SecSetupWizardActivity : onCreate: User is Unlocked
+12-06 12:11:15:676 SecSetupWizardActivity : ===== start with directboot or WizardFlowManager =====
+12-06 12:11:15:676 SecSetupWizardActivity : startSecSetupWizard: SetupWizard_ConfigStepSequenceType : 
+12-06 12:11:15:676 SecSetupWizardActivity : startSecSetupWizard: mSetupWizardUseWizardScript true, mIsOwner true, isSupportServerAID true, isActivatedServerAID true
+12-06 12:11:15:676 SecSetupWizardActivity : startSecSetupWizard: isSupportLanguageSelection false, isSupportLanguageRolling false, isSupportCountrySelectionStep false
+12-06 12:11:15:679 SecSetupWizardActivity : checkingAECondition dpm.getUserProvisioningState() :  0
+12-06 12:11:15:680 SecSetupWizardActivity : startSecSetupWizard: getLength 2, current start
+12-06 12:11:15:681 OemPostSetupUtils : getSequenceListId : SalesCode ZTO, IsOwner true
+12-06 12:11:15:681 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <VanillaStep> : false
+12-06 12:11:15:681 TSSutils : getActivationStatus: 3
+12-06 12:11:15:681 TSSutils : ActivationRebootFlow: 1
+12-06 12:11:15:682 OemPostSetupUtils : Samsung Cloud step is not inserted by quick start flow.
+12-06 12:11:15:682 Utils : Package not found : com.lguplus.iptv3.introlauncher
+12-06 12:11:15:684 OemPostSetupUtils : isStartSmartSwitchTransferWithSetting : smartswitch_transfer_start_in_oobe = 2
+12-06 12:11:15:684 OemPostSetupUtils : skip darkmode setup because SS has started to restore including setting db
+12-06 12:11:15:684 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <BTSPurple> : false
+12-06 12:11:15:684 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <ThomBrowne> : false
+12-06 12:11:15:685 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <blackpink> : false
+12-06 12:11:15:685 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DCL> : false
+12-06 12:11:15:685 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <OlympicGames> : false
+12-06 12:11:15:685 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <OlympicAthletes> : false
+12-06 12:11:15:685 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <Paralympic> : false
+12-06 12:11:15:687 SecSetupWizardActivity : insert in list : sec_account_setup
+12-06 12:11:15:688 SecSetupWizardActivity : insert in list : sec_intelligence_service_agree
+12-06 12:11:15:690 SecSetupWizardActivity : insert in list : sec_bixby_setup
+12-06 12:11:15:691 SecSetupWizardActivity : insert in list : sec_pay_setup
+12-06 12:11:15:692 SecSetupWizardActivity : insert in list : sec_device_based_integration_agreement
+12-06 12:11:15:693 SecSetupWizardActivity : insert in list : alternative_permission
+12-06 12:11:15:694 SecSetupWizardActivity : insert in list : omc_agent_setup
+12-06 12:11:15:695 SecSetupWizardActivity : insert in list : outro
+12-06 12:11:15:696 Utils : isNetworkConnected : Wi-Fi
+12-06 12:11:15:697 SecSetupWizardActivity : getNext: sec_account_setup : Intent { act=com.osp.app.signin.action.SAMSUNG_ACCOUNT_SETUPWIZARD (has extras) }
+12-06 12:11:15:697 SecSetupWizardActivity : startActivityForResult, current: sec_account_setup
+12-06 12:11:15:698 LogHelper : onActivityStarting, Intent { act=com.osp.app.signin.action.SAMSUNG_ACCOUNT_SETUPWIZARD cmp=com.osp.app.signin/.AccountView }, com.osp.app.signin
+12-06 12:11:15:708 WizardFlowManager : try to connect GSA service
+12-06 12:11:15:710 WizardFlowManager : bind SSB_SERVICE
+12-06 12:11:15:727 WizardFlowManager : SSB_SERVICE connected
+12-06 12:11:15:728 WizardFlowManager : SSB_SERVICE message sent
+12-06 12:11:15:775 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:11:15:792 SecSetupWizardActivity : onActivityResult: requestCode 1010, resultCode -1 of sec_account_setup
+12-06 12:11:15:792 SecSetupWizardActivity : checkingAECondition dpm.getUserProvisioningState() :  0
+12-06 12:11:15:792 SecSetupWizardActivity : completeSecAccount : isLogIn true
+12-06 12:11:15:792 SecSetupWizardActivity : completeSecBackup : sec backup not found
+12-06 12:11:15:793 SecSetupWizardActivity : getNext: sec_intelligence_service_agree : Intent { act=com.samsung.android.settings.action.INTELLIGENCE_SERVICE_SETUP_WIZARD (has extras) }
+12-06 12:11:15:794 SecSetupWizardActivity : startActivityForResult, current: sec_intelligence_service_agree
+12-06 12:11:15:801 LogHelper : onActivityStarting, Intent { act=com.samsung.android.settings.action.INTELLIGENCE_SERVICE_SETUP_WIZARD cmp=com.android.settings/com.samsung.android.settings.usefulfeature.intelligenceservice.IntelligenceServiceSetupWizardActivity }, com.android.settings
+12-06 12:11:19:484 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:11:19:494 SecSetupWizardActivity : onActivityResult: requestCode 1010, resultCode -1 of sec_intelligence_service_agree
+12-06 12:11:19:495 SecSetupWizardActivity : checkingAECondition dpm.getUserProvisioningState() :  0
+12-06 12:11:19:496 Utils : put Boolean in SharedPreferences [Child_Samsung_Account] : false
+12-06 12:11:19:497 SecSetupWizardActivity : getNext: sec_bixby_setup : Intent { act=com.samsung.android.bixby.onboarding.action.START_SUW_PROVISION (has extras) }
+12-06 12:11:19:498 SecSetupWizardActivity : startActivityForResult, current: sec_bixby_setup
+12-06 12:11:19:501 LogHelper : onActivityStarting, Intent { act=com.samsung.android.bixby.onboarding.action.START_SUW_PROVISION cmp=com.samsung.android.bixby.agent/com.samsung.android.bixby.onboarding.provision.suw.SuwProvisioningActivity }, com.samsung.android.bixby.agent
+12-06 12:11:26:482 LogHelper : onActivityStarting, Intent { act=com.samsung.android.bixby.onboarding.action.SHOW_SUW_PERMISSION pkg=com.samsung.android.bixby.agent cmp=com.samsung.android.bixby.agent/com.samsung.android.bixby.onboarding.provision.suw.SuwPermissionActivity }, com.samsung.android.bixby.agent
+12-06 12:11:28:776 LogHelper : onActivityResuming, com.samsung.android.bixby.agent
+12-06 12:11:28:788 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:11:28:809 SecSetupWizardActivity : onActivityResult: requestCode 1010, resultCode 1010 of sec_bixby_setup
+12-06 12:11:28:809 SecSetupWizardActivity : checkingAECondition dpm.getUserProvisioningState() :  0
+12-06 12:11:28:810 Utils : isNetworkConnected : Wi-Fi
+12-06 12:11:28:811 SecSetupWizardActivity : getNext: sec_pay_setup : Intent { act=com.samsung.android.spay.signin.setupwizard (has extras) }
+12-06 12:11:28:811 SecSetupWizardActivity : startActivityForResult, current: sec_pay_setup
+12-06 12:11:28:818 LogHelper : onActivityStarting, Intent { act=com.samsung.android.spay.signin.setupwizard cmp=com.samsung.android.spay/.ui.SignInOnSetupWizardActivity }, com.samsung.android.spay
+12-06 12:11:35:077 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:11:35:094 SecSetupWizardActivity : onActivityResult: requestCode 1010, resultCode 1010 of sec_pay_setup
+12-06 12:11:35:095 SecSetupWizardActivity : checkingAECondition dpm.getUserProvisioningState() :  0
+12-06 12:11:35:095 SecSetupWizardActivity : getNext: sec_device_based_integration_agreement : Intent { act=com.samsung.android.dbsc.SET_SUW_CONSENT (has extras) }
+12-06 12:11:35:095 SecSetupWizardActivity : startActivityForResult, current: sec_device_based_integration_agreement
+12-06 12:11:35:098 LogHelper : onActivityStarting, Intent { act=com.samsung.android.dbsc.SET_SUW_CONSENT cmp=com.samsung.android.dbsc/.presenter.ui.ConsentSuwActivity }, com.samsung.android.dbsc
+12-06 12:11:35:306 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:11:35:311 SecSetupWizardActivity : onActivityResult: requestCode 1010, resultCode 1010 of sec_device_based_integration_agreement
+12-06 12:11:35:311 SecSetupWizardActivity : checkingAECondition dpm.getUserProvisioningState() :  0
+12-06 12:11:35:312 SecSetupWizardActivity : getNext: alternative_permission : Intent { cmp=com.sec.android.app.SecSetupWizard/.UI.AlternativePermissionActivity (has extras) }
+12-06 12:11:35:312 SecSetupWizardActivity : startActivityForResult, current: alternative_permission
+12-06 12:11:35:313 LogHelper : onActivityStarting, Intent { cmp=com.sec.android.app.SecSetupWizard/.UI.AlternativePermissionActivity }, com.sec.android.app.SecSetupWizard
+12-06 12:11:35:417 AlternativePermissionActivity : initPermissionView [0] com.samsung.android.rampart - Bloqueador automático : DB info system,rampart_suw_main_on,1,0
+12-06 12:11:35:427 AlternativePermissionActivity : initPermissionView [1] com.samsung.android.smartsuggestions - Inteligência de dados pessoais : DB info null,null,-100,-100
+12-06 12:11:35:435 AlternativePermissionActivity : initPermissionView [2] com.samsung.android.rubin.app - Serviço de personalização : DB info null,null,-100,-100
+12-06 12:11:41:368 AlternativePermissionActivity : saveSwitchState [0] [true, true, true]
+12-06 12:11:41:369 AlternativePermissionActivity : finishAction: goto Next step
+12-06 12:11:41:370 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:11:41:386 SecSetupWizardActivity : onActivityResult: requestCode 1010, resultCode -1 of alternative_permission
+12-06 12:11:41:387 SecSetupWizardActivity : checkingAECondition dpm.getUserProvisioningState() :  0
+12-06 12:11:41:387 SecSetupWizardActivity : getNext: omc_agent_setup : Intent { act=com.samsung.omcagent.intent.action.OMC_SETUPWIZARD (has extras) }
+12-06 12:11:41:387 SecSetupWizardActivity : startActivityForResult, current: omc_agent_setup
+12-06 12:11:41:390 LogHelper : onActivityStarting, Intent { act=com.samsung.omcagent.intent.action.OMC_SETUPWIZARD cmp=com.samsung.android.app.omcagent/.rna.ui.SUWActivity }, com.samsung.android.app.omcagent
+12-06 12:12:08:304 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:12:08:328 SecSetupWizardActivity : onActivityResult: requestCode 1010, resultCode -1 of omc_agent_setup
+12-06 12:12:08:330 SecSetupWizardActivity : checkingAECondition dpm.getUserProvisioningState() :  0
+12-06 12:12:08:331 SecSetupWizardActivity : getNext: outro : Intent { cmp=com.sec.android.app.SecSetupWizard/.UI.OutroActivity (has extras) }
+12-06 12:12:08:332 SecSetupWizardActivity : startActivityForResult, current: outro
+12-06 12:12:08:337 LogHelper : onActivityStarting, Intent { cmp=com.sec.android.app.SecSetupWizard/.UI.OutroActivity }, com.sec.android.app.SecSetupWizard
+12-06 12:12:08:390 OutroActivity : start Outro page
+12-06 12:12:08:401 OutroActivity : getSmartSwitchState : state : BackingUp, sourceType : phone, mSourceDeviceType : 0, mTargetDeviceType : 0
+12-06 12:12:08:432 Utils : isNetworkConnected : Wi-Fi
+12-06 12:12:08:432 OemPostSetupUtils : isTipsButtonVisible : 3
+12-06 12:12:08:433 Utils : fontScale=1.0, maxFontScale=1.0, textSize=36, text=Está tudo pronto!
+12-06 12:12:08:433 Utils : fontScale=1.0, maxFontScale=1.3, textSize=13, text=Estamos transferindo e organizando seus dados. Mantenha seus telefones conectados até que a transferência de dados seja concluída.
+12-06 12:12:08:433 Utils : fontScale=1.0, maxFontScale=1.3, textSize=17, text=Início
+12-06 12:12:08:433 Utils : fontScale=1.0, maxFontScale=1.3, textSize=17, text=Veja as novidades
+12-06 12:12:11:645 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:12:11:662 SecSetupWizardActivity : onActivityResult: requestCode 1010, resultCode 14 of outro
+12-06 12:12:11:664 SecSetupWizardActivity : checkingAECondition dpm.getUserProvisioningState() :  0
+12-06 12:12:11:665 SecSetupWizardActivity : finishAction : mSetupWizardUseWizardScript true, USER_SETUP_COMPLETE false
+12-06 12:12:11:667 KmeManager :  checkDeviceSupportsKme already mKmeInitialized=true
+12-06 12:12:11:667 SecSetupWizardActivity : setHomeLauncher is not yet. so, set Default launcher
+12-06 12:12:11:678 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId oem_post_setup, mIsSetupFlow true, mIsSetupComplete false
+12-06 12:12:11:679 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId enterprise_finalization_flow, resultCode -1
+12-06 12:12:11:681 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:12:11:692 SystemActivity : success setDefaultLauncher [com.sec.android.app.launcher]
+12-06 12:12:11:693 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:12:11:713 LogHelper : onActivityStarting, Intent { act=com.android.wizard.LOAD cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:12:11:719 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:12:11:730 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.PRE_ENTERPRISE_SETUP pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.provision.PreEnterpriseSetupActivity }, com.google.android.setupwizard
+12-06 12:12:11:733 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:12:11:745 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:12:11:747 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:12:11:754 LogHelper : onActivityStarting, Intent { act=com.google.android.setupwizard.KID_POST_SETUP pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.account.KidPostSetupWrapper }, com.google.android.setupwizard
+12-06 12:12:11:757 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:12:11:769 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:12:11:771 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:12:11:776 LogHelper : onActivityStarting, Intent { act=com.sec.android.app.secsetupwizard.SEC_SETUP_COMPLETE pkg=com.sec.android.app.SecSetupWizard cmp=com.sec.android.app.SecSetupWizard/.SecSetupCompleteActivity }, com.sec.android.app.SecSetupWizard
+12-06 12:12:11:782 LogHelper : onActivityResuming, com.sec.android.app.SecSetupWizard
+12-06 12:12:11:785 SecSetupCompleteActivity : onCreate
+12-06 12:12:11:794 WizardSystemBarHelper : enableNotifications - mStatusBarManager is not null So enable Notifications
+12-06 12:12:11:795 SecSetupCompleteActivity : setupComplete
+12-06 12:12:11:807 KmeManager :  checkDeviceSupportsKme already mKmeInitialized=true
+12-06 12:12:11:807 SecSetupCompleteActivity : KME stop with Thread
+12-06 12:12:11:808 SecSetupCompleteActivity : stop SettingsObserverService
+12-06 12:12:11:809 KmeManager : KME_Analysis: Unbinding from BulkEnrollmentCheckService Elapsed Time: 747025 mIsBoundToKmeService = true
+12-06 12:12:11:810 Utils : LOG:SetupWizard startTime 20340, endTime 747026
+12-06 12:12:11:811 Utils : [SET] Component is disable : com.sec.android.app.SecSetupWizard.SecureInterceptActivity
+12-06 12:12:11:812 Utils : [SET] Component is disable : com.sec.android.app.SecSetupWizard.SecSetupWizardActivity
+12-06 12:12:11:812 Utils : [SET] Component is disable : com.sec.android.app.SecSetupWizard.SetupWizardPreActionActivity
+12-06 12:12:12:056 WizardScriptManager : getNextIntentFromWizardScript : [Current] actionId complete, mIsSetupFlow true, mIsSetupComplete false
+12-06 12:12:12:056 Utils : isSmartSwitchTransferStatus : In OOBE true, In App false
+12-06 12:12:12:057 WizardScriptManager : getScriptIntent_Complete : isStartSmartSwitchTransfer true, hasSamsungAccount true
+12-06 12:12:12:057 WizardScriptManager : getNextIntentFromWizardScript : [Next] actionId exit, resultCode -1
+12-06 12:12:12:058 LogHelper : onActivityStarting, Intent { act=com.android.wizard.NEXT cmp=com.google.android.setupwizard/.WizardManagerActivity }, com.google.android.setupwizard
+12-06 12:12:12:064 SecSetupCompleteActivity : [BR] sendBroadcast - com.sec.android.app.secsetupwizard.SETUPWIZARD_COMPLETE
+12-06 12:12:12:065 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:12:12:065 SecSetupCompleteActivity : call semOverridePendingTransition
+12-06 12:12:12:065 Utils : put Boolean in SharedPreferences [UseWizardScript] : false
+12-06 12:12:12:066 SecSetupCompleteActivity : setupComplete : sys.pdp.action setupwizard_finish
+12-06 12:12:12:066 SecSetupCompleteActivity : setupComplete : reset UseWizardScript's pref value as false
+12-06 12:12:12:069 SettingsObserverService : onDestroy
+12-06 12:12:12:069 SettingsObserverService : unregister DeviceProvisionedObserver
+12-06 12:12:12:080 LogHelper : onActivityStarting, Intent { act=com.android.setupwizard.EXIT pkg=com.google.android.setupwizard cmp=com.google.android.setupwizard/.SetupWizardExitActivity }, com.google.android.setupwizard
+12-06 12:12:12:085 LogHelper : onActivityResuming, com.google.android.setupwizard
+12-06 12:12:12:248 LogHelper : onActivityStarting, Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] cmp=com.sec.android.app.launcher/.activities.LauncherActivity }, com.sec.android.app.launcher
+12-06 12:12:12:259 LogHelper : onActivityResuming, com.sec.android.app.launcher
+12-06 12:12:12:318 SecEsimSetupWrapper : onDestroy
+12-06 12:12:13:458 WizardFlowManager : unbind SSB_SERVICE
+12-06 20:04:39:189 NetworkDataSource : init NetworkDataSource
+12-06 20:04:39:198 NetworkRepository : init NetworkRepository
+12-06 20:04:39:198 SetupWizardApplication : onCreate setConfiguration
+12-06 20:04:39:202 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+12-06 20:04:39:204 NetworkDataSource : updateValue true
+12-06 20:04:39:231 SetupWizardApplication : isNetworkConnected false
+12-06 20:04:39:246 SetupWizardApplication : isNetworkConnected true
+12-06 20:04:39:247 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+12-06 20:04:39:249 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+12-06 20:04:39:250 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+12-06 20:04:39:255 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+12-07 14:00:48:751 NetworkDataSource : init NetworkDataSource
+12-07 14:00:48:753 NetworkRepository : init NetworkRepository
+12-07 14:00:48:754 SetupWizardApplication : onCreate setConfiguration
+12-07 14:00:48:757 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+12-07 14:00:48:758 NetworkDataSource : updateValue true
+12-07 14:00:48:759 SetupWizardApplication : isNetworkConnected false
+12-07 14:00:48:774 SetupWizardApplication : isNetworkConnected true
+12-07 14:00:48:776 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+12-07 14:00:48:776 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+12-07 14:00:48:777 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+12-07 14:00:48:783 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+12-28 20:46:57:073 NetworkDataSource : init NetworkDataSource
+12-28 20:46:57:086 NetworkRepository : init NetworkRepository
+12-28 20:46:57:087 SetupWizardApplication : onCreate setConfiguration
+12-28 20:46:57:094 SetupWizardApplication : isNetworkConnected false
+12-28 20:46:57:100 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+12-28 20:46:57:103 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+12-28 20:46:57:104 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+12-28 20:46:57:107 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+12-28 20:46:57:125 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+12-28 20:46:57:126 NetworkDataSource : updateValue true
+12-28 20:46:57:127 SetupWizardApplication : isNetworkConnected true
+01-29 09:01:16:449 NetworkDataSource : init NetworkDataSource
+01-29 09:01:16:490 NetworkRepository : init NetworkRepository
+01-29 09:01:16:491 SetupWizardApplication : onCreate setConfiguration
+01-29 09:01:16:500 SetupWizardApplication : isNetworkConnected false
+01-29 09:01:16:508 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+01-29 09:01:16:508 NetworkDataSource : updateValue true
+01-29 09:01:16:523 SetupWizardApplication : isNetworkConnected true
+01-29 09:01:16:525 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+01-29 09:01:16:526 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+01-29 09:01:16:526 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+01-29 09:01:16:529 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+02-03 06:40:54:936 NetworkDataSource : init NetworkDataSource
+02-03 06:40:54:941 NetworkRepository : init NetworkRepository
+02-03 06:40:54:941 SetupWizardApplication : onCreate setConfiguration
+02-03 06:40:54:951 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+02-03 06:40:54:951 NetworkDataSource : updateValue true
+02-03 06:40:54:996 SetupWizardApplication : isNetworkConnected false
+02-03 06:40:55:017 SetupWizardApplication : isNetworkConnected true
+02-03 06:40:55:019 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+02-03 06:40:55:019 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+02-03 06:40:55:020 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+02-03 06:40:55:026 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+02-13 18:41:04:392 NetworkDataSource : init NetworkDataSource
+02-13 18:41:04:426 NetworkRepository : init NetworkRepository
+02-13 18:41:04:431 SetupWizardApplication : onCreate setConfiguration
+02-13 18:41:04:459 SetupWizardApplication : isNetworkConnected false
+02-13 18:41:04:469 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+02-13 18:41:04:502 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+02-13 18:41:04:503 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+02-13 18:41:04:506 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+02-13 18:41:04:663 NetworkDataSource : onAvailable 104, NetworkCapabilities:[true, true, true, false]
+02-13 18:41:04:664 NetworkDataSource : updateValue true
+02-13 18:41:04:665 SetupWizardApplication : isNetworkConnected true
+02-25 13:02:42:510 NetworkDataSource : init NetworkDataSource
+02-25 13:02:42:543 NetworkRepository : init NetworkRepository
+02-25 13:02:42:545 SetupWizardApplication : onCreate setConfiguration
+02-25 13:02:42:555 SetupWizardApplication : isNetworkConnected false
+02-25 13:02:42:570 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+02-25 13:02:42:578 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+02-25 13:02:42:579 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+02-25 13:02:42:591 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+02-25 13:02:42:594 NetworkDataSource : onAvailable 106, NetworkCapabilities:[true, true, false, true]
+02-25 13:02:42:595 NetworkDataSource : updateValue true
+02-25 13:02:42:599 SetupWizardApplication : isNetworkConnected true
+02-27 11:16:27:013 NetworkDataSource : init NetworkDataSource
+02-27 11:16:27:030 NetworkRepository : init NetworkRepository
+02-27 11:16:27:033 SetupWizardApplication : onCreate setConfiguration
+02-27 11:16:27:038 SetupWizardApplication : isNetworkConnected false
+02-27 11:16:27:056 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+02-27 11:16:27:058 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+02-27 11:16:27:057 NetworkDataSource : updateValue true
+02-27 11:16:27:078 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+02-27 11:16:27:079 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+02-27 11:16:27:082 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+02-27 11:16:27:084 SetupWizardApplication : isNetworkConnected true
+03-01 10:08:26:589 NetworkDataSource : init NetworkDataSource
+03-01 10:08:26:623 NetworkRepository : init NetworkRepository
+03-01 10:08:26:624 SetupWizardApplication : onCreate setConfiguration
+03-01 10:08:26:642 SetupWizardApplication : isNetworkConnected false
+03-01 10:08:26:655 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+03-01 10:08:26:657 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+03-01 10:08:26:658 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+03-01 10:08:26:658 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+03-01 10:08:26:658 NetworkDataSource : updateValue true
+03-01 10:08:26:664 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+03-01 10:08:26:666 SetupWizardApplication : isNetworkConnected true
+03-13 07:28:15:883 NetworkDataSource : init NetworkDataSource
+03-13 07:28:15:902 NetworkRepository : init NetworkRepository
+03-13 07:28:15:903 SetupWizardApplication : onCreate setConfiguration
+03-13 07:28:15:903 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+03-13 07:28:15:904 NetworkDataSource : updateValue true
+03-13 07:28:15:918 SetupWizardApplication : isNetworkConnected false
+03-13 07:28:15:937 SetupWizardApplication : isNetworkConnected true
+03-13 07:28:15:938 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+03-13 07:28:15:939 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+03-13 07:28:15:939 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+03-13 07:28:15:946 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+03-15 10:53:11:891 NetworkDataSource : init NetworkDataSource
+03-15 10:53:11:933 NetworkRepository : init NetworkRepository
+03-15 10:53:11:934 SetupWizardApplication : onCreate setConfiguration
+03-15 10:53:11:935 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+03-15 10:53:11:937 SetupWizardApplication : isNetworkConnected false
+03-15 10:53:11:941 SetupWizardApplication : isNetworkConnected true
+03-15 10:53:11:942 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+03-15 10:53:11:942 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+03-15 10:53:11:943 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+03-15 10:53:11:944 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+03-16 20:49:36:875 NetworkDataSource : init NetworkDataSource
+03-16 20:49:36:900 NetworkRepository : init NetworkRepository
+03-16 20:49:36:901 SetupWizardApplication : onCreate setConfiguration
+03-16 20:49:36:908 SetupWizardApplication : isNetworkConnected false
+03-16 20:49:36:918 NetworkDataSource : onAvailable 105, NetworkCapabilities:[true, true, true, false]
+03-16 20:49:36:918 NetworkDataSource : updateValue true
+03-16 20:49:36:929 SetupWizardApplication : isNetworkConnected true
+03-16 20:49:36:931 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+03-16 20:49:36:931 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+03-16 20:49:36:932 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+03-16 20:49:36:935 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+03-21 23:42:54:250 NetworkDataSource : init NetworkDataSource
+03-21 23:42:54:262 NetworkRepository : init NetworkRepository
+03-21 23:42:54:266 SetupWizardApplication : onCreate setConfiguration
+03-21 23:42:54:267 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, false, true]
+03-21 23:42:54:269 NetworkDataSource : updateValue true
+03-21 23:42:54:301 SetupWizardApplication : isNetworkConnected false
+03-21 23:42:54:309 SetupWizardApplication : isNetworkConnected true
+03-21 23:42:54:310 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+03-21 23:42:54:312 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+03-21 23:42:54:313 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+03-21 23:42:54:316 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+03-28 05:45:11:317 NetworkDataSource : init NetworkDataSource
+03-28 05:45:11:353 NetworkRepository : init NetworkRepository
+03-28 05:45:11:354 SetupWizardApplication : onCreate setConfiguration
+03-28 05:45:11:359 SetupWizardApplication : isNetworkConnected false
+03-28 05:45:11:364 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+03-28 05:45:11:365 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+03-28 05:45:11:366 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+03-28 05:45:11:366 NetworkDataSource : onAvailable 101, NetworkCapabilities:[true, true, false, true]
+03-28 05:45:11:369 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+03-28 05:45:11:372 NetworkDataSource : updateValue true
+03-28 05:45:11:374 SetupWizardApplication : isNetworkConnected true
+03-30 08:03:28:532 NetworkDataSource : init NetworkDataSource
+03-30 08:03:28:557 NetworkRepository : init NetworkRepository
+03-30 08:03:28:558 SetupWizardApplication : onCreate setConfiguration
+03-30 08:03:28:563 SetupWizardApplication : isNetworkConnected false
+03-30 08:03:28:569 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, false, true]
+03-30 08:03:28:572 NetworkDataSource : updateValue true
+03-30 08:03:28:576 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+03-30 08:03:28:577 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+03-30 08:03:28:577 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+03-30 08:03:28:581 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+03-30 08:03:28:582 SetupWizardApplication : isNetworkConnected true
+04-03 22:02:55:302 NetworkDataSource : init NetworkDataSource
+04-03 22:02:55:330 NetworkRepository : init NetworkRepository
+04-03 22:02:55:331 SetupWizardApplication : onCreate setConfiguration
+04-03 22:02:55:339 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+04-03 22:02:55:341 NetworkDataSource : updateValue true
+04-03 22:02:55:392 SetupWizardApplication : isNetworkConnected false
+04-03 22:02:55:417 SetupWizardApplication : isNetworkConnected true
+04-03 22:02:55:418 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+04-03 22:02:55:419 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+04-03 22:02:55:419 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+04-03 22:02:55:434 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+04-12 10:17:44:137 NetworkDataSource : init NetworkDataSource
+04-12 10:17:44:195 NetworkRepository : init NetworkRepository
+04-12 10:17:44:197 SetupWizardApplication : onCreate setConfiguration
+04-12 10:17:44:198 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+04-12 10:17:44:202 NetworkDataSource : updateValue true
+04-12 10:17:44:221 SetupWizardApplication : isNetworkConnected false
+04-12 10:17:44:229 SetupWizardApplication : isNetworkConnected true
+04-12 10:17:44:232 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+04-12 10:17:44:233 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+04-12 10:17:44:233 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+04-12 10:17:44:256 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+04-15 07:12:06:168 NetworkDataSource : init NetworkDataSource
+04-15 07:12:06:184 NetworkRepository : init NetworkRepository
+04-15 07:12:06:186 SetupWizardApplication : onCreate setConfiguration
+04-15 07:12:06:192 SetupWizardApplication : isNetworkConnected false
+04-15 07:12:06:196 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+04-15 07:12:06:197 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+04-15 07:12:06:199 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+04-15 07:12:06:199 NetworkDataSource : updateValue true
+04-15 07:12:06:199 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+04-15 07:12:06:202 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+04-15 07:12:06:203 SetupWizardApplication : isNetworkConnected true
+04-15 17:51:00:684 NetworkDataSource : init NetworkDataSource
+04-15 17:51:00:698 NetworkRepository : init NetworkRepository
+04-15 17:51:00:702 SetupWizardApplication : onCreate setConfiguration
+04-15 17:51:00:746 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+04-15 17:51:00:754 NetworkDataSource : updateValue true
+04-15 17:51:00:760 SetupWizardApplication : isNetworkConnected false
+04-15 17:51:00:781 SetupWizardApplication : isNetworkConnected true
+04-15 17:51:00:785 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+04-15 17:51:00:786 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+04-15 17:51:00:787 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+04-15 17:51:00:790 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+04-21 09:01:59:041 NetworkDataSource : init NetworkDataSource
+04-21 09:01:59:050 NetworkRepository : init NetworkRepository
+04-21 09:01:59:052 SetupWizardApplication : onCreate setConfiguration
+04-21 09:01:59:056 SetupWizardApplication : isNetworkConnected false
+04-21 09:01:59:062 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+04-21 09:01:59:066 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+04-21 09:01:59:067 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+04-21 09:01:59:069 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+04-21 09:01:59:075 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+04-21 09:01:59:084 NetworkDataSource : updateValue true
+04-21 09:01:59:088 SetupWizardApplication : isNetworkConnected true
+04-25 07:49:42:397 NetworkDataSource : init NetworkDataSource
+04-25 07:49:42:420 NetworkRepository : init NetworkRepository
+04-25 07:49:42:420 SetupWizardApplication : onCreate setConfiguration
+04-25 07:49:42:425 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+04-25 07:49:42:426 SetupWizardApplication : isNetworkConnected false
+04-25 07:49:42:442 NetworkDataSource : updateValue true
+04-25 07:49:42:480 SetupWizardApplication : isNetworkConnected true
+04-25 07:49:42:481 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+04-25 07:49:42:482 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+04-25 07:49:42:482 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+04-25 07:49:42:483 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+05-07 09:56:10:367 NetworkDataSource : init NetworkDataSource
+05-07 09:56:10:399 NetworkRepository : init NetworkRepository
+05-07 09:56:10:399 SetupWizardApplication : onCreate setConfiguration
+05-07 09:56:10:402 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+05-07 09:56:10:405 NetworkDataSource : updateValue true
+05-07 09:56:10:570 SetupWizardApplication : isNetworkConnected false
+05-07 09:56:10:626 SetupWizardApplication : isNetworkConnected true
+05-07 09:56:10:627 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+05-07 09:56:10:628 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+05-07 09:56:10:628 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+05-07 09:56:10:630 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+05-13 00:54:54:309 NetworkDataSource : init NetworkDataSource
+05-13 00:54:54:313 NetworkRepository : init NetworkRepository
+05-13 00:54:54:314 SetupWizardApplication : onCreate setConfiguration
+05-13 00:54:54:316 SetupWizardApplication : isNetworkConnected false
+05-13 00:54:54:319 SecSetupWizardIntentReceiver : onReceive() : android.intent.action.BOOT_COMPLETED
+05-13 00:54:54:322 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <SPR> : false
+05-13 00:54:54:322 Utils :  CscFeature_SetupWizard_ConfigStepSequenceType contains <DSH> : false
+05-13 00:54:54:328 SecSetupWizardIntentReceiver : isAllSetupWizardDone : ret=true
+05-13 00:54:54:397 NetworkDataSource : onAvailable 100, NetworkCapabilities:[true, true, true, false]
+05-13 00:54:54:398 NetworkDataSource : updateValue true
+05-13 00:54:54:399 SetupWizardApplication : isNetworkConnected true

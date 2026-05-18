@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="visible_windows">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/visible_windows.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

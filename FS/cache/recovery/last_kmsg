@@ -1,0 +1,1102 @@
+<14>[  136.576130] [0:        charger:  438] healthd: update cisd_wc_data 1 0x00:1
+<11>[  136.576176] [0:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_wc_data
+<14>[  136.576265] [0:        charger:  438] healthd: update cisd_power_data 1 25:11
+<11>[  136.576311] [0:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_power_data
+<14>[  136.576400] [0:        charger:  438] healthd: update cisd_pd_data 2 0x0000:52 0x3004:157
+<11>[  136.576448] [0:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_pd_data
+<14>[  136.576539] [0:        charger:  438] healthd: update cisd_cable_data 0 0 0 0 0 0 11 0 2
+<11>[  136.576584] [0:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_cable_data
+<14>[  136.576674] [0:        charger:  438] healthd: update cisd_tx_data 0 0 0 0 0
+<11>[  136.576719] [0:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_tx_data
+<14>[  136.576810] [0:        charger:  438] healthd: update cisd_event_data 0 0 0 0 0 0 0
+<11>[  136.576855] [0:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_event_data
+<12>[  136.577062] [0:        charger:  438] healthd: battery l=34 v=3796 t=32.1 h=2 st=2 c=104 fc=3900000 o=41 ca=71 ct=1 hv=1 misc=0x0 sce=0x40800000 tx=0x0 chg=a
+<12>[  136.861577] [9:       recovery:  450] [  132.948453][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/eb33529bf666f8286db213084d1fd6d0241bd795
+<12>[  136.902941] [9:       recovery:  450] [  132.989873][mI-A][6oo1] stashing 11200 overlapping blocks to b15d34fe60027bb0e16b3386a76cfe6fc50ab45d
+<12>[  136.979948] [7:       recovery:  450] [  133.066845][mI-A][6oo1]   moving 11200 blocks
+<12>[  137.045742] [4:       recovery:  450] [  133.132642][mI-A][6oo1] patching 4 blocks to 4
+<12>[  137.050517] [4:       recovery:  450] [  133.137437][mI-A][6oo1]   moving 3 blocks
+<12>[  137.058083] [4:       recovery:  450] [  133.145014][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/973ca71a8fc4d5a0931e1f8b46245d340a34bb61
+<12>[  137.058914] [4:       recovery:  450] [  133.145856][mI-A][6oo1] stashing 161 overlapping blocks to 217b4758efafff6763e48aa7d98aacc25cef4c76
+<12>[  137.063301] [4:       recovery:  450] [  133.150238][mI-A][6oo1] patching 161 blocks to 161
+<12>[  137.077075] [4:       recovery:  450] [  133.164003][mI-A][6oo1]   moving 10 blocks
+<12>[  137.079921] [4:       recovery:  450] [  133.166854][mI-A][6oo1] patching 2 blocks to 2
+<12>[  137.085134] [4:       recovery:  450] [  133.172058][mI-A][6oo1]   moving 18 blocks
+<12>[  137.088910] [4:       recovery:  450] [  133.175831][mI-A][6oo1] patching 2 blocks to 2
+<12>[  137.123348] [6:       recovery:  450] [  133.210268][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/0de6e4631ba364336ccb1fd2162236469b123413
+<12>[  137.128176] [6:       recovery:  450] [  133.215115][mI-A][6oo1] stashing 1134 overlapping blocks to 92706e0d93019e4370700ca2b5fd29e7a89381b7
+<12>[  137.138488] [6:       recovery:  450] [  133.225419][mI-A][6oo1] patching 1134 blocks to 1134
+<12>[  137.198855] [7:       recovery:  450] [  133.285743][mI-A][6oo1]   moving 10 blocks
+<12>[  137.204169] [4:       recovery:  450] [  133.291098][mI-A][6oo1] patching 2 blocks to 2
+<12>[  137.208880] [4:       recovery:  450] [  133.295816][mI-A][6oo1]   moving 17 blocks
+<12>[  137.228245] [4:       recovery:  450] [  133.315162][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/76e54def815306353d4c9105af022b306d9ebab2
+<12>[  137.230887] [4:       recovery:  450] [  133.317828][mI-A][6oo1] stashing 601 overlapping blocks to 6ee88faad4f65cb03d0b654a89d2290cdcabf0d9
+<12>[  137.237385] [4:       recovery:  450] [  133.324321][mI-A][6oo1] patching 601 blocks to 601
+<12>[  137.262074] [5:       recovery:  450] [  133.348977][mI-A][6oo1]   moving 6 blocks
+<12>[  137.268293] [5:       recovery:  450] [  133.355210][mI-A][6oo1] patching 2 blocks to 2
+<12>[  137.275023] [5:       recovery:  450] [  133.361959][mI-A][6oo1]   moving 6 blocks
+<12>[  137.317003] [9:       recovery:  450] [  133.403926][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/3a7cac9f6c8c7e275eebf73c21673e6fd1356344
+<12>[  137.322808] [9:       recovery:  450] [  133.409762][mI-A][6oo1] stashing 1305 overlapping blocks to 2587347672d96e0c5428bc979e595974b855b96e
+<12>[  137.334453] [9:       recovery:  450] [  133.421400][mI-A][6oo1] patching 1305 blocks to 1305
+<12>[  137.377940] [7:       recovery:  450] [  133.464823][mI-A][6oo1]   moving 6 blocks
+<12>[  137.383208] [4:       recovery:  450] [  133.470131][mI-A][6oo1] patching 2 blocks to 2
+<12>[  137.388069] [4:       recovery:  450] [  133.474986][mI-A][6oo1]   moving 9 blocks
+<12>[  137.392255] [4:       recovery:  450] [  133.479179][mI-A][6oo1] patching 34 blocks to 34
+<12>[  137.397414] [4:       recovery:  450] [  133.484345][mI-A][6oo1] patching 4 blocks to 4
+<12>[  137.409537] [4:       recovery:  450] [  133.496451][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/25653617a32f74c08fe6e7629da1b07723412821
+<12>[  137.410867] [4:       recovery:  450] [  133.497810][mI-A][6oo1] stashing 276 overlapping blocks to 07214a995f2a628a1d8e382fe1b21bd28aedda62
+<12>[  137.415466] [4:       recovery:  450] [  133.502406][mI-A][6oo1] patching 276 blocks to 276
+<12>[  137.433775] [4:       recovery:  450] [  133.520706][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/780ba725b1e7ec1e6f4e2a192efc686c67425ab2
+<12>[  137.434262] [4:       recovery:  450] [  133.521183][mI-A][6oo1] stashing 86 overlapping blocks to e31291907cd5422bf7b9047fd6d57e2b4c0c15ec
+<12>[  137.437532] [4:       recovery:  450] [  133.524467][mI-A][6oo1]   moving 86 blocks
+<12>[  137.444229] [4:       recovery:  450] [  133.531160][mI-A][6oo1]   moving 26 blocks
+<12>[  137.447549] [4:       recovery:  450] [  133.534482][mI-A][6oo1] patching 2 blocks to 2
+<12>[  137.536387] [9:       recovery:  450] [  133.623307][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/f4d4c7039a21080ec5d74429640bea8d3ec07b24
+<12>[  137.548774] [9:       recovery:  450] [  133.635721][mI-A][6oo1] stashing 3340 overlapping blocks to 776972c826901982abfb2ca6c7c9893c37b57ec1
+<12>[  137.572887] [9:       recovery:  450] [  133.659825][mI-A][6oo1] patching 3340 blocks to 3340
+<12>[  137.661085] [7:       recovery:  450] [  133.747965][mI-A][6oo1] patching 4 blocks to 4
+<12>[  137.669386] [4:       recovery:  450] [  133.756309][mI-A][6oo1]   moving 6 blocks
+<12>[  137.721470] [9:       recovery:  450] [  133.808393][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/35e7b680321af9efde5142f4b50ee0bdd6ec8f9b
+<12>[  137.728889] [9:       recovery:  450] [  133.815838][mI-A][6oo1] stashing 1783 overlapping blocks to 31ae6ec306bd0f10094caa0f3acc25a99bcc1e5d
+<12>[  137.744840] [9:       recovery:  450] [  133.831782][mI-A][6oo1] patching 1783 blocks to 1783
+<12>[  137.798617] [7:       recovery:  450] [  133.885535][mI-A][6oo1]   moving 6 blocks
+<12>[  137.803661] [5:       recovery:  450] [  133.890569][mI-A][6oo1] patching 2 blocks to 2
+<12>[  137.809739] [5:       recovery:  450] [  133.896656][mI-A][6oo1]   moving 13 blocks
+<12>[  137.826780] [6:       recovery:  450] [  133.913702][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/869a79f527dfb0a76eb3d826247edcd7054ad760
+<12>[  137.828925] [6:       recovery:  450] [  133.915860][mI-A][6oo1] stashing 477 overlapping blocks to 50ef680c3e9aff68cfbcdb32ae404f03267107d6
+<12>[  137.835908] [6:       recovery:  450] [  133.922839][mI-A][6oo1] patching 477 blocks to 477
+<12>[  137.902618] [9:       recovery:  450] [  133.989538][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/0c1d7bcea36e98ab213c8c8eeab313b98222f1e1
+<12>[  137.909146] [9:       recovery:  450] [  133.996093][mI-A][6oo1] stashing 1552 overlapping blocks to 21521352b1c30eba710d36f248ca0c207e0d5f2d
+<12>[  137.921375] [9:       recovery:  450] [  134.008323][mI-A][6oo1]   moving 1552 blocks
+<12>[  137.946355] [7:       recovery:  450] [  134.033182][mI-A][6oo1]   moving 18 blocks
+<12>[  137.951567] [7:       recovery:  450] [  134.038469][mI-A][6oo1] patching 2 blocks to 2
+<12>[  138.062482] [9:       recovery:  450] [  134.149396][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/f6aaf7fc01b0a86b3b3dbbea29ab68738f42172b
+<12>[  138.078646] [9:       recovery:  450] [  134.165586][mI-A][6oo1] stashing 4369 overlapping blocks to bf54eb2cbe6eec0cd0f28f378b14bbdb90d4accf
+<12>[  138.106825] [9:       recovery:  450] [  134.193768][mI-A][6oo1]   moving 4369 blocks
+<12>[  138.138904] [9:       recovery:  450] [  134.225846][mI-A][6oo1]   moving 10 blocks
+<12>[  138.143220] [7:       recovery:  450] [  134.230146][mI-A][6oo1] patching 2 blocks to 2
+<12>[  138.148097] [5:       recovery:  450] [  134.234984][mI-A][6oo1]   moving 25 blocks
+<12>[  138.179927] [9:       recovery:  450] [  134.266818][mI-A][6oo1] stashing 824 overlapping blocks to bb26a3e97f859f140faadece9480f50cc970516e
+<12>[  138.190390] [7:       recovery:  450] [  134.277306][mI-A][6oo1] patching 824 blocks to 824
+<12>[  138.216540] [9:       recovery:  450] [  134.303482][mI-A][6oo1]   moving 1 blocks
+<12>[  138.221329] [9:       recovery:  450] [  134.308282][mI-A][6oo1]   moving 30 blocks
+<12>[  138.227295] [8:       recovery:  450] [  134.314222][mI-A][6oo1]   moving 1 blocks
+<12>[  138.230621] [4:       recovery:  450] [  134.317551][mI-A][6oo1]   moving 5 blocks
+<12>[  138.233389] [4:       recovery:  450] [  134.320326][mI-A][6oo1]   moving 1 blocks
+<12>[  138.238514] [4:       recovery:  450] [  134.325409][mI-A][6oo1]   moving 4 blocks
+<12>[  138.244401] [4:       recovery:  450] [  134.331294][mI-A][6oo1]   moving 1 blocks
+<12>[  138.250070] [4:       recovery:  450] [  134.336977][mI-A][6oo1] patching 53 blocks to 53
+<12>[  138.257031] [4:       recovery:  450] [  134.343957][mI-A][6oo1]   moving 5 blocks
+<12>[  138.266913] [4:       recovery:  450] [  134.353839][mI-A][6oo1] stashing 204 overlapping blocks to f2d9ab98f90bdc06c546234fa935f30c39b3ca3d
+<12>[  138.271924] [4:       recovery:  450] [  134.358863][mI-A][6oo1]   moving 204 blocks
+<12>[  138.276437] [4:       recovery:  450] [  134.363371][mI-A][6oo1]   moving 1 blocks
+<12>[  138.279523] [4:       recovery:  450] [  134.366460][mI-A][6oo1]   moving 1 blocks
+<12>[  138.281964] [4:       recovery:  450] [  134.368899][mI-A][6oo1]   moving 1 blocks
+<12>[  138.287246] [4:       recovery:  450] [  134.374164][mI-A][6oo1]   moving 25 blocks
+<12>[  138.293781] [4:       recovery:  450] [  134.380714][mI-A][6oo1] stashing 69 overlapping blocks to 587e9404f2c2af13b5671cb78c7c971559e03390
+<12>[  138.296643] [4:       recovery:  450] [  134.383581][mI-A][6oo1]   moving 69 blocks
+<12>[  138.300147] [4:       recovery:  450] [  134.387084][mI-A][6oo1]   moving 1 blocks
+<12>[  138.303350] [4:       recovery:  450] [  134.390290][mI-A][6oo1]   moving 1 blocks
+<12>[  138.376184] [9:       recovery:  450] [  134.463101][mI-A][6oo1] stashing 2366 overlapping blocks to 4d669c6a104fd574395abde604b0bb1baf252322
+<12>[  138.394261] [9:       recovery:  450] [  134.481163][mI-A][6oo1]   moving 2366 blocks
+<12>[  138.422777] [9:       recovery:  450] [  134.509698][mI-A][6oo1]   moving 43 blocks
+<12>[  138.434560] [7:       recovery:  450] [  134.521481][mI-A][6oo1] stashing 62 overlapping blocks to 019a78fc33688d292d2f0cbf25efbf8d3c810f1f
+<12>[  138.439149] [7:       recovery:  450] [  134.526055][mI-A][6oo1]   moving 62 blocks
+<12>[  138.445740] [5:       recovery:  450] [  134.532665][mI-A][6oo1]   moving 1 blocks
+<12>[  138.449200] [5:       recovery:  450] [  134.536136][mI-A][6oo1]   moving 1 blocks
+<12>[  138.452159] [5:       recovery:  450] [  134.539099][mI-A][6oo1]   moving 3 blocks
+<12>[  138.456164] [5:       recovery:  450] [  134.543098][mI-A][6oo1] stashing 62 overlapping blocks to 30e8b8df158717fe06efe2d9541df9bbff1b0ddc
+<12>[  138.460203] [5:       recovery:  450] [  134.547141][mI-A][6oo1] patching 62 blocks to 62
+<12>[  138.466882] [5:       recovery:  450] [  134.553814][mI-A][6oo1]   moving 3 blocks
+<12>[  138.470627] [5:       recovery:  450] [  134.557562][mI-A][6oo1]   moving 17 blocks
+<12>[  138.473694] [5:       recovery:  450] [  134.560628][mI-A][6oo1]   moving 19 blocks
+<12>[  138.476602] [5:       recovery:  450] [  134.563538][mI-A][6oo1]   moving 8 blocks
+<12>[  138.478968] [5:       recovery:  450] [  134.565901][mI-A][6oo1]   moving 9 blocks
+<12>[  138.589160] [9:       recovery:  450] [  134.676079][mI-A][6oo1] stashing 3811 overlapping blocks to f0cee605d4d2af80cc212b666fdb55984dcf1f53
+<12>[  138.613522] [9:       recovery:  450] [  134.700460][mI-A][6oo1]   moving 3811 blocks
+<12>[  138.641024] [9:       recovery:  450] [  134.727964][mI-A][6oo1]   moving 10 blocks
+<12>[  138.656964] [7:       recovery:  450] [  134.743869][mI-A][6oo1] stashing 231 overlapping blocks to 34cd35154dd88ce01b17a2b456edf8fabfd8d046
+<12>[  138.664509] [7:       recovery:  450] [  134.751425][mI-A][6oo1]   moving 231 blocks
+<12>[  138.672015] [4:       recovery:  450] [  134.758923][mI-A][6oo1]   moving 26 blocks
+<12>[  138.677467] [4:       recovery:  450] [  134.764400][mI-A][6oo1]   moving 7 blocks
+<12>[  138.681324] [4:       recovery:  450] [  134.768258][mI-A][6oo1] patching 17 blocks to 17
+<12>[  138.686768] [4:       recovery:  450] [  134.773701][mI-A][6oo1]   moving 3 blocks
+<12>[  138.691188] [4:       recovery:  450] [  134.778107][mI-A][6oo1] patching 25 blocks to 25
+<12>[  138.698124] [4:       recovery:  450] [  134.785043][mI-A][6oo1]   moving 8 blocks
+<12>[  138.701280] [4:       recovery:  450] [  134.788218][mI-A][6oo1] patching 17 blocks to 17
+<12>[  138.706560] [4:       recovery:  450] [  134.793491][mI-A][6oo1] patching 2 blocks to 2
+<12>[  138.709635] [4:       recovery:  450] [  134.796573][mI-A][6oo1]   moving 1 blocks
+<12>[  138.726985] [4:       recovery:  450] [  134.813910][mI-A][6oo1] stashing 432 overlapping blocks to f3f3a5a5b0cb01e3cae00267f65875bb7027b6f8
+<12>[  138.732499] [4:       recovery:  450] [  134.819435][mI-A][6oo1]   moving 432 blocks
+<12>[  138.737524] [4:       recovery:  450] [  134.824458][mI-A][6oo1]   moving 4 blocks
+<12>[  138.740169] [4:       recovery:  450] [  134.827103][mI-A][6oo1]   moving 5 blocks
+<12>[  138.748569] [4:       recovery:  450] [  134.835497][mI-A][6oo1] stashing 196 overlapping blocks to 5d3728ed0e86dbb445ad775d95b1493a7d025725
+<12>[  138.752605] [4:       recovery:  450] [  134.839543][mI-A][6oo1]   moving 196 blocks
+<12>[  138.756279] [4:       recovery:  450] [  134.843216][mI-A][6oo1]   moving 8 blocks
+<12>[  138.758363] [4:       recovery:  450] [  134.845294][mI-A][6oo1]   moving 5 blocks
+<12>[  138.771802] [4:       recovery:  450] [  134.858735][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/c83a49c22456661458be67c2f231a80b68649497
+<12>[  138.773564] [4:       recovery:  450] [  134.860511][mI-A][6oo1] stashing 396 overlapping blocks to 7c61c5e040505e1d385ab9af3544e7a8afbab605
+<12>[  138.779225] [4:       recovery:  450] [  134.866159][mI-A][6oo1]   moving 396 blocks
+<12>[  138.787685] [4:       recovery:  450] [  134.874615][mI-A][6oo1]   moving 26 blocks
+<12>[  138.791137] [4:       recovery:  450] [  134.878072][mI-A][6oo1]   moving 3 blocks
+<12>[  138.794001] [4:       recovery:  450] [  134.880936][mI-A][6oo1]   moving 5 blocks
+<12>[  138.796975] [4:       recovery:  450] [  134.883909][mI-A][6oo1]   moving 3 blocks
+<12>[  138.800418] [4:       recovery:  450] [  134.887351][mI-A][6oo1] patching 1 blocks to 1
+<12>[  138.805809] [4:       recovery:  450] [  134.892741][mI-A][6oo1]   moving 33 blocks
+<12>[  138.809799] [4:       recovery:  450] [  134.896734][mI-A][6oo1]   moving 23 blocks
+<12>[  138.814592] [4:       recovery:  450] [  134.901523][mI-A][6oo1]   moving 41 blocks
+<12>[  138.819250] [4:       recovery:  450] [  134.906184][mI-A][6oo1]   moving 51 blocks
+<12>[  138.822861] [4:       recovery:  450] [  134.909795][mI-A][6oo1]   moving 14 blocks
+<12>[  138.831944] [4:       recovery:  450] [  134.918872][mI-A][6oo1] stashing 195 overlapping blocks to 231a7cf7f8c0f376bf499833bb8e307e00b3edaa
+<12>[  138.836743] [4:       recovery:  450] [  134.923683][mI-A][6oo1]   moving 195 blocks
+<12>[  138.841637] [4:       recovery:  450] [  134.928561][mI-A][6oo1]   moving 21 blocks
+<12>[  138.847338] [4:       recovery:  450] [  134.934273][mI-A][6oo1]   moving 51 blocks
+<12>[  138.852104] [4:       recovery:  450] [  134.939037][mI-A][6oo1]   moving 25 blocks
+<12>[  138.858149] [4:       recovery:  450] [  134.945081][mI-A][6oo1] stashing 69 overlapping blocks to 0121cb699d7f80ac321ea8ed38b8f09bfb35a7a4
+<12>[  138.861056] [4:       recovery:  450] [  134.947996][mI-A][6oo1]   moving 69 blocks
+<12>[  138.866392] [4:       recovery:  450] [  134.953327][mI-A][6oo1]   moving 48 blocks
+<12>[  138.869844] [4:       recovery:  450] [  134.956776][mI-A][6oo1]   moving 9 blocks
+<12>[  138.874276] [4:       recovery:  450] [  134.961167][mI-A][6oo1]   moving 49 blocks
+<12>[  138.878467] [4:       recovery:  450] [  134.965394][mI-A][6oo1]   moving 28 blocks
+<12>[  138.882772] [4:       recovery:  450] [  134.969704][mI-A][6oo1]   moving 45 blocks
+<12>[  138.886332] [4:       recovery:  450] [  134.973266][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/089b7d920703b834b020ca2f42c6022389bc1be5
+<12>[  138.886626] [4:       recovery:  450] [  134.973573][mI-A][6oo1]   moving 41 blocks
+<12>[  138.892347] [4:       recovery:  450] [  134.979280][mI-A][6oo1]   moving 40 blocks
+<12>[  138.894963] [4:       recovery:  450] [  134.981895][mI-A][6oo1]   moving 8 blocks
+<12>[  138.897775] [4:       recovery:  450] [  134.984710][mI-A][6oo1]   moving 5 blocks
+<12>[  138.900200] [4:       recovery:  450] [  134.987133][mI-A][6oo1]   moving 5 blocks
+<12>[  139.111457] [9:       recovery:  450] [  135.198364][mI-A][6oo1] stashing 7387 overlapping blocks to afc894953907426deff332776d319ab7decc6d6c
+<12>[  139.164980] [6:       recovery:  450] [  135.251879][mI-A][6oo1]   moving 7387 blocks
+<12>[  139.264075] [9:       recovery:  450] [  135.350997][mI-A][6oo1] stashing 1698 overlapping blocks to 3cf93372bb9b4005ca9f7b01b51799ee81b72143
+<12>[  139.277590] [9:       recovery:  450] [  135.364533][mI-A][6oo1]   moving 1698 blocks
+<3>[  139.532001] [0:  crtc0_kthread:  257] exynos-devfreq 17000020.devfreq_int: failed get frequency from CAL
+<12>[  139.619972] [9:       recovery:  450] [  135.706883][mI-A][6oo1] stashing 11200 overlapping blocks to 8d05c2ac719150c23147c1616e713cf887038ad3
+<12>[  139.697165] [6:       recovery:  450] [  135.784075][mI-A][6oo1]   moving 11200 blocks
+<6>[  139.759080] [2:  kworker/u20:5:  338] [SHUB]      debug_work_func( 131) :  (2026/05/07 12:53:21) FW(0):0, Sensor state: 0x0, 0x0, En: 0x0, 0x0, Reset cnt: -1[0 : C 0(0, 0), N 0, 0, 0], Cal result : [M:N, P:N]
+<12>[  139.877932] [9:       recovery:  450] [  135.964856][mI-A][6oo1] stashing 4814 overlapping blocks to dbdcfb93b08dadebe223621b18c4708f0307fa49
+<12>[  139.907865] [9:       recovery:  450] [  135.994804][mI-A][6oo1]   moving 4814 blocks
+<12>[  140.015715] [9:       recovery:  450] [  136.102640][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/79ce4df09d865133a74532322ca74ade9381e065
+<12>[  140.028052] [9:       recovery:  450] [  136.114995][mI-A][6oo1] stashing 3321 overlapping blocks to dc76b132abf79444ee928ef70eea3499a0081159
+<12>[  140.050361] [9:       recovery:  450] [  136.137298][mI-A][6oo1]   moving 3321 blocks
+<12>[  140.082089] [9:       recovery:  450] [  136.169019][mI-A][6oo1]   moving 21 blocks
+<12>[  140.091151] [4:       recovery:  450] [  136.178044][mI-A][6oo1]   moving 49 blocks
+<12>[  140.097037] [4:       recovery:  450] [  136.183939][mI-A][6oo1]   moving 50 blocks
+<12>[  140.102073] [4:       recovery:  450] [  136.188999][mI-A][6oo1]   moving 52 blocks
+<12>[  140.107191] [4:       recovery:  450] [  136.194104][mI-A][6oo1]   moving 46 blocks
+<12>[  140.177664] [9:       recovery:  450] [  136.264584][mI-A][6oo1] stashing 2322 overlapping blocks to 0c41bdf32c3ba78d46a8169bda516bafc678ee3c
+<12>[  140.194665] [9:       recovery:  450] [  136.281603][mI-A][6oo1]   moving 2322 blocks
+<12>[  140.309993] [9:       recovery:  450] [  136.396916][mI-A][6oo1] stashing 3540 overlapping blocks to 9a36e762a21b7d45468db41e57031ec6144e7cff
+<12>[  140.334103] [9:       recovery:  450] [  136.421040][mI-A][6oo1]   moving 3540 blocks
+<12>[  140.388123] [9:       recovery:  450] [  136.475052][mI-A][6oo1] stashing 903 overlapping blocks to 356c78a83e6f05c808309f9dd0575ff03219b262
+<12>[  140.397292] [9:       recovery:  450] [  136.484241][mI-A][6oo1]   moving 903 blocks
+<12>[  140.466718] [9:       recovery:  450] [  136.553645][mI-A][6oo1] stashing 2166 overlapping blocks to 6fcf54658e795673605ab2414de5020f151fe514
+<12>[  140.483125] [9:       recovery:  450] [  136.570064][mI-A][6oo1]   moving 2166 blocks
+<12>[  140.507694] [9:       recovery:  450] [  136.594625][mI-A][6oo1] stashing 155 overlapping blocks to 4912bebd700560563ee3ecef97547df98ad99d73
+<12>[  140.512521] [7:       recovery:  450] [  136.599438][mI-A][6oo1]   moving 155 blocks
+<12>[  140.595384] [9:       recovery:  450] [  136.682302][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/ff99067e8795971e0d4170a4a156675b42b0efd9
+<12>[  140.607347] [9:       recovery:  450] [  136.694293][mI-A][6oo1] stashing 3218 overlapping blocks to cdad1a42fb3d39a257a170c374b731c6bfc0ed82
+<12>[  140.628897] [9:       recovery:  450] [  136.715836][mI-A][6oo1]   moving 3218 blocks
+<12>[  140.672841] [5:       recovery:  450] [  136.759754][mI-A][6oo1]   moving 6 blocks
+<12>[  140.677853] [5:       recovery:  450] [  136.764780][mI-A][6oo1]   moving 50 blocks
+<12>[  140.695736] [6:       recovery:  450] [  136.782644][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/48fc7d04d7f412dc2e768ea6abf15d2ec432d685
+<12>[  140.698320] [6:       recovery:  450] [  136.785256][mI-A][6oo1] stashing 551 overlapping blocks to c636b52799d7003bf907e5cb8394c30072e088a6
+<12>[  140.705607] [6:       recovery:  450] [  136.792539][mI-A][6oo1]   moving 551 blocks
+<12>[  140.714180] [6:       recovery:  450] [  136.801109][mI-A][6oo1]   moving 10 blocks
+<12>[  140.717692] [6:       recovery:  450] [  136.804627][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/21882c8da793244ac4dea16647b55a6bdf31539a
+<12>[  140.717879] [6:       recovery:  450] [  136.804823][mI-A][6oo1]   moving 11 blocks
+<12>[  140.725085] [6:       recovery:  450] [  136.812006][mI-A][6oo1]   moving 14 blocks
+<12>[  140.727829] [6:       recovery:  450] [  136.814767][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/c1b85569d5276ac5af68f63b058e82163dbe63bb
+<12>[  140.727982] [6:       recovery:  450] [  136.814930][mI-A][6oo1]   moving 8 blocks
+<12>[  140.732868] [6:       recovery:  450] [  136.819803][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/b232a4fd830f3f556993188668bca6fd5dc8709d
+<12>[  140.733002] [6:       recovery:  450] [  136.819951][mI-A][6oo1]   moving 4 blocks
+<12>[  140.738983] [6:       recovery:  450] [  136.825883][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/9a9de8c20f268083547d3c99c44be39b8a243034
+<12>[  140.739152] [6:       recovery:  450] [  136.826093][mI-A][6oo1]   moving 3 blocks
+<12>[  140.746144] [6:       recovery:  450] [  136.833079][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/c3f5e2ec6e5fa82ffa7fd9b11498568f2a64b685
+<12>[  140.746316] [6:       recovery:  450] [  136.833262][mI-A][6oo1]   moving 2 blocks
+<12>[  140.752661] [6:       recovery:  450] [  136.839599][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/8dc1dfbf5597811fec9120f6d5bd6badedea2903
+<12>[  140.752761] [6:       recovery:  450] [  136.839713][mI-A][6oo1]   moving 1 blocks
+<12>[  140.757899] [6:       recovery:  450] [  136.844838][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/39455509f81b37883e7c8574505a98a7c68361c4
+<12>[  140.757997] [6:       recovery:  450] [  136.844949][mI-A][6oo1]   moving 1 blocks
+<12>[  140.764594] [6:       recovery:  450] [  136.851514][mI-A][6oo1] stashing 1 blocks to 55995fd0a70ac445188aa2368574b589ab5b25c0
+<12>[  140.772394] [6:       recovery:  450] [  136.859327][mI-A][6oo1] stashing 93 overlapping blocks to 03a78722d1c52f62d060b0c41aeedc34256d2685
+<12>[  140.775275] [6:       recovery:  450] [  136.862215][mI-A][6oo1]   moving 93 blocks
+<12>[  140.778102] [6:       recovery:  450] [  136.865041][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/55995fd0a70ac445188aa2368574b589ab5b25c0
+<12>[  140.778215] [6:       recovery:  450] [  136.865165][mI-A][6oo1] patching 3 blocks to 3
+<12>[  140.784870] [6:       recovery:  450] [  136.871804][mI-A][6oo1] patching 44 blocks to 44
+<12>[  140.792971] [6:       recovery:  450] [  136.879908][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/080245bd7e1d53e5ed5449b88b25521fa49457b3
+<12>[  140.793334] [6:       recovery:  450] [  136.880279][mI-A][6oo1] patching 56 blocks to 56
+<12>[  140.802787] [6:       recovery:  450] [  136.889725][mI-A][6oo1]   moving 25 blocks
+<12>[  140.806388] [6:       recovery:  450] [  136.893326][mI-A][6oo1] patching 3 blocks to 3
+<12>[  140.867257] [9:       recovery:  450] [  136.954181][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/fd8ebea19ca4acb74b6a2ed9d2aede723d6a762c
+<12>[  140.875407] [9:       recovery:  450] [  136.962352][mI-A][6oo1] stashing 2066 overlapping blocks to 4e37399c3dc17a4dc2c6479f5030dc385e889332
+<12>[  140.893125] [9:       recovery:  450] [  136.980069][mI-A][6oo1] patching 2066 blocks to 2066
+<12>[  140.971957] [7:       recovery:  450] [  137.058833][mI-A][6oo1] stashing 203 overlapping blocks to a2863bd3d7869b31db70ea6b863896f765773fc8
+<12>[  140.982916] [8:       recovery:  450] [  137.069805][mI-A][6oo1]   moving 203 blocks
+<12>[  140.990669] [8:       recovery:  450] [  137.077577][mI-A][6oo1] stashing 1 blocks to ae3fa96bc970b99f64218729726c1c42aa13f4ab
+<12>[  141.063293] [9:       recovery:  450] [  137.150212][mI-A][6oo1] stashing 2263 overlapping blocks to 3755b89fc6d4b80e020b66c20f123a9be7221d1c
+<12>[  141.079643] [9:       recovery:  450] [  137.166584][mI-A][6oo1]   moving 2263 blocks
+<12>[  141.104663] [9:       recovery:  450] [  137.191589][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/ae3fa96bc970b99f64218729726c1c42aa13f4ab
+<12>[  141.104741] [9:       recovery:  450] [  137.191700][mI-A][6oo1] patching 3 blocks to 3
+<12>[  141.135345] [7:       recovery:  450] [  137.222245][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/a472b3515bd3e8d335a3e51d644fecdeb25904f4
+<12>[  141.137848] [7:       recovery:  450] [  137.224789][mI-A][6oo1] stashing 598 overlapping blocks to f01598901c5e480325f6a1d50d2ca13f20fa80ea
+<12>[  141.145013] [8:       recovery:  450] [  137.231945][mI-A][6oo1] patching 598 blocks to 598
+<12>[  141.167420] [7:       recovery:  450] [  137.254316][mI-A][6oo1]   moving 9 blocks
+<12>[  141.426012] [9:       recovery:  450] [  137.512917][mI-A][6oo1] stashing 8574 overlapping blocks to 7e2afb777e1683bed1f8b61d256d2ba80325bf29
+<12>[  141.502390] [9:       recovery:  450] [  137.589321][mI-A][6oo1] patching 8574 blocks to 8574
+<12>[  141.988709] [9:       recovery:  450] [  138.075604][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/7a91c76257fd640376cc033a4db8841b4fe4b121
+<12>[  142.030014] [9:       recovery:  450] [  138.116954][mI-A][6oo1] stashing 11200 overlapping blocks to 1664785c2b3595fa7e7ff36249a2fe6aa977e6d7
+<12>[  142.102744] [4:       recovery:  450] [  138.189645][mI-A][6oo1]   moving 11200 blocks
+<12>[  142.197664] [9:       recovery:  450] [  138.284592][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/eb1d1f2dd6d3b27f1151bf39227a1ffc5cffea9e
+<12>[  142.202348] [9:       recovery:  450] [  138.289304][mI-A][6oo1] stashing 1188 overlapping blocks to c5842bda1cbe96fce42e8edc19dd8d0b9f4676df
+<12>[  142.213302] [9:       recovery:  450] [  138.300251][mI-A][6oo1]   moving 1188 blocks
+<12>[  142.242467] [4:       recovery:  450] [  138.329385][mI-A][6oo1]   moving 14 blocks
+<12>[  142.248304] [4:       recovery:  450] [  138.335203][mI-A][6oo1] patching 2 blocks to 2
+<12>[  142.272508] [4:       recovery:  450] [  138.359432][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/4ee1d60a7390b24c75860bf4841ffdb8dda2ec95
+<12>[  142.275474] [4:       recovery:  450] [  138.362419][mI-A][6oo1] stashing 682 overlapping blocks to cfc04d01ce703c91294ecdb8aeba5b81a92771b2
+<12>[  142.282345] [4:       recovery:  450] [  138.369278][mI-A][6oo1]   moving 682 blocks
+<12>[  142.292758] [4:       recovery:  450] [  138.379688][mI-A][6oo1] patching 4 blocks to 4
+<12>[  142.297490] [4:       recovery:  450] [  138.384423][mI-A][6oo1] patching 19 blocks to 19
+<12>[  142.303242] [4:       recovery:  450] [  138.390177][mI-A][6oo1]   moving 7 blocks
+<12>[  142.306732] [4:       recovery:  450] [  138.393664][mI-A][6oo1]   moving 6 blocks
+<12>[  142.310019] [4:       recovery:  450] [  138.396953][mI-A][6oo1] patching 2 blocks to 2
+<12>[  142.325720] [4:       recovery:  450] [  138.412637][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/29fd1d43dad0a54225295e2bbf4791fc3d90a018
+<12>[  142.327529] [4:       recovery:  450] [  138.414476][mI-A][6oo1] stashing 402 overlapping blocks to bd65d9e2ae8b6d4768324b806aba179e49222f3a
+<12>[  142.333618] [4:       recovery:  450] [  138.420555][mI-A][6oo1] patching 402 blocks to 402
+<12>[  142.352716] [4:       recovery:  450] [  138.439650][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/8c0c2b1a0946c6c8fb729aec24cf260715f1e345
+<12>[  142.352921] [4:       recovery:  450] [  138.439871][mI-A][6oo1]   moving 26 blocks
+<12>[  142.361917] [4:       recovery:  450] [  138.448838][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/b7d04a06268683dd191f113bf13a4ce88e4c3c25
+<12>[  142.362312] [4:       recovery:  450] [  138.449170][mI-A][6oo1]   moving 33 blocks
+<12>[  142.368614] [4:       recovery:  450] [  138.455551][mI-A][6oo1] patching 4 blocks to 4
+<12>[  142.372300] [4:       recovery:  450] [  138.459236][mI-A][6oo1] patching 4 blocks to 4
+<12>[  142.375929] [4:       recovery:  450] [  138.462864][mI-A][6oo1]   moving 3 blocks
+<12>[  142.378456] [4:       recovery:  450] [  138.465392][mI-A][6oo1]   moving 15 blocks
+<12>[  142.380759] [4:       recovery:  450] [  138.467692][mI-A][6oo1]   moving 6 blocks
+<12>[  142.382798] [4:       recovery:  450] [  138.469732][mI-A][6oo1] patching 2 blocks to 2
+<12>[  142.402049] [4:       recovery:  450] [  138.488980][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/21728b8ae59723bc30233b625994113f3d6d9be0
+<12>[  142.404379] [4:       recovery:  450] [  138.491323][mI-A][6oo1] stashing 532 overlapping blocks to 776f1b1696f4da2a96f000aa5a91fffe171c331f
+<12>[  142.411738] [4:       recovery:  450] [  138.498671][mI-A][6oo1] patching 532 blocks to 532
+<12>[  142.436509] [4:       recovery:  450] [  138.523432][mI-A][6oo1]   moving 7 blocks
+<12>[  142.439985] [4:       recovery:  450] [  138.526917][mI-A][6oo1]   moving 6 blocks
+<12>[  142.442542] [4:       recovery:  450] [  138.529474][mI-A][6oo1] patching 2 blocks to 2
+<12>[  142.459134] [4:       recovery:  450] [  138.546067][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/4b30de2dabd9eb133f5d6f1809c4d5f17cd528c2
+<12>[  142.460800] [4:       recovery:  450] [  138.547747][mI-A][6oo1] stashing 379 overlapping blocks to 9784db8daafba8fb41c950d3de3dcf58c0aca93a
+<12>[  142.466104] [4:       recovery:  450] [  138.553044][mI-A][6oo1] patching 379 blocks to 379
+<12>[  142.485023] [4:       recovery:  450] [  138.571953][mI-A][6oo1] patching 4 blocks to 4
+<12>[  142.494421] [4:       recovery:  450] [  138.581349][mI-A][6oo1] stashing 157 overlapping blocks to 89d5638505d0aaae1c25e28b5d55f4b499ea827a
+<12>[  142.497669] [4:       recovery:  450] [  138.584605][mI-A][6oo1] patching 157 blocks to 157
+<12>[  142.505609] [4:       recovery:  450] [  138.592542][mI-A][6oo1]   moving 1 blocks
+<12>[  142.508770] [4:       recovery:  450] [  138.595709][mI-A][6oo1] patching 4 blocks to 4
+<12>[  142.513934] [4:       recovery:  450] [  138.600871][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/cfe463914cd927af81424dc6db6cea5e2a6f9baf
+<12>[  142.514330] [4:       recovery:  450] [  138.601273][mI-A][6oo1] patching 57 blocks to 57
+<12>[  142.567919] [9:       recovery:  450] [  138.654838][mI-A][6oo1]  loading /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4/0cd9740edb6126bd70bb9fb4beeb2405e940f260
+<12>[  142.575014] [9:       recovery:  450] [  138.661965][mI-A][6oo1] stashing 1694 overlapping blocks to 55c2ac2734fc1da101c394fca95eb0f3e7b639fa
+<12>[  142.587123] [9:       recovery:  450] [  138.674071][mI-A][6oo1] patching 1694 blocks to 1694
+<12>[  142.637388] [9:       recovery:  450] [  138.724331][mI-A][6oo1] patching 8 blocks to 8
+<12>[  142.728665] [9:       recovery:  450] [  138.815583][mI-A][6oo1] stashing 2808 overlapping blocks to ebcdb4135db65061e26745b342d84da80b9c9dec
+<12>[  142.749536] [9:       recovery:  450] [  138.836469][mI-A][6oo1] patching 2808 blocks to 2865
+<12>[  143.032973] [4:       recovery:  450] [  139.119823][mI-A][6oo1]  writing 8 blocks of new data
+<12>[  143.038446] [4:       recovery:  450] [  139.125355][mI-A][6oo1] wrote 1849238 blocks; expected 1849238
+<12>[  143.038560] [4:       recovery:  450] [  139.125503][mI-A][6oo1] stashed 1769173 blocks
+<12>[  143.038629] [4:       recovery:  450] [  139.125576][mI-A][6oo1] max alloc needed was 45875200
+<12>[  143.038844] [4:       recovery:  450] [  139.125776][mI-A][6oo1] deleting stash cc46ebfd04058569d0c6c1431c6af6c1328458e4
+<12>[  143.044671] [4:       recovery:  450] [  139.131516][mI-A][6oo1] Wrote updated marker to /cache/recovery/cc46ebfd04058569d0c6c1431c6af6c1328458e4.UPDATED
+<12>[  143.566653] [9:       recovery:  450] [  139.653552][mI-A][6oo1] Patching vendor image after verification.
+<12>[  143.566711] [9:       recovery:  450] [  139.653669][mI-A][6oo1] performing update
+<12>[  143.567373] [9:       recovery:  450] [  139.654331][mI-A][6oo1] blockimg version is 4
+<12>[  143.567392] [9:       recovery:  450] [  139.654353][mI-A][6oo1] maximum stash entries 0
+<12>[  143.567415] [9:       recovery:  450] [  139.654375][mI-A][6oo1] creating stash /cache/recovery/8c196ea633c934065ddf9f05370e83fdf52ed7c4
+<12>[  143.567775] [9:       recovery:  450] [  139.654734][mI-A][6oo1] /cache/recovery/last_command doesn't exist.
+<12>[  143.577984] [9:       recovery:  450] [  139.664929][mI-A][6oo1] stashing 230 overlapping blocks to acc5b792ea804e8968809b0a25c218ba23c8411b
+<12>[  143.585561] [9:       recovery:  450] [  139.672513][mI-A][6oo1] patching 230 blocks to 230
+<12>[  143.587934] [2:       recovery:  450] [  139.674835][mI-A][6oo1] [ScreenRecoveryUI::ShowProgress] called, portion:0.055, seconds:0.000, progressScopeStart:0.575, progressScopeSize:0.055, progress:0.000, progressScopeTime:1778158405.702289, progressScopeDuration:0.000
+<12>[  143.598766] [9:       recovery:  450] [  139.685712][mI-A][6oo1] stashing 2 overlapping blocks to 1b677742de89abfe50c6eb5730c5a01246c255a6
+<12>[  143.602078] [9:       recovery:  450] [  139.689038][mI-A][6oo1] patching 2 blocks to 2
+<12>[  143.611172] [5:       recovery:  450] [  139.698091][mI-A][6oo1] stashing 40 overlapping blocks to 24e7db7e384802bfb44b12b082be6670ecedbec9
+<12>[  143.614108] [6:       recovery:  450] [  139.701038][mI-A][6oo1] patching 40 blocks to 40
+<12>[  143.622792] [9:       recovery:  450] [  139.709714][mI-A][6oo1] stashing 16 overlapping blocks to b97c0b860f1bbd8c4b727dbe74146ec910c7bcee
+<12>[  143.626955] [9:       recovery:  450] [  139.713914][mI-A][6oo1] patching 16 blocks to 16
+<12>[  143.636621] [9:       recovery:  450] [  139.723567][mI-A][6oo1] stashing 121 overlapping blocks to 936676aa14dbaae2ffa24bcbc8187f7da2b6a987
+<12>[  143.644768] [9:       recovery:  450] [  139.731723][mI-A][6oo1] patching 121 blocks to 121
+<12>[  143.658162] [6:       recovery:  450] [  139.745076][mI-A][6oo1] stashing 60 overlapping blocks to 08b309f38df8978cec372307ddabd3c3b3d8a16e
+<12>[  143.665894] [8:       recovery:  450] [  139.752817][mI-A][6oo1] patching 60 blocks to 60
+<12>[  143.715338] [9:       recovery:  450] [  139.802235][mI-A][6oo1] stashing 1098 overlapping blocks to 716a3c258c0769613ba568cdf25caf9505e17c22
+<12>[  143.744937] [4:       recovery:  450] [  139.831846][mI-A][6oo1] patching 1098 blocks to 1098
+<6>[  143.784677] [2:      watchdogd:  435] s3c2410-wdt 10040000.watchdog_cl0: Watchdog cluster 0 keepalive!, old_wtcnt = a9d1, wtcnt = fec2
+<6>[  143.786443] [3:      watchdogd:  435] s2mps27-rtc s2mps27-rtc: s2m_rtc_read_time: 2026-05-07 12:53:25(0x10)PM
+<6>[  143.786521] [3:      watchdogd:  435] Watchdog: secdbg_wdd_ping_handler RTC 2026-05-07 12:53:25 UTC
+<12>[  143.794365] [9:       recovery:  450] [  139.881289][mI-A][6oo1] stashing 53 overlapping blocks to 615eafd4833a7e9d4357557a4215eaecb68645b1
+<12>[  143.802623] [4:       recovery:  450] [  139.889549][mI-A][6oo1] patching 53 blocks to 53
+<12>[  143.843485] [4:       recovery:  450] [  139.930347][mI-A][6oo1] stashing 833 overlapping blocks to db1b8d582cdff81fbe6af54d466737bd6c256451
+<12>[  143.866358] [4:       recovery:  450] [  139.953269][mI-A][6oo1] patching 833 blocks to 833
+<12>[  143.974876] [9:       recovery:  450] [  140.061782][mI-A][6oo1] stashing 699 overlapping blocks to ca6afc81262edcb015753291a7f0420fa7eafafc
+<12>[  143.986645] [9:       recovery:  450] [  140.073580][mI-A][6oo1] patching 699 blocks to 699
+<3>[  143.995962] [0:  crtc0_kthread:  257] exynos-devfreq 17000020.devfreq_int: failed get frequency from CAL
+<12>[  144.068211] [9:       recovery:  450] [  140.155139][mI-A][6oo1] stashing 2 overlapping blocks to a79abfdca5d63fe0bb56c836559b959ac3c8ebdf
+<12>[  144.074353] [4:       recovery:  450] [  140.161247][mI-A][6oo1] patching 2 blocks to 2
+<12>[  144.083678] [4:       recovery:  450] [  140.170589][mI-A][6oo1] stashing 2 overlapping blocks to 48d7b1b281c872ed14a4e244c39ad96f39c32538
+<12>[  144.089000] [4:       recovery:  450] [  140.175851][mI-A][6oo1] patching 2 blocks to 2
+<12>[  144.097682] [4:       recovery:  450] [  140.184602][mI-A][6oo1] stashing 2 overlapping blocks to d95700782ce9bc1c56e28d6957af0667255fe249
+<12>[  144.103028] [4:       recovery:  450] [  140.189878][mI-A][6oo1] patching 2 blocks to 2
+<12>[  144.110476] [4:       recovery:  450] [  140.197401][mI-A][6oo1] stashing 2 overlapping blocks to 3dbc0c0c3b7faf6bbe238006667212ab151f371e
+<12>[  144.114572] [4:       recovery:  450] [  140.201487][mI-A][6oo1] patching 2 blocks to 2
+<12>[  144.124519] [4:       recovery:  450] [  140.211428][mI-A][6oo1] stashing 4 overlapping blocks to 88453198fd17c19b9fc613cfbed15c94304bdf04
+<12>[  144.129988] [4:       recovery:  450] [  140.216885][mI-A][6oo1] patching 4 blocks to 4
+<12>[  144.140849] [4:       recovery:  450] [  140.227725][mI-A][6oo1]  writing 1024 blocks of new data
+<12>[  144.161582] [4:       recovery:  450] [  140.248428][mI-A][6oo1]  writing 1024 blocks of new data
+<12>[  144.183647] [4:       recovery:  450] [  140.270511][mI-A][6oo1]  writing 1024 blocks of new data
+<12>[  144.205132] [4:       recovery:  450] [  140.291935][mI-A][6oo1]  writing 1024 blocks of new data
+<12>[  144.225518] [0:       recovery:  450] [  140.312326][mI-A][6oo1]  writing 1024 blocks of new data
+<12>[  144.256331] [3:       recovery:  450] [  140.343195][mI-A][6oo1]  writing 1024 blocks of new data
+<12>[  144.284742] [1:       recovery:  450] [  140.371565][mI-A][6oo1]  writing 1024 blocks of new data
+<12>[  144.315827] [2:       recovery:  450] [  140.402713][mI-A][6oo1]  writing 241 blocks of new data
+<12>[  144.328459] [3:       recovery:  450] [  140.415332][mI-A][6oo1] stashing 5 overlapping blocks to 72728e8243b85ee53d2279d67c15652511e31261
+<12>[  144.331732] [3:       recovery:  450] [  140.418646][mI-A][6oo1] patching 5 blocks to 5
+<12>[  144.342613] [3:       recovery:  450] [  140.429479][mI-A][6oo1] stashing 12 overlapping blocks to f8d13a6c6ff39527b6101d099b70196aa10d18f7
+<12>[  144.346524] [3:       recovery:  450] [  140.433430][mI-A][6oo1] patching 12 blocks to 12
+<12>[  144.362355] [0:       recovery:  450] [  140.449143][mI-A][6oo1] stashing 48 overlapping blocks to 6a407744a63ea0d3559cf7a844826bb43f3f0a30
+<12>[  144.367444] [3:       recovery:  450] [  140.454357][mI-A][6oo1] patching 48 blocks to 48
+<3>[  144.367656] [5:    kworker/5:1:   93] exynos_tmu_get_curr_temp_all: 39,39,38,40,38,38,37,39
+<12>[  144.380717] [3:       recovery:  450] [  140.467614][mI-A][6oo1] stashing 16 overlapping blocks to aa0167e26ee98e3c5d144d66934188fd9added0f
+<12>[  144.384336] [3:       recovery:  450] [  140.471243][mI-A][6oo1] patching 16 blocks to 16
+<12>[  144.396737] [3:       recovery:  450] [  140.483607][mI-A][6oo1] stashing 27 overlapping blocks to 84cda2de63d83d63b7e3b0c4fa106f46e0f5b879
+<12>[  144.403082] [3:       recovery:  450] [  140.489958][mI-A][6oo1] patching 27 blocks to 27
+<12>[  144.416281] [3:       recovery:  450] [  140.503171][mI-A][6oo1] stashing 17 overlapping blocks to e6fb76348e5a956d34ea0d55b360b4354e3ffc15
+<12>[  144.420814] [3:       recovery:  450] [  140.507715][mI-A][6oo1] patching 17 blocks to 17
+<12>[  144.442946] [4:       recovery:  450] [  140.529820][mI-A][6oo1] stashing 8 overlapping blocks to 3aadf93f1dafde485000fdeaa63002fe7b867ac2
+<12>[  144.448032] [3:       recovery:  450] [  140.534913][mI-A][6oo1] patching 8 blocks to 8
+<12>[  144.459246] [1:       recovery:  450] [  140.546140][mI-A][6oo1] stashing 16 overlapping blocks to 99cd42541a34e9519edd24454f6daea7ae6d5d47
+<12>[  144.462131] [1:       recovery:  450] [  140.549043][mI-A][6oo1] patching 16 blocks to 16
+<12>[  144.470478] [1:       recovery:  450] [  140.557388][mI-A][6oo1] stashing 2 overlapping blocks to ad6db64a5c2072c908d4179716134143762182a3
+<12>[  144.473279] [1:       recovery:  450] [  140.560181][mI-A][6oo1] patching 2 blocks to 2
+<12>[  144.563688] [4:       recovery:  450] [  140.650512][mI-A][6oo1] stashing 1641 overlapping blocks to 1512ae162b464d97c65d80344173e46c846dc662
+<12>[  144.596221] [4:       recovery:  450] [  140.683069][mI-A][6oo1] patching 1641 blocks to 1641
+<3>[  144.649241] [0:       drm_bts0:  259] exynos-devfreq 17000020.devfreq_int: failed get frequency from CAL
+<12>[  144.671881] [4:       recovery:  450] [  140.758733][mI-A][6oo1] stashing 34 overlapping blocks to 00c599fc0fcadade6b2ddd326c4dbdd7c7c3acd3
+<12>[  144.683841] [5:       recovery:  450] [  140.770747][mI-A][6oo1] patching 34 blocks to 34
+<12>[  144.692928] [5:       recovery:  450] [  140.779834][mI-A][6oo1] stashing 3 overlapping blocks to 1f3a1bd49000d9ca53560d376ee904a00ed0ac43
+<12>[  144.698185] [5:       recovery:  450] [  140.785053][mI-A][6oo1] patching 3 blocks to 3
+<12>[  144.708760] [5:       recovery:  450] [  140.795647][mI-A][6oo1] stashing 17 overlapping blocks to 382255221723538807e65763f1f811b26e11c37e
+<12>[  144.713731] [5:       recovery:  450] [  140.800630][mI-A][6oo1] patching 17 blocks to 17
+<12>[  144.729221] [5:       recovery:  450] [  140.816111][mI-A][6oo1] stashing 83 overlapping blocks to 0f61b183ef2c2535feafa4ae0a4b984ecfe3d885
+<12>[  144.742066] [5:       recovery:  450] [  140.828947][mI-A][6oo1] patching 83 blocks to 83
+<12>[  144.758180] [5:       recovery:  450] [  140.845066][mI-A][6oo1] stashing 14 overlapping blocks to 9d52d3995814fc4099f06a850f88d0a57391bc67
+<12>[  144.768293] [5:       recovery:  450] [  140.855151][mI-A][6oo1] patching 14 blocks to 14
+<12>[  144.781854] [5:       recovery:  450] [  140.868746][mI-A][6oo1] stashing 22 overlapping blocks to 708c7301033094ad90459bb4a2752df0af71b12e
+<12>[  144.791137] [5:       recovery:  450] [  140.878023][mI-A][6oo1] patching 22 blocks to 22
+<12>[  144.810761] [5:       recovery:  450] [  140.897662][mI-A][6oo1] stashing 17 overlapping blocks to c706c91057967a9db2c5f4a8edd732f0cc1236f8
+<12>[  144.816689] [5:       recovery:  450] [  140.903635][mI-A][6oo1] patching 17 blocks to 17
+<12>[  144.824644] [5:       recovery:  450] [  140.911546][mI-A][6oo1] stashing 14 overlapping blocks to fe89d164b2dbb592075d5d730520a23cca95252c
+<12>[  144.829640] [5:       recovery:  450] [  140.916563][mI-A][6oo1] patching 14 blocks to 14
+<12>[  144.837615] [5:       recovery:  450] [  140.924552][mI-A][6oo1] stashing 17 overlapping blocks to e464acc5cfeb2be5de4eaa1411c88bdf9a493455
+<12>[  144.842331] [5:       recovery:  450] [  140.929254][mI-A][6oo1] patching 17 blocks to 17
+<12>[  144.853492] [5:       recovery:  450] [  140.940382][mI-A][6oo1] stashing 53 overlapping blocks to abb5fe44742b5203fd7fc216d888e4c7f04d39f2
+<12>[  144.861782] [5:       recovery:  450] [  140.948710][mI-A][6oo1] patching 53 blocks to 53
+<12>[  144.872852] [5:       recovery:  450] [  140.959732][mI-A][6oo1] stashing 6 overlapping blocks to 26dd50fbbeb2d2584bc13ac3fc4aa52270abe713
+<6>[  144.879080] [1:  kworker/u20:1:   10] fps_qfs4008_work_func_debug: ldo:0,ipc:0,wuhb:0,tz:1,type:unknown,int:0,0,rst:0
+<6>[  144.879553] [9:    kworker/9:7:  273] PM: Pending Wakeup Sources: 190b0000.drmdsim 19100000.drmdecon 
+<12>[  144.880208] [5:       recovery:  450] [  140.967102][mI-A][6oo1] patching 6 blocks to 6
+<12>[  144.967840] [5:       recovery:  450] [  141.054694][mI-A][6oo1] stashing 1769 overlapping blocks to 984c8212d00b98886d703f17088f651b8dbb29da
+<12>[  144.998491] [5:       recovery:  450] [  141.085352][mI-A][6oo1] patching 1769 blocks to 1769
+<12>[  145.066141] [4:       recovery:  450] [  141.152985][mI-A][6oo1] stashing 49 overlapping blocks to 7119a2c5370e1ec152ef508ddca1996c42e0cac8
+<12>[  145.073503] [5:       recovery:  450] [  141.160429][mI-A][6oo1] patching 49 blocks to 49
+<12>[  145.081927] [5:       recovery:  450] [  141.168852][mI-A][6oo1] stashing 16 overlapping blocks to eba29e41b676d7f074661efc73ce44a87eb0dc16
+<12>[  145.087312] [5:       recovery:  450] [  141.174251][mI-A][6oo1] patching 16 blocks to 16
+<12>[  145.099285] [5:       recovery:  450] [  141.186202][mI-A][6oo1] stashing 21 overlapping blocks to 1593617cb68bf447ab3cc2749a542a222b0d2e0f
+<12>[  145.104841] [5:       recovery:  450] [  141.191777][mI-A][6oo1] patching 21 blocks to 21
+<12>[  145.117999] [5:       recovery:  450] [  141.204916][mI-A][6oo1] stashing 15 overlapping blocks to 12b78257517354ddf755cd5ab9c59495fa6bfd82
+<12>[  145.125246] [5:       recovery:  450] [  141.212155][mI-A][6oo1] patching 15 blocks to 15
+<12>[  145.138644] [5:       recovery:  450] [  141.225500][mI-A][6oo1] stashing 7 overlapping blocks to c0f2666718b3ba2a04d60f57edc4133a7b61d898
+<12>[  145.145731] [5:       recovery:  450] [  141.232643][mI-A][6oo1] patching 7 blocks to 7
+<12>[  145.155931] [5:       recovery:  450] [  141.242806][mI-A][6oo1] stashing 26 overlapping blocks to cc70a5afeb1b9084493fd5b8efe77b94ba82d571
+<12>[  145.163715] [5:       recovery:  450] [  141.250611][mI-A][6oo1] patching 26 blocks to 26
+<12>[  145.172495] [5:       recovery:  450] [  141.259385][mI-A][6oo1] stashing 7 overlapping blocks to 49b403de785f70f6338dd986f8845cccc4189b07
+<12>[  145.177849] [5:       recovery:  450] [  141.264776][mI-A][6oo1] patching 7 blocks to 7
+<12>[  145.186744] [5:       recovery:  450] [  141.273662][mI-A][6oo1] stashing 30 overlapping blocks to b3b13adcf809a66062ca5eb57228b04ed809b083
+<12>[  145.192707] [5:       recovery:  450] [  141.279650][mI-A][6oo1] patching 30 blocks to 30
+<12>[  145.203011] [5:       recovery:  450] [  141.289910][mI-A][6oo1] stashing 13 overlapping blocks to d12d42a28ad255218a6a51a0ec861bd0d991b471
+<12>[  145.210637] [5:       recovery:  450] [  141.297539][mI-A][6oo1] patching 13 blocks to 13
+<12>[  145.224525] [5:       recovery:  450] [  141.311435][mI-A][6oo1] stashing 26 overlapping blocks to 0c558b2f4394a5dd9f40625debe353c483fddcb6
+<12>[  145.230104] [5:       recovery:  450] [  141.317043][mI-A][6oo1] patching 26 blocks to 26
+<12>[  145.251618] [5:       recovery:  450] [  141.338503][mI-A][6oo1] stashing 17 overlapping blocks to 8fdedf143d7392beac90fb20cb2fcb97c03f2e90
+<12>[  145.260228] [5:       recovery:  450] [  141.347114][mI-A][6oo1] patching 17 blocks to 17
+<12>[  145.269475] [5:       recovery:  450] [  141.356396][mI-A][6oo1] stashing 1 overlapping blocks to 11c4c8d2383d815e0fa2d728b9630958d48c08ba
+<12>[  145.275212] [5:       recovery:  450] [  141.362109][mI-A][6oo1] patching 1 blocks to 1
+<12>[  145.286317] [5:       recovery:  450] [  141.373110][mI-A][6oo1] stashing 2 overlapping blocks to b464bb9b59caba58a7e4b7f44bb56a0bb83cbd7f
+<12>[  145.293348] [5:       recovery:  450] [  141.380245][mI-A][6oo1] patching 2 blocks to 2
+<12>[  145.307286] [5:       recovery:  450] [  141.394164][mI-A][6oo1] stashing 2 overlapping blocks to 35aded9272494b584bc8c0ed77154c61c11dc839
+<12>[  145.315134] [5:       recovery:  450] [  141.401999][mI-A][6oo1] patching 2 blocks to 2
+<12>[  145.326182] [5:       recovery:  450] [  141.413094][mI-A][6oo1] stashing 5 overlapping blocks to e811ca1b72475f3440e39d7785390dae7e6fea6e
+<12>[  145.331557] [0:       recovery:  450] [  141.418452][mI-A][6oo1] patching 5 blocks to 5
+<12>[  145.347984] [4:       recovery:  450] [  141.434870][mI-A][6oo1] stashing 1 overlapping blocks to 3e8bd292fe2e0f3db39169cb9dac677cbbb2459c
+<12>[  145.352947] [4:       recovery:  450] [  141.439827][mI-A][6oo1] patching 1 blocks to 1
+<12>[  145.365393] [4:       recovery:  450] [  141.452252][mI-A][6oo1] stashing 41 overlapping blocks to 0d453b37766b1d1070c68700098dd34ba929ba4f
+<12>[  145.370790] [4:       recovery:  450] [  141.457731][mI-A][6oo1] patching 41 blocks to 41
+<12>[  145.380074] [4:       recovery:  450] [  141.466958][mI-A][6oo1]  writing 1 blocks of new data
+<12>[  145.388767] [6:       recovery:  450] [  141.475665][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  145.405689] [3:       recovery:  450] [  141.492530][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  145.421838] [3:       recovery:  450] [  141.508594][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  145.443768] [4:       recovery:  450] [  141.530648][mI-A][6oo1]  writing 462 blocks of new data
+<12>[  145.461948] [4:       recovery:  450] [  141.548821][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  145.482413] [0:       recovery:  450] [  141.569140][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  145.503686] [1:       recovery:  450] [  141.590535][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  145.526174] [2:       recovery:  450] [  141.613055][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  145.548576] [3:       recovery:  450] [  141.635439][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  145.572843] [0:       recovery:  450] [  141.659684][mI-A][6oo1]  writing 512 blocks of new data
+<3>[  145.583430] [0:       drm_bts0:  259] exynos-devfreq 17000020.devfreq_int: failed get frequency from CAL
+<12>[  145.593948] [0:       recovery:  450] [  141.680799][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  145.617801] [2:       recovery:  450] [  141.704658][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  145.639693] [1:       recovery:  450] [  141.726529][mI-A][6oo1] stashing 1 blocks to 2df23df9c67c3f575501c6e9bfff3d160fe86968
+<12>[  145.814161] [9:       recovery:  450] [  141.901036][mI-A][6oo1] stashing 3770 overlapping blocks to f924137b9d295f617769b197f75ae5bde765d596
+<12>[  145.868055] [4:       recovery:  450] [  141.954922][mI-A][6oo1]   moving 3770 blocks
+<12>[  145.903610] [4:       recovery:  450] [  141.990471][mI-A][6oo1] stashing 1 blocks to 9bfc4694b31fd7ba0c27f9f31c33b236aaa8d20d
+<6>[  145.903652] [3:  kworker/u20:5:  338] [SHUB]      debug_work_func( 131) :  (2026/05/07 12:53:28) FW(0):0, Sensor state: 0x0, 0x0, En: 0x0, 0x0, Reset cnt: -1[0 : C 0(0, 0), N 0, 0, 0], Cal result : [M:N, P:N]
+<12>[  145.917022] [4:       recovery:  450] [  142.003909][mI-A][6oo1] stashing 1 blocks to 50d0da3d60a95644a10c2c1b8a380f90e9fc6c53
+<12>[  145.996045] [4:       recovery:  450] [  142.082927][mI-A][6oo1]  loading /cache/recovery/8c196ea633c934065ddf9f05370e83fdf52ed7c4/2df23df9c67c3f575501c6e9bfff3d160fe86968
+<12>[  146.000410] [4:       recovery:  450] [  142.087329][mI-A][6oo1] stashing 512 overlapping blocks to e03ca23a30621d5d9f4244b8fe9f761514bd0513
+<12>[  146.017454] [4:       recovery:  450] [  142.104368][mI-A][6oo1] patching 512 blocks to 512
+<12>[  146.169285] [9:       recovery:  450] [  142.256207][mI-A][6oo1]  loading /cache/recovery/8c196ea633c934065ddf9f05370e83fdf52ed7c4/50d0da3d60a95644a10c2c1b8a380f90e9fc6c53
+<12>[  146.177234] [9:       recovery:  450] [  142.264187][mI-A][6oo1] stashing 1986 overlapping blocks to fcf23bd073774c5b5ac370b4e3df5eb92169eca6
+<12>[  146.211619] [7:       recovery:  450] [  142.298503][mI-A][6oo1]   moving 1986 blocks
+<12>[  146.279308] [5:       recovery:  450] [  142.366157][mI-A][6oo1] stashing 1094 overlapping blocks to 3aaf41a1ca6892706172bc1cb2b99001b63b8b81
+<12>[  146.299624] [5:       recovery:  450] [  142.386514][mI-A][6oo1]   moving 1094 blocks
+<12>[  146.342921] [5:       recovery:  450] [  142.429794][mI-A][6oo1]  loading /cache/recovery/8c196ea633c934065ddf9f05370e83fdf52ed7c4/9bfc4694b31fd7ba0c27f9f31c33b236aaa8d20d
+<12>[  146.345630] [5:       recovery:  450] [  142.432557][mI-A][6oo1] stashing 455 overlapping blocks to 4dec853145c688a249200f305aba73bdf635f120
+<12>[  146.358911] [5:       recovery:  450] [  142.445842][mI-A][6oo1]   moving 455 blocks
+<12>[  146.374639] [5:       recovery:  450] [  142.461555][mI-A][6oo1] wrote 28605 blocks; expected 28605
+<12>[  146.374703] [5:       recovery:  450] [  142.461656][mI-A][6oo1] stashed 15104 blocks
+<12>[  146.374739] [5:       recovery:  450] [  142.461695][mI-A][6oo1] max alloc needed was 15441920
+<12>[  146.374784] [5:       recovery:  450] [  142.461739][mI-A][6oo1] deleting stash 8c196ea633c934065ddf9f05370e83fdf52ed7c4
+<12>[  146.377074] [5:       recovery:  450] [  142.464001][mI-A][6oo1] Wrote updated marker to /cache/recovery/8c196ea633c934065ddf9f05370e83fdf52ed7c4.UPDATED
+<12>[  146.406672] [5:       recovery:  450] [  142.493588][mI-A][6oo1] Patching product image after verification.
+<12>[  146.412166] [5:       recovery:  450] [  142.499098][mI-A][6oo1] performing update
+<12>[  146.413299] [5:       recovery:  450] [  142.500244][mI-A][6oo1] blockimg version is 4
+<12>[  146.413341] [5:       recovery:  450] [  142.500297][mI-A][6oo1] maximum stash entries 0
+<12>[  146.413390] [5:       recovery:  450] [  142.500344][mI-A][6oo1] creating stash /cache/recovery/d9ad44a4dbdae58644b399a49f0380b5e54d4fc6
+<12>[  146.413876] [5:       recovery:  450] [  142.500814][mI-A][6oo1] /cache/recovery/last_command doesn't exist.
+<12>[  146.415795] [5:       recovery:  450] [  142.502740][mI-A][6oo1] stashing 2 overlapping blocks to 6ad8ed56d7a4e43c57a5bced6b945cc0ae7d3dbe
+<12>[  146.418254] [5:       recovery:  450] [  142.505173][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.420322] [1:       recovery:  450] [  142.507229][mI-A][6oo1] [ScreenRecoveryUI::ShowProgress] called, portion:0.055, seconds:0.000, progressScopeStart:0.630, progressScopeSize:0.055, progress:0.000, progressScopeTime:1778158408.534716, progressScopeDuration:0.000
+<12>[  146.426206] [5:       recovery:  450] [  142.513100][mI-A][6oo1] stashing 2 overlapping blocks to 7c03921e322c09985284b9ff9005755638b2832f
+<12>[  146.429370] [5:       recovery:  450] [  142.516279][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.437549] [5:       recovery:  450] [  142.524469][mI-A][6oo1] stashing 2 overlapping blocks to 4bd647577f75f7453416a46cc2bc3883abaa626b
+<12>[  146.440739] [5:       recovery:  450] [  142.527655][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.447982] [5:       recovery:  450] [  142.534896][mI-A][6oo1] stashing 3 overlapping blocks to cc5870df6a8ba0060f03f7ee979b50041b4dcc81
+<12>[  146.450520] [5:       recovery:  450] [  142.537447][mI-A][6oo1] patching 3 blocks to 3
+<12>[  146.457492] [5:       recovery:  450] [  142.544429][mI-A][6oo1] stashing 4 overlapping blocks to 42a74665398fd655d0977658a045c2132e699735
+<12>[  146.459361] [5:       recovery:  450] [  142.546306][mI-A][6oo1] patching 4 blocks to 4
+<12>[  146.463969] [5:       recovery:  450] [  142.550872][mI-A][6oo1] stashing 2 overlapping blocks to f8b751788e78aae011c32eb2badaffc916c3e42e
+<12>[  146.467735] [5:       recovery:  450] [  142.554606][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.474983] [5:       recovery:  450] [  142.561903][mI-A][6oo1] stashing 2 overlapping blocks to 6eca8fb56d6464c36a9f4adf6e8ef420f76974ef
+<12>[  146.478572] [5:       recovery:  450] [  142.565476][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.485982] [5:       recovery:  450] [  142.572897][mI-A][6oo1] stashing 2 overlapping blocks to 34b1fc357366a2ccc72e8df16d784506a9fe2074
+<12>[  146.492064] [5:       recovery:  450] [  142.578966][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.502641] [5:       recovery:  450] [  142.589564][mI-A][6oo1] stashing 2 overlapping blocks to 84052f69b29d167f5ef5701aadae8f0c128e12a6
+<12>[  146.509502] [5:       recovery:  450] [  142.596398][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.518925] [5:       recovery:  450] [  142.605833][mI-A][6oo1] stashing 3 overlapping blocks to c56767fafb3f6b4728e9410277de2de19a7309ee
+<12>[  146.523671] [5:       recovery:  450] [  142.610564][mI-A][6oo1] patching 3 blocks to 3
+<12>[  146.533109] [5:       recovery:  450] [  142.619993][mI-A][6oo1] stashing 2 overlapping blocks to 031fb6591f08b24aa37f3f35ec18c070e5ca65ac
+<12>[  146.537416] [5:       recovery:  450] [  142.624327][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.549107] [5:       recovery:  450] [  142.636024][mI-A][6oo1] stashing 2 overlapping blocks to 77f419b1be4562a73bd221aef0f69a4afb77612a
+<12>[  146.553290] [5:       recovery:  450] [  142.640234][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.562012] [5:       recovery:  450] [  142.648934][mI-A][6oo1] stashing 2 overlapping blocks to 6bc182ead2d3818b621db901c209e195d45346e9
+<12>[  146.566175] [0:       recovery:  450] [  142.653043][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.578720] [6:       recovery:  450] [  142.665604][mI-A][6oo1] stashing 2 overlapping blocks to a61d0045d0162d00ba5830bede43a55ce96aa9a5
+<12>[  146.581670] [6:       recovery:  450] [  142.668574][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.593019] [6:       recovery:  450] [  142.679883][mI-A][6oo1] stashing 2 overlapping blocks to 6aad5908ff6c2f9d296e245c2716ee736fa0fa6a
+<12>[  146.597837] [6:       recovery:  450] [  142.684715][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.607508] [3:       recovery:  450] [  142.694383][mI-A][6oo1] stashing 2 overlapping blocks to b4cc292428a2be3fa659a0051902f37f9a6e1ac9
+<12>[  146.611893] [4:       recovery:  450] [  142.698791][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.617345] [4:       recovery:  450] [  142.704258][mI-A][6oo1] stashing 1 overlapping blocks to 7c3af708ae1533818704146b2e17b12967d29cea
+<12>[  146.619676] [1:       recovery:  450] [  142.706580][mI-A][6oo1] patching 1 blocks to 1
+<12>[  146.628559] [3:       recovery:  450] [  142.715452][mI-A][6oo1] stashing 19 overlapping blocks to 849fd6e91697cab2dcca00d4785d7df6c574b1e4
+<12>[  146.632768] [4:       recovery:  450] [  142.719641][mI-A][6oo1] patching 19 blocks to 19
+<12>[  146.640725] [3:       recovery:  450] [  142.727599][mI-A][6oo1] stashing 2 overlapping blocks to 924d71280533fd3030a45b1e2027b1c7d74d1444
+<12>[  146.643590] [0:       recovery:  450] [  142.730475][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.653786] [1:       recovery:  450] [  142.740652][mI-A][6oo1] stashing 3 overlapping blocks to 3b8f54c39b316124b4947d4f86c97721ebfae954
+<12>[  146.657796] [3:       recovery:  450] [  142.744673][mI-A][6oo1] patching 3 blocks to 3
+<12>[  146.667373] [1:       recovery:  450] [  142.754284][mI-A][6oo1] stashing 2 overlapping blocks to 32b6d522271c9531a7555b977df74802f77914ac
+<12>[  146.669348] [1:       recovery:  450] [  142.756272][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.680730] [1:       recovery:  450] [  142.767597][mI-A][6oo1] stashing 2 overlapping blocks to e69be37de76712a9d4cf221482290355aad7c101
+<12>[  146.684695] [0:       recovery:  450] [  142.771585][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.694552] [2:       recovery:  450] [  142.781394][mI-A][6oo1] stashing 2 overlapping blocks to 7b98f860c8f7f80a78a86047e71600cb47ad19bd
+<12>[  146.697600] [0:       recovery:  450] [  142.784480][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.708535] [5:       recovery:  450] [  142.795433][mI-A][6oo1] stashing 3 overlapping blocks to 19481225113bef4aa4ae201608f988e77eb907e4
+<12>[  146.712096] [5:       recovery:  450] [  142.798988][mI-A][6oo1] patching 3 blocks to 3
+<12>[  146.721272] [5:       recovery:  450] [  142.808178][mI-A][6oo1] stashing 3 overlapping blocks to d5ea6add7a885abcdfdb05d5f471e9147cc50fda
+<12>[  146.724934] [5:       recovery:  450] [  142.811874][mI-A][6oo1] patching 3 blocks to 3
+<12>[  146.729756] [5:       recovery:  450] [  142.816693][mI-A][6oo1] stashing 3 overlapping blocks to 496114784c31812e69e9bb6737a91528c99e8d45
+<12>[  146.732670] [5:       recovery:  450] [  142.819599][mI-A][6oo1] patching 3 blocks to 3
+<6>[  146.738375] [3:  kworker/u20:1:   10] [1][FG] 0080h,ffa0h,7f80h,ff01h,1900h,022eh,21e6h,6513h,2019h,bddch,004fh,005ah,0001h,2495h,2315h,0242h,066fh,ffffh,3400h,5d00h,04f1h,0148h,1f4fh,403ah,0610h,be0dh,3212h,df83h,1adeh,0314h,01f1h,0242h,0000h,6200h,1880h,0621h,1403h,1e05h,1f4eh,88d0h,247eh,cea4h,023eh,3850h,e3e1h,290eh,0400h,0001h,5b5eh,49edh,0b00h,ffffh,1600h,0670h,04dah,05e0h,0569h,0c02h,7d54h,005ah,1680h,1408h,5e16h,e000h,07fch,0000h,0800h,06f6h,bd9fh,02ddh,5d67h,0426h,6396h,2440h,0200h,06c1h,0d14h,097bh,717bh,0670h,0000h,5f41h,0003h,2f5ah,7f80h,0005h,00c3h,0502h,0000h,006bh,090ch,0055h,02bbh,0204h,0474h,0000h,0dc1h,0000h,0000h,0000h,0000h,0000h,0000h,0000h,0000h,0000h,0000h,0010h,0001h,ffffh,2305h,0241h,05c9h,0000h,0000h,0133h,013ch,0000h,0000h,0002h,4a96h,000ch,4658h,0000h,4000h,0000h,7d00h,1204h,ffffh,ffffh,ffffh,ffffh,208eh,0000h,0000h,f964h,0000h,516fh,0017h,bdd4h,00f3h,2910h,bde6h,206fh,
+<12>[  146.741263] [5:       recovery:  450] [  142.828185][mI-A][6oo1] stashing 3 overlapping blocks to 120df0e97561aa173d6c879f3c136adc08756898
+<7>[  146.744316] [0:  kworker/u20:1:   10] max77775_fg_read_current: current=61mA
+<12>[  146.745090] [5:       recovery:  450] [  142.832019][mI-A][6oo1] patching 3 blocks to 3
+<7>[  146.746216] [3:  kworker/u20:1:   10] max77775_fg_read_avg_current: avg_current=70mA
+<6>[  146.749673] [0:  kworker/u20:1:   10] max77775_fg_read_qh : QH(6067500)
+<6>[  146.749711] [0:  kworker/u20:1:   10] [FG power] ISYS(520mA),ISYSAVG(498mA),VSYS(3810mV),IIN(440mA),VBYP(5167mV),QH(6067500 uah),WA(0)
+<7>[  146.752309] [3:  kworker/u20:1:   10] max77775_fg_read_current: current=61mA
+<12>[  146.753732] [5:       recovery:  450] [  142.840654][mI-A][6oo1] stashing 3 overlapping blocks to 8e49e66d024e9335e7ddd0b6f087837742db517c
+<7>[  146.754087] [2:  kworker/u20:1:   10] max77775_fg_read_avg_current: avg_current=70mA
+<6>[  146.756945] [1:  kworker/u20:1:   10] max77775_fg_read_vcell: VCELL(3797)mV, data(0xbde6)
+<7>[  146.756993] [1:  kworker/u20:1:   10] max77775_fg_read_avg_current: avg_current=70mA
+<12>[  146.757951] [5:       recovery:  450] [  142.844849][mI-A][6oo1] patching 3 blocks to 3
+<7>[  146.757984] [2:  kworker/u20:1:   10] max77775_fg_read_current: current=61mA
+<6>[  146.764384] [1:  kworker/u20:1:   10] pca9481_read_adc: adc_ch=5, raw_adc=0x3cc, convert_val=972000
+<7>[  146.764769] [0:  kworker/u20:1:   10] max77775_fg_write_temp: temperature to (322, 0x2033)
+<12>[  146.766867] [5:       recovery:  450] [  142.853789][mI-A][6oo1] stashing 2 overlapping blocks to e52ea5970f161f908bc6462ea49b6eec6faf79cc
+<7>[  146.767002] [3:  kworker/u20:1:   10] max77775_fg_read_avg_current: avg_current=70mA
+<7>[  146.767041] [3:  kworker/u20:1:   10] max77775_get_fg_soc: soc(338)
+<6>[  146.767064] [3:  kworker/u20:1:   10] max77775_fg_adjust_capacity_max: curr_raw_soc(338) prev_raw_soc(338) capacity_max_conv(1) Capacity Max(981 | 990)
+<6>[  146.767091] [3:  kworker/u20:1:   10] max77775_fg_get_scaled_capacity : capacity_max (981) scaled capacity(34.4), raw_soc(33.8)
+<7>[  146.767532] [1:  kworker/u20:1:   10] max77775_fg_read_rawsoc: raw capacity (0.01%) (3389)
+<6>[  146.768331] [0:  kworker/u20:1:   10] max77775_fg_read_qh : QH(6067500)
+<6>[  146.768362] [0:  kworker/u20:1:   10] max77775_fg_check_vempty_recover_time: check vempty time(2, 144)
+<6>[  146.768388] [0:  kworker/u20:1:   10] max77775_fg_get_atomic_capacity : NOW(34), OLD(34)
+<6>[  146.768433] [0:  kworker/u20:1:   10] sec_bat_get_battery_info:Vnow(3797mV),Vavg(3801mV),Inow(61mA),Iavg(70mA),Isysavg(498mA),Imax(1200mA),Ichg(100mA),SOC(34%),Tbat(322),Tusb(305),Tchg(369),Twpc(322),Tblkt(0),Tlrp(0),Tdchg(360)
+<6>[  146.768613] [0:  kworker/u20:1:   10] sec_bat_check_step_charging: SC for FPDO_DC(1)
+<6>[  146.768626] [0:  kworker/u20:1:   10] sec_bat_check_step_charging
+<6>[  146.768677] [0:  kworker/u20:1:   10] get_cc_cv_time: cap: 4000, soc:  344, T:   3816, avg:   70, cv soc:  850, i:    0, val: 3260, minimum:1
+<6>[  146.768721] [0:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: sec_bat_calc_time_to_full: T:  3876| 3876 sec, passed time:   114, current: 3260
+<6>[  146.768780] [0:  kworker/u20:1:   10] max77775_chg_set_wdtmr_kick: WDT Kick
+<6>[  146.770012] [0:  kworker/u20:1:   10] max77775_get_charging_health: reg_data(0x3)
+<12>[  146.770175] [5:       recovery:  450] [  142.857106][mI-A][6oo1] patching 2 blocks to 2
+<6>[  146.770600] [0:  kworker/u20:1:   10] max77775_get_charging_health: details00(0xe0)
+<6>[  146.772349] [0:  kworker/u20:1:   10] max77775_get_vbus_state: VBUS is valid. CHGIN < CHGIN_OVLO
+<6>[  146.775886] [2:  kworker/u20:1:   10] max77775_get_charging_health: vbus_state: 0x3, chg_dtls: 0x1, iin: 440mA, vbyp: 5167mV, health: 1, abnormal: false
+<3>[  146.775952] [2:  kworker/u20:1:   10] sec_bat_thermal_check: co_c3: 0, c3_c2: 50, c2_c1: 150, c1_no: 180, no_wa: 420, wa_ov: 500, tz(NORMAL)
+<6>[  146.775986] [2:  kworker/u20:1:   10] sec_usb_conn_gap_check: thm1_temp(305), thm2_temp(322), gap(0)
+<6>[  146.776021] [2:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: sec_bat_fullcharged_check: Charging Mode : Normal
+<6>[  146.776059] [2:  kworker/u20:1:   10] FCC: refresh (VOTER_SIOP, 100, 0)
+<6>[  146.776106] [2:  kworker/u20:1:   10] sec_direct_chg_set_charging_current: called(100mA) now_isApdo(0) cable_type(41)
+<6>[  146.777744] [1:  kworker/u20:1:   10] [max77775_set_charge_current] REG(0xb9) DATA(0x01), CURRENT(100)
+<6>[  146.777800] [1:  kworker/u20:1:   10] sec_direct_chg_check_charging_source: dc_retry_cnt(0)
+<6>[  146.777858] [1:  kworker/u20:1:   10] sec_direct_chg_check_charging_source:  S/C was selected! current_event(0x40800000), tx_retry_case(0x0)
+<6>[  146.777898] [1:  kworker/u20:1:   10] pca9481_chg_set_property: =========START=========
+<6>[  146.777916] [1:  kworker/u20:1:   10] pca9481_chg_set_property: prop=38, val=50
+<6>[  146.777938] [1:  kworker/u20:1:   10] pca9481_chg_set_property: PSP_ICL, IIN LOWEST LIMIT! IIN 50000 -> 2125000
+<6>[  146.777961] [1:  kworker/u20:1:   10] pca9481_chg_set_property: charging state=0, new iin(2125000A) and iin_cfg(2125000A)
+<6>[  146.777982] [1:  kworker/u20:1:   10] pca9481_chg_set_property: End, ret=0
+<6>[  146.778009] [1:  kworker/u20:1:   10] sec_direct_chg_set_direct_charge: charger_mode is same(Charging-Off)
+<6>[  146.778037] [1:  kworker/u20:1:   10] sec_direct_chg_set_switching_charge: charger_mode(Charging-On->Charging-On)
+<12>[  146.778562] [5:       recovery:  450] [  142.865484][mI-A][6oo1] stashing 2 overlapping blocks to f448c14cc1d53d2f61d65fc68b35c0a5e7d77b51
+<6>[  146.778613] [1:  kworker/u20:1:   10] max77775_chg_set_mode_state: current_mode(0x5), state(3)
+<6>[  146.780659] [1:  kworker/u20:1:   10] max77775_set_charge_path : CHG_CNFG_12(0x28)
+<6>[  146.780691] [1:  kworker/u20:1:   10] max77775_chg_set_mode_state: prev(0x5) -> current_mode(0x5)
+<6>[  146.782016] [0:  kworker/u20:1:   10] max77775_chg_set_mode_state: CNFG_00 (0x15)
+<6>[  146.782056] [0:  kworker/u20:1:   10] set_charging_current: power(15000), input(1200), charge(100)
+<6>[  146.782086] [0:  kworker/u20:1:   10] sec_bat_set_current_event: current event before(0x40800000), after(0x40800000)
+<6>[  146.782139] [0:  kworker/u20:1:   10] sec_bat_check_mix_temp_v2: clear mix temp(0), lcd(1), ct(41)
+<6>[  146.782165] [0:  kworker/u20:1:   10] sec_bat_chk_siop_scenario_idx: siop level(0), scenario_idx(1)
+<6>[  146.782190] [0:  kworker/u20:1:   10] sec_bat_change_vbus: vbus set 5V by level(0), Cable(FPDO_DC, FPDO_DC, 0, 0)
+<6>[  146.782295] [0:  kworker/u20:1:   10] sec_bat_check_lrp_step: st1(380), st2(390), recv_st1(370), recv_st2(380), lrp(0)
+<6>[  146.782324] [0:  kworker/u20:1:   10] sec_bat_check_lrp_temp: cable_type(41), lrp_step(0), lrp(0)
+<6>[  146.782346] [0:  kworker/u20:1:   10] sec_bat_check_temp_ctrl_by_cable: ct : FPDO_DC
+<12>[  146.782505] [5:       recovery:  450] [  142.869415][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.790661] [5:       recovery:  450] [  142.877581][mI-A][6oo1] stashing 8 overlapping blocks to efe4b89e9aefbda5a57de72faa01b20bdab71967
+<12>[  146.793599] [5:       recovery:  450] [  142.880543][mI-A][6oo1] patching 8 blocks to 8
+<6>[  146.793714] [2:  kworker/u20:1:   10] max77775_charger max77775_test_read[B1~C8] : [0xb1]0x3a, [0xb2]0xdf, [0xb3]0xe0, [0xb4]0x31, [0xb5]0x00, [0xb6]0xff, [0xb7]0x15, [0xb8]0x78, [0xb9]0x41, [0xba]0x83, [0xbb]0x28, [0xbc]0x30, [0xbd]0xec, [0xbe]0x34, [0xbf]0x1a, [0xc0]0xaf, [0xc1]0x3f, [0xc2]0x00, [0xc3]0x28, [0xc4]0x33, [0xc5]0xa3, [0xc6]0xc2, [0xc7]0x8c, [0xc8]0x00, 
+<6>[  146.794469] [0:  kworker/u20:1:   10] max77775_chg_monitor_work: [CHG] MODE(0x5), B2SOVRC(0x0), otg_on(0)
+<6>[  146.794520] [0:  kworker/u20:1:   10] max77775_check_mode_status: cv_mode_check(0)
+<12>[  146.801999] [5:       recovery:  450] [  142.888905][mI-A][6oo1] stashing 2 overlapping blocks to 2e84fcb3a73d6abfe6485e8aabd25b19c5a83681
+<12>[  146.806707] [5:       recovery:  450] [  142.893620][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.813311] [5:       recovery:  450] [  142.900221][mI-A][6oo1] stashing 2 overlapping blocks to 4e59a2236f26e011e1169cced07994517822ca49
+<6>[  146.816947] [0:  kworker/u20:1:   10] pca9481_test_read : [0x0f]0x04, [0x10]0x00, [0x11]0x00, [0x12]0x40, [0x13]0x00, [0x14]0x01, [0x15]0x00, [0x16]0x28, [0x17]0x0f, [0x18]0x0c, [0x19]0x00, [0x1a]0x75, [0x1b]0x00, [0x1c]0x21, [0x1d]0x35, [0x1e]0x49, [0x1f]0x91, [0x20]0x66, [0x21]0x83, [0x22]0x40, [0x23]0x6c, [0x24]0x95, [0x25]0x21, [0x26]0x10, [0x27]0x31, [0x28]0x1d, [0x29]0x03, [0x2a]0x07, [0x2b]0x7b, [0x2c]0x00, [0x2d]0x0d, [0x2e]0x05, [0x2f]0x00, [0x30]0x00, [0x31]0x06, [0x32]0x00, [0x33]0xa8, [0x34]0x07, [0x35]0x6e, [0x36]0x07, [0x37]0xcc, [0x38]0x03, [0x39]0x4a, [0x3a]0x00, [0x3b]0x11, [0x3c]0x01, [0x3d]0x00, [0x3e]0x00, 
+<12>[  146.817008] [5:       recovery:  450] [  142.903913][mI-A][6oo1] patching 2 blocks to 2
+<6>[  146.817016] [0:  kworker/u20:1:   10] pca9481_chg_get_property: CHARGER_STATUS(NO_CHARGING)
+<6>[  146.817043] [0:  kworker/u20:1:   10] [PASS-THROUGH]:sb_pt_monitor: end - step = None
+<6>[  146.817290] [0:  kworker/u20:1:   10] s2mps28-gpio s2mps28-2-gpio: [SUB2_PMIC] get_s2mps28_gpio_info: pin5: (0x4:0x8), (0xa:0x1)
+<6>[  146.817329] [0:  kworker/u20:1:   10] s2mps28-gpio s2mps28-2-gpio: [SUB2_PMIC] s2mps28_gpio_get: pin5: DAT(low)
+<6>[  146.817396] [0:  kworker/u20:1:   10] sec_bat_monitor_work: Status(Charging), mode(Normal), Health(Good), Cable(FPDO_DC, FPDO_DC, 0, 0), rp(3), HV(PDIC_FIXED), flash(0), mst(0), phm(0), lcd(1), slate(0), store(0), siop_level(0), sleep_mode(0), Cycle(-1, -1)
+<6>[  146.817449] [0:  kworker/u20:1:   10] sec-battery samsung_mobile_device:battery: sec_bat_set_polling: Polling time 10/30 sec.
+<7>[  146.817912] [0:    kworker/0:2:  251] max77775_fg_read_current: current=61mA
+<7>[  146.818554] [0:    kworker/0:2:  251] max77775_fg_read_avg_current: avg_current=70mA
+<7>[  146.819138] [0:    kworker/0:2:  251] max77775_fg_read_current: current=61mA
+<7>[  146.820040] [0:    kworker/0:2:  251] max77775_fg_read_avg_current: avg_current=70mA
+<7>[  146.821721] [2:        charger:  438] max77775_fg_read_current: current=61mA
+<7>[  146.823323] [0:        charger:  438] max77775_fg_read_avg_current: avg_current=70mA
+<12>[  146.823905] [5:       recovery:  450] [  142.910840][mI-A][6oo1] stashing 2 overlapping blocks to fab83ab33ab89a5242b3ae9d14621fe73f336f87
+<7>[  146.826391] [0:        charger:  438] max77775_fg_read_current: current=61mA
+<12>[  146.826636] [5:       recovery:  450] [  142.913576][mI-A][6oo1] patching 2 blocks to 2
+<6>[  146.827000] [0:        charger:  438] sec_bat_show_attrs : HV_CHARGER_STATUS(1), max_charger_power(19125), pd_max charge power(19125)
+<14>[  146.827743] [0:        charger:  438] healthd: efs_buf: 
+<4>[  146.827740] [2:        kauditd:   76] kauditd_printk_skb: 20 callbacks suppressed
+<5>[  146.827758] [2:        kauditd:   76] audit: type=1400 audit(1778158408.940:519): avc:  denied  { search } for  pid=438 comm="charger" name="FactoryApp" dev="sda2" ino=34 scontext=u:r:charger:s0 tcontext=u:object_r:app_efs_file:s0 tclass=dir permissive=0
+<14>[  146.827801] [0:        charger:  438] healthd: update cisd_data 0 8 134 4227 3862 43 0 174 1082 0 191 0 0 59 0 203 503 185 585 187 503 185 479 192 501 210 585 213 501 210 479 214 0 47 2 0 0 0 0 100 0 3922 9 1 4120 4120 0 0 12 0 0 0 0 0 0 0 397 259 0 0 481 260 367 266 397 289 0 0 481 318 367 292 0 0 0 0 0 0 0 0 0 0 22 40
+<5>[  146.827988] [2:        kauditd:   76] audit: type=1400 audit(1778158408.940:520): avc:  denied  { search } for  pid=438 comm="charger" name="FactoryApp" dev="sda2" ino=34 scontext=u:r:charger:s0 tcontext=u:object_r:app_efs_file:s0 tclass=dir permissive=0
+<11>[  146.828056] [0:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_data
+<14>[  146.828472] [0:        charger:  438] healthd: update cisd_wc_data 1 0x00:1
+<5>[  146.828471] [2:        kauditd:   76] audit: type=1400 audit(1778158408.940:521): avc:  denied  { search } for  pid=438 comm="charger" name="FactoryApp" dev="sda2" ino=34 scontext=u:r:charger:s0 tcontext=u:object_r:app_efs_file:s0 tclass=dir permissive=0
+<11>[  146.828660] [0:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_wc_data
+<5>[  146.828660] [2:        kauditd:   76] audit: type=1400 audit(1778158408.940:522): avc:  denied  { search } for  pid=438 comm="charger" name="FactoryApp" dev="sda2" ino=34 scontext=u:r:charger:s0 tcontext=u:object_r:app_efs_file:s0 tclass=dir permissive=0
+<14>[  146.829050] [0:        charger:  438] healthd: update cisd_power_data 1 25:11
+<5>[  146.829053] [2:        kauditd:   76] audit: type=1400 audit(1778158408.940:523): avc:  denied  { search } for  pid=438 comm="charger" name="FactoryApp" dev="sda2" ino=34 scontext=u:r:charger:s0 tcontext=u:object_r:app_efs_file:s0 tclass=dir permissive=0
+<11>[  146.829235] [0:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_power_data
+<5>[  146.829235] [2:        kauditd:   76] audit: type=1400 audit(1778158408.940:524): avc:  denied  { search } for  pid=438 comm="charger" name="FactoryApp" dev="sda2" ino=34 scontext=u:r:charger:s0 tcontext=u:object_r:app_efs_file:s0 tclass=dir permissive=0
+<5>[  146.829592] [2:        kauditd:   76] audit: type=1400 audit(1778158408.940:525): avc:  denied  { search } for  pid=438 comm="charger" name="FactoryApp" dev="sda2" ino=34 scontext=u:r:charger:s0 tcontext=u:object_r:app_efs_file:s0 tclass=dir permissive=0
+<14>[  146.829597] [0:        charger:  438] healthd: update cisd_pd_data 2 0x0000:52 0x3004:157
+<11>[  146.829756] [0:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_pd_data
+<5>[  146.829758] [2:        kauditd:   76] audit: type=1400 audit(1778158408.940:526): avc:  denied  { search } for  pid=438 comm="charger" name="FactoryApp" dev="sda2" ino=34 scontext=u:r:charger:s0 tcontext=u:object_r:app_efs_file:s0 tclass=dir permissive=0
+<5>[  146.830123] [2:        kauditd:   76] audit: type=1400 audit(1778158408.940:527): avc:  denied  { search } for  pid=438 comm="charger" name="FactoryApp" dev="sda2" ino=34 scontext=u:r:charger:s0 tcontext=u:object_r:app_efs_file:s0 tclass=dir permissive=0
+<14>[  146.830129] [0:        charger:  438] healthd: update cisd_cable_data 0 0 0 0 0 0 11 0 2
+<11>[  146.830427] [0:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_cable_data
+<5>[  146.830427] [3:        kauditd:   76] audit: type=1400 audit(1778158408.940:528): avc:  denied  { search } for  pid=438 comm="charger" name="FactoryApp" dev="sda2" ino=34 scontext=u:r:charger:s0 tcontext=u:object_r:app_efs_file:s0 tclass=dir permissive=0
+<14>[  146.830972] [0:        charger:  438] healthd: update cisd_tx_data 0 0 0 0 0
+<11>[  146.831092] [0:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_tx_data
+<14>[  146.831568] [0:        charger:  438] healthd: update cisd_event_data 0 0 0 0 0 0 0
+<11>[  146.831762] [0:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_event_data
+<12>[  146.832719] [0:        charger:  438] healthd: battery l=34 v=3797 t=32.2 h=2 st=2 c=61 fc=3900000 o=41 ca=70 ct=1 hv=1 misc=0x0 sce=0x40800000 tx=0x0 chg=a
+<12>[  146.832839] [0:        charger:  438] healthd: battery l=34 v=3797 t=32.2 h=2 st=2 c=61 fc=3900000 o=0 ca=70 ct=0 hv=0 misc=0x0 sce=0x0 tx=0x0 chg=a
+<7>[  146.834185] [2:        charger:  438] max77775_fg_read_current: current=61mA
+<7>[  146.836466] [2:        charger:  438] max77775_fg_read_avg_current: avg_current=70mA
+<12>[  146.836616] [5:       recovery:  450] [  142.923534][mI-A][6oo1] stashing 2 overlapping blocks to dfc2336cceba4a4fa5bcf2920ada722bd5e4bc9c
+<7>[  146.839929] [3:        charger:  438] max77775_fg_read_current: current=61mA
+<6>[  146.840483] [3:        charger:  438] sec_bat_show_attrs : HV_CHARGER_STATUS(1), max_charger_power(19125), pd_max charge power(19125)
+<14>[  146.841184] [3:        charger:  438] healthd: efs_buf: 
+<14>[  146.841232] [3:        charger:  438] healthd: update cisd_data 0 8 134 4227 3862 43 0 174 1082 0 191 0 0 59 0 203 503 185 585 187 503 185 479 192 501 210 585 213 501 210 479 214 0 47 2 0 0 0 0 100 0 3922 9 1 4120 4120 0 0 12 0 0 0 0 0 0 0 397 259 0 0 481 260 367 266 397 289 0 0 481 318 367 292 0 0 0 0 0 0 0 0 0 0 22 40
+<11>[  146.841348] [3:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_data
+<12>[  146.841505] [5:       recovery:  450] [  142.928432][mI-A][6oo1] patching 2 blocks to 2
+<14>[  146.841698] [3:        charger:  438] healthd: update cisd_wc_data 1 0x00:1
+<11>[  146.841809] [3:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_wc_data
+<14>[  146.842149] [3:        charger:  438] healthd: update cisd_power_data 1 25:11
+<11>[  146.842379] [3:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_power_data
+<14>[  146.842662] [3:        charger:  438] healthd: update cisd_pd_data 2 0x0000:52 0x3004:157
+<11>[  146.842834] [3:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_pd_data
+<14>[  146.843172] [3:        charger:  438] healthd: update cisd_cable_data 0 0 0 0 0 0 11 0 2
+<11>[  146.843332] [3:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_cable_data
+<14>[  146.843681] [3:        charger:  438] healthd: update cisd_tx_data 0 0 0 0 0
+<11>[  146.843846] [3:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_tx_data
+<14>[  146.844183] [3:        charger:  438] healthd: update cisd_event_data 0 0 0 0 0 0 0
+<11>[  146.844344] [3:        charger:  438] healthd: Could not open /efs/FactoryApp/cisd_event_data
+<12>[  146.845142] [3:        charger:  438] healthd: battery l=34 v=3797 t=32.2 h=2 st=2 c=61 fc=3900000 o=41 ca=70 ct=1 hv=1 misc=0x0 sce=0x40800000 tx=0x0 chg=a
+<12>[  146.849668] [5:       recovery:  450] [  142.936580][mI-A][6oo1] stashing 3 overlapping blocks to be7aebfdf2ef60fd3ae8c3fc0dc0622974cad575
+<12>[  146.853924] [5:       recovery:  450] [  142.940833][mI-A][6oo1] patching 3 blocks to 3
+<12>[  146.863030] [5:       recovery:  450] [  142.949951][mI-A][6oo1] stashing 2 overlapping blocks to 5631e4639d837545d1ef10421ef7638ae44aa7ba
+<12>[  146.868149] [5:       recovery:  450] [  142.955078][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.876423] [5:       recovery:  450] [  142.963328][mI-A][6oo1] stashing 2 overlapping blocks to a8ac3ac069c74b9514dbd960fadc38b9b5251faf
+<12>[  146.880895] [5:       recovery:  450] [  142.967798][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.888713] [5:       recovery:  450] [  142.975634][mI-A][6oo1] stashing 2 overlapping blocks to f4826003b9913265727c9da12a26b22df0b417d4
+<12>[  146.893353] [5:       recovery:  450] [  142.980283][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.901207] [5:       recovery:  450] [  142.988129][mI-A][6oo1] stashing 2 overlapping blocks to 1a717d8e044d6c9b8e2cd212d2ac361c74d2ed31
+<12>[  146.907106] [5:       recovery:  450] [  142.994019][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.916584] [5:       recovery:  450] [  143.003487][mI-A][6oo1] stashing 7 overlapping blocks to 619f694dc9ce3af24ee150f9a84a84e659238690
+<12>[  146.921794] [5:       recovery:  450] [  143.008700][mI-A][6oo1] patching 7 blocks to 7
+<12>[  146.930593] [5:       recovery:  450] [  143.017516][mI-A][6oo1] stashing 2 overlapping blocks to 378af4a26f50417ad07fbdb7b7b4d37de53d3de1
+<12>[  146.935429] [5:       recovery:  450] [  143.022334][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.944974] [5:       recovery:  450] [  143.031898][mI-A][6oo1] stashing 2 overlapping blocks to de4f3487deb7db045d52c7aba99d3b51ed4a2597
+<12>[  146.950806] [5:       recovery:  450] [  143.037703][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.961973] [5:       recovery:  450] [  143.048872][mI-A][6oo1] stashing 2 overlapping blocks to 0a6c4dde25b2f961ce02ec489533e6215bf2ba75
+<12>[  146.968177] [5:       recovery:  450] [  143.055085][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.979936] [5:       recovery:  450] [  143.066831][mI-A][6oo1] stashing 2 overlapping blocks to 419a211afa7dc3c3e772841a28a14866f53de96c
+<12>[  146.985359] [1:       recovery:  450] [  143.072250][mI-A][6oo1] patching 2 blocks to 2
+<12>[  146.996614] [2:       recovery:  450] [  143.083413][mI-A][6oo1] stashing 2 overlapping blocks to a639bc9759e086055060596379f5900d84f128d8
+<12>[  146.999574] [3:       recovery:  450] [  143.086446][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.010179] [1:       recovery:  450] [  143.097012][mI-A][6oo1] stashing 2 overlapping blocks to d2add1f3e86e3133f317450dd510bdab83c3ba39
+<12>[  147.014443] [1:       recovery:  450] [  143.101324][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.026753] [0:       recovery:  450] [  143.113654][mI-A][6oo1] stashing 2 overlapping blocks to 8f95af3db7226d6e821274a61cb8c0e317b6777f
+<12>[  147.029141] [0:       recovery:  450] [  143.116061][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.054065] [2:       recovery:  450] [  143.140933][mI-A][6oo1] stashing 102 overlapping blocks to 4ec16d00a2661bafe71610b78b38c344e2c81ace
+<12>[  147.060879] [0:       recovery:  450] [  143.147765][mI-A][6oo1] patching 102 blocks to 102
+<12>[  147.075245] [0:       recovery:  450] [  143.162127][mI-A][6oo1] stashing 2 overlapping blocks to a454b1904f6ad04cc2bd9bbdaf4f9857be4462c5
+<12>[  147.077804] [0:       recovery:  450] [  143.164718][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.087901] [4:       recovery:  450] [  143.174785][mI-A][6oo1] stashing 2 overlapping blocks to 759c805f2d0492ec5e3d4da41a65634b2d93f8f7
+<12>[  147.091427] [3:       recovery:  450] [  143.178298][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.101916] [3:       recovery:  450] [  143.188822][mI-A][6oo1] stashing 2 overlapping blocks to d0bd90043813ef731da82dee40d8792cf1ef147f
+<12>[  147.104610] [2:       recovery:  450] [  143.191524][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.114991] [4:       recovery:  450] [  143.201879][mI-A][6oo1] stashing 2 overlapping blocks to 0ef329d150760866c04e5b77dce7725e3ee1e99e
+<12>[  147.117614] [2:       recovery:  450] [  143.204527][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.126184] [5:       recovery:  450] [  143.213072][mI-A][6oo1] stashing 2 overlapping blocks to 21153ebe9c2dca5d17954ef9832240a66931498d
+<12>[  147.128639] [2:       recovery:  450] [  143.215552][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.137989] [0:       recovery:  450] [  143.224882][mI-A][6oo1] stashing 2 overlapping blocks to f49bcc9adce54cfe1b3f04b07af80909f6c69234
+<12>[  147.140531] [2:       recovery:  450] [  143.227416][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.149659] [2:       recovery:  450] [  143.236578][mI-A][6oo1] stashing 3 overlapping blocks to 34fecf02d3b334a4665da45b2b76ee77cdc7a5d9
+<12>[  147.151799] [2:       recovery:  450] [  143.238721][mI-A][6oo1] patching 3 blocks to 3
+<12>[  147.162303] [2:       recovery:  450] [  143.249148][mI-A][6oo1] stashing 2 overlapping blocks to 228812fc290c723c6a83a32fcecc2d65810a40b4
+<12>[  147.166426] [2:       recovery:  450] [  143.253331][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.177851] [2:       recovery:  450] [  143.264732][mI-A][6oo1] stashing 5 overlapping blocks to 1961c37ddc64ae0b795e69ad9719a7086e58e1ff
+<12>[  147.180765] [2:       recovery:  450] [  143.267685][mI-A][6oo1] patching 5 blocks to 5
+<12>[  147.191145] [2:       recovery:  450] [  143.278016][mI-A][6oo1] stashing 2 overlapping blocks to e8c8ce90c944e1e7f9c7e569e64c9223507e0202
+<12>[  147.193920] [2:       recovery:  450] [  143.280838][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.202270] [2:       recovery:  450] [  143.289142][mI-A][6oo1] stashing 2 overlapping blocks to babfdf30b604297dfa72f48814b2ee2fc30456f3
+<12>[  147.205649] [2:       recovery:  450] [  143.292538][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.214807] [2:       recovery:  450] [  143.301712][mI-A][6oo1] stashing 9 overlapping blocks to 5d6294b69afbd324cb62a334596fa00f379ccfd8
+<12>[  147.217093] [2:       recovery:  450] [  143.304013][mI-A][6oo1] patching 9 blocks to 9
+<12>[  147.228605] [2:       recovery:  450] [  143.315516][mI-A][6oo1] stashing 4 overlapping blocks to 5bb3ce0ad53dd70d74bc67782013b1dbe9662964
+<12>[  147.230850] [0:       recovery:  450] [  143.317749][mI-A][6oo1] patching 4 blocks to 4
+<12>[  147.239334] [0:       recovery:  450] [  143.326203][mI-A][6oo1] stashing 2 overlapping blocks to f900aef29e20939a671535a2b01bb9fba9cc09a1
+<12>[  147.243204] [0:       recovery:  450] [  143.330081][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.253966] [5:       recovery:  450] [  143.340853][mI-A][6oo1] stashing 2 overlapping blocks to 9a8deb85673f94cbd84840a384e3b584517eaa3e
+<12>[  147.257368] [1:       recovery:  450] [  143.344265][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.266576] [0:       recovery:  450] [  143.353431][mI-A][6oo1] stashing 2 overlapping blocks to eb53d9b867e5fb6c118b17037c3a6a7552e75e92
+<12>[  147.269050] [0:       recovery:  450] [  143.355960][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.278928] [2:       recovery:  450] [  143.365805][mI-A][6oo1] stashing 2 overlapping blocks to 6b09c4a7ed5dd9bca97c7e11ebce31cd128addba
+<12>[  147.281270] [2:       recovery:  450] [  143.368189][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.290436] [1:       recovery:  450] [  143.377259][mI-A][6oo1] stashing 4 overlapping blocks to 0d05007636da2cc4ffb43b8bbb5d7e9869dda782
+<12>[  147.295190] [0:       recovery:  450] [  143.382063][mI-A][6oo1] patching 4 blocks to 4
+<12>[  147.305673] [2:       recovery:  450] [  143.392579][mI-A][6oo1] stashing 2 overlapping blocks to 5508e63d87b80888d538ebe88506e632f5dd4215
+<12>[  147.308089] [2:       recovery:  450] [  143.394993][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.316618] [2:       recovery:  450] [  143.403517][mI-A][6oo1] stashing 4 overlapping blocks to a852c31ded01be6ca74b179f3870efd957f409c3
+<12>[  147.319461] [2:       recovery:  450] [  143.406368][mI-A][6oo1] patching 4 blocks to 4
+<12>[  147.330864] [2:       recovery:  450] [  143.417762][mI-A][6oo1] stashing 2 overlapping blocks to 8ab31e4a8edd257fd736a7c0e93e65799aaea59a
+<12>[  147.333946] [2:       recovery:  450] [  143.420853][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.343799] [2:       recovery:  450] [  143.430677][mI-A][6oo1] stashing 2 overlapping blocks to 9a7d284d707738d045633be5fd7ce63fc82dc47b
+<12>[  147.346637] [3:       recovery:  450] [  143.433525][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.371021] [2:       recovery:  450] [  143.457859][mI-A][6oo1] stashing 174 overlapping blocks to 10aef1266e20a402e97b20832ac2a44f7fd80851
+<12>[  147.379284] [2:       recovery:  450] [  143.466202][mI-A][6oo1] patching 174 blocks to 174
+<12>[  147.407594] [1:       recovery:  450] [  143.494486][mI-A][6oo1] stashing 4 overlapping blocks to bc5aca813fa53f18991b2fe48a1f77454f43a0ba
+<12>[  147.411305] [5:       recovery:  450] [  143.498190][mI-A][6oo1] patching 4 blocks to 4
+<12>[  147.430999] [5:       recovery:  450] [  143.517873][mI-A][6oo1] stashing 159 overlapping blocks to dfcb8ffce1507059f298c3607412242208861eaa
+<12>[  147.440658] [5:       recovery:  450] [  143.527571][mI-A][6oo1] patching 159 blocks to 159
+<12>[  147.458025] [5:       recovery:  450] [  143.544918][mI-A][6oo1] stashing 4 overlapping blocks to e8f89d14259ef243c2d45ade0398d5089ff0de12
+<12>[  147.471559] [5:       recovery:  450] [  143.558433][mI-A][6oo1] patching 4 blocks to 4
+<12>[  147.485123] [5:       recovery:  450] [  143.572017][mI-A][6oo1] stashing 2 overlapping blocks to b8406bbf586b37c74ce204626e79c7b3a8e136be
+<12>[  147.489988] [5:       recovery:  450] [  143.576914][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.501636] [5:       recovery:  450] [  143.588527][mI-A][6oo1] stashing 2 overlapping blocks to 3d09d732ad93fb2900ba2a4dbe63d2492b363279
+<12>[  147.507959] [5:       recovery:  450] [  143.594816][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.518479] [0:       recovery:  450] [  143.605302][mI-A][6oo1] stashing 2 overlapping blocks to 687abec55da7b730aaa1e7dbb14b9db2559481ed
+<12>[  147.523029] [0:       recovery:  450] [  143.609904][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.535256] [0:       recovery:  450] [  143.622148][mI-A][6oo1] stashing 2 overlapping blocks to 2e17cb8a9d3cf76db8cbe69f9eee82f125497a1b
+<12>[  147.537814] [0:       recovery:  450] [  143.624724][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.547118] [0:       recovery:  450] [  143.633994][mI-A][6oo1] stashing 2 overlapping blocks to 7a19468c6d6f2911537a30abc6cf603eaa0776c0
+<12>[  147.550739] [0:       recovery:  450] [  143.637579][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.563217] [0:       recovery:  450] [  143.650113][mI-A][6oo1] stashing 2 overlapping blocks to 896e899001b70a839aff9b3709ae3cd6d248002a
+<12>[  147.565880] [0:       recovery:  450] [  143.652787][mI-A][6oo1] patching 2 blocks to 2
+<12>[  147.574991] [0:       recovery:  450] [  143.661885][mI-A][6oo1]  writing 1 blocks of new data
+<12>[  147.631123] [0:       recovery:  450] [  143.717963][mI-A][6oo1] stashing 512 overlapping blocks to 9713517f6bce894deff70cc3ac12e9560305a447
+<12>[  147.649839] [4:       recovery:  450] [  143.736709][mI-A][6oo1] patching 512 blocks to 512
+<12>[  147.791615] [9:       recovery:  450] [  143.878549][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  147.803900] [9:       recovery:  450] [  143.890851][mI-A][6oo1]  writing 417 blocks of new data
+<12>[  147.813554] [5:       recovery:  450] [  143.900484][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  147.827951] [5:       recovery:  450] [  143.914862][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  147.851280] [5:       recovery:  450] [  143.938103][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  147.876958] [5:       recovery:  450] [  143.963796][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  147.903086] [5:       recovery:  450] [  143.989951][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  147.921747] [1:       recovery:  450] [  144.008625][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  147.934335] [3:       recovery:  450] [  144.021183][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  147.951336] [2:       recovery:  450] [  144.038230][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  147.965084] [2:       recovery:  450] [  144.051975][mI-A][6oo1] wrote 6188 blocks; expected 6188
+<12>[  147.965263] [2:       recovery:  450] [  144.052157][mI-A][6oo1] stashed 1162 blocks
+<12>[  147.965395] [2:       recovery:  450] [  144.052319][mI-A][6oo1] max alloc needed was 2097152
+<12>[  147.965562] [2:       recovery:  450] [  144.052485][mI-A][6oo1] deleting stash d9ad44a4dbdae58644b399a49f0380b5e54d4fc6
+<12>[  147.967881] [2:       recovery:  450] [  144.054787][mI-A][6oo1] Wrote updated marker to /cache/recovery/d9ad44a4dbdae58644b399a49f0380b5e54d4fc6.UPDATED
+<12>[  147.988610] [3:       recovery:  450] [  144.075500][mI-A][6oo1] Patching odm image after verification.
+<12>[  147.988797] [3:       recovery:  450] [  144.075727][mI-A][6oo1] performing update
+<12>[  147.991128] [3:       recovery:  450] [  144.078037][mI-A][6oo1] blockimg version is 4
+<12>[  147.991250] [3:       recovery:  450] [  144.078185][mI-A][6oo1] maximum stash entries 0
+<12>[  147.991374] [3:       recovery:  450] [  144.078309][mI-A][6oo1] creating stash /cache/recovery/eaf85df4c5bdde4709732f16fc3899f3e6a67e75
+<12>[  147.992240] [3:       recovery:  450] [  144.079168][mI-A][6oo1] /cache/recovery/last_command doesn't exist.
+<12>[  147.992366] [3:       recovery:  450] [  144.079301][mI-A][6oo1]  writing 1 blocks of new data
+<12>[  147.999672] [3:       recovery:  450] [  144.086566][mI-A][6oo1] stashing 25 overlapping blocks to 8c3781d08bc6ec7e9f26ad7c50303d1578dcbe3b
+<12>[  148.003699] [3:       recovery:  450] [  144.090599][mI-A][6oo1] patching 25 blocks to 25
+<12>[  148.017405] [3:       recovery:  450] [  144.104323][mI-A][6oo1] wrote 26 blocks; expected 26
+<12>[  148.017502] [3:       recovery:  450] [  144.104439][mI-A][6oo1] stashed 25 blocks
+<12>[  148.017589] [3:       recovery:  450] [  144.104527][mI-A][6oo1] max alloc needed was 102400
+<12>[  148.017699] [3:       recovery:  450] [  144.104636][mI-A][6oo1] deleting stash eaf85df4c5bdde4709732f16fc3899f3e6a67e75
+<12>[  148.019142] [1:       recovery:  450] [  144.106026][mI-A][6oo1] Wrote updated marker to /cache/recovery/eaf85df4c5bdde4709732f16fc3899f3e6a67e75.UPDATED
+<12>[  148.019679] [3:       recovery:  450] [  144.106570][mI-A][6oo1] Patching vendor_dlkm image unconditionally...
+<12>[  148.019872] [3:       recovery:  450] [  144.106794][mI-A][6oo1] performing update
+<12>[  148.044623] [0:       recovery:  450] [  144.131539][mI-A][6oo1] [ScreenRecoveryUI::ShowProgress] called, portion:0.055, seconds:0.000, progressScopeStart:0.685, progressScopeSize:0.055, progress:0.000, progressScopeTime:1778158410.159018, progressScopeDuration:0.000
+<12>[  148.048013] [5:       recovery:  450] [  144.134904][mI-A][6oo1] [libfs_mgr] Created logical partition vendor_dlkm on device /dev/block/dm-4
+<12>[  148.048719] [5:       recovery:  450] [  144.135638][mI-A][6oo1] blockimg version is 4
+<12>[  148.048812] [5:       recovery:  450] [  144.135754][mI-A][6oo1] maximum stash entries 0
+<12>[  148.048929] [5:       recovery:  450] [  144.135869][mI-A][6oo1] creating stash /cache/recovery/9914ea0a70e4e73b0bcd4a5f911b4ab09dfc21ef
+<12>[  148.049566] [5:       recovery:  450] [  144.136480][mI-A][6oo1] /cache/recovery/last_command doesn't exist.
+<12>[  148.049699] [5:       recovery:  450] [  144.136636][mI-A][6oo1]  writing 1024 blocks of new data
+<12>[  148.111896] [0:       recovery:  450] [  144.198729][mI-A][6oo1] [ScreenRecoveryUI::ShowProgress] called, portion:0.055, seconds:0.000, progressScopeStart:0.740, progressScopeSize:0.055, progress:0.000, progressScopeTime:1778158410.226153, progressScopeDuration:0.000
+<12>[  148.116871] [2:       recovery:  450] [  144.203724][mI-A][6oo1]  writing 1024 blocks of new data
+<12>[  148.169081] [2:       recovery:  450] [  144.255916][mI-A][6oo1]  writing 598 blocks of new data
+<12>[  148.203290] [1:       recovery:  450] [  144.290072][mI-A][6oo1] wrote 2646 blocks; expected 2646
+<12>[  148.203422] [1:       recovery:  450] [  144.290326][mI-A][6oo1] stashed 0 blocks
+<12>[  148.203493] [1:       recovery:  450] [  144.290409][mI-A][6oo1] max alloc needed was 0
+<12>[  148.203575] [1:       recovery:  450] [  144.290491][mI-A][6oo1] deleting stash 9914ea0a70e4e73b0bcd4a5f911b4ab09dfc21ef
+<12>[  148.206756] [3:       recovery:  450] [  144.293601][mI-A][6oo1] Wrote updated marker to /cache/recovery/9914ea0a70e4e73b0bcd4a5f911b4ab09dfc21ef.UPDATED
+<12>[  148.217920] [1:       recovery:  450] [  144.304736][mI-A][6oo1] Patching system_dlkm image unconditionally...
+<12>[  148.218305] [1:       recovery:  450] [  144.305135][mI-A][6oo1] performing update
+<12>[  148.236463] [1:       recovery:  450] [  144.323331][mI-A][6oo1] [ScreenRecoveryUI::ShowProgress] called, portion:0.055, seconds:0.000, progressScopeStart:0.795, progressScopeSize:0.055, progress:0.000, progressScopeTime:1778158410.350765, progressScopeDuration:0.000
+<12>[  148.246002] [0:       recovery:  450] [  144.332851][mI-A][6oo1] [libfs_mgr] Created logical partition system_dlkm on device /dev/block/dm-5
+<12>[  148.247590] [1:       recovery:  450] [  144.334461][mI-A][6oo1] blockimg version is 4
+<12>[  148.247779] [1:       recovery:  450] [  144.334694][mI-A][6oo1] maximum stash entries 0
+<12>[  148.247984] [1:       recovery:  450] [  144.334900][mI-A][6oo1] creating stash /cache/recovery/0791bfe53882ab132edc9091c3e14f6910125ddc
+<12>[  148.249166] [1:       recovery:  450] [  144.336064][mI-A][6oo1] /cache/recovery/last_command doesn't exist.
+<12>[  148.249466] [1:       recovery:  450] [  144.336366][mI-A][6oo1]  writing 1024 blocks of new data
+<12>[  148.292851] [0:       recovery:  450] [  144.379757][mI-A][6oo1]  writing 1024 blocks of new data
+<12>[  148.318918] [1:       recovery:  450] [  144.405757][mI-A][6oo1]  writing 983 blocks of new data
+<12>[  148.373886] [1:       recovery:  450] [  144.460660][mI-A][6oo1] wrote 3031 blocks; expected 3031
+<12>[  148.374187] [1:       recovery:  450] [  144.461067][mI-A][6oo1] stashed 0 blocks
+<12>[  148.374541] [1:       recovery:  450] [  144.461419][mI-A][6oo1] max alloc needed was 0
+<12>[  148.375036] [3:       recovery:  450] [  144.461799][mI-A][6oo1] deleting stash 0791bfe53882ab132edc9091c3e14f6910125ddc
+<12>[  148.378712] [3:       recovery:  450] [  144.465561][mI-A][6oo1] Wrote updated marker to /cache/recovery/0791bfe53882ab132edc9091c3e14f6910125ddc.UPDATED
+<12>[  148.391763] [0:       recovery:  450] [  144.478556][mI-A][6oo1] Patching prism image after verification.
+<12>[  148.391874] [0:       recovery:  450] [  144.478789][mI-A][6oo1] performing update
+<12>[  148.392604] [1:       recovery:  450] [  144.479429][mI-A][6oo1] blockimg version is 4
+<12>[  148.392768] [1:       recovery:  450] [  144.479686][mI-A][6oo1] maximum stash entries 0
+<12>[  148.392969] [1:       recovery:  450] [  144.479887][mI-A][6oo1] creating stash /cache/recovery/33f6577ccfc863168e40ecb60a2e18ac64f87560
+<12>[  148.394472] [1:       recovery:  450] [  144.481315][mI-A][6oo1] /cache/recovery/last_command doesn't exist.
+<12>[  148.394744] [1:       recovery:  450] [  144.481650][mI-A][6oo1]  erasing 144119 blocks
+<4>[  148.394917] [1:  update-binary:  462] DIS 259:16 2494464 13479936
+<4>[  148.396690] [1:  update-binary:  462] DIS 259:16 562262016 106729472
+<4>[  148.396810] [1:  update-binary:  462] DIS 259:16 673193984 264232960
+<4>[  148.396914] [1:  update-binary:  462] DIS 259:16 941629440 205869056
+<12>[  148.403098] [1:       recovery:  450] [  144.490024][mI-A][6oo1] [ScreenRecoveryUI::ShowProgress] called, portion:0.100, seconds:0.000, progressScopeStart:0.850, progressScopeSize:0.100, progress:0.000, progressScopeTime:1778158410.517514, progressScopeDuration:0.000
+<12>[  148.414824] [3:       recovery:  450] [  144.501732][mI-A][6oo1]  writing 1 blocks of new data
+<12>[  148.418144] [3:       recovery:  450] [  144.505067][mI-A][6oo1] stashing 6 overlapping blocks to 57d40773c788ed57038cba5b489e20957b3023f8
+<12>[  148.421227] [0:       recovery:  450] [  144.508115][mI-A][6oo1] patching 6 blocks to 6
+<12>[  148.434994] [0:       recovery:  450] [  144.521845][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.440490] [0:       recovery:  450] [  144.527336][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.474670] [4:       recovery:  450] [  144.561548][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.477604] [1:       recovery:  450] [  144.564519][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.512099] [2:       recovery:  450] [  144.598926][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.518495] [2:       recovery:  450] [  144.605381][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.552102] [2:       recovery:  450] [  144.638990][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.556066] [2:       recovery:  450] [  144.642944][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.590821] [1:       recovery:  450] [  144.677646][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.595806] [1:       recovery:  450] [  144.682679][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.629533] [5:       recovery:  450] [  144.716393][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.634678] [5:       recovery:  450] [  144.721578][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.656172] [5:       recovery:  450] [  144.743030][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.666621] [5:       recovery:  450] [  144.753520][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.685597] [5:       recovery:  450] [  144.772488][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.692225] [5:       recovery:  450] [  144.779149][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.704960] [5:       recovery:  450] [  144.791864][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.711191] [5:       recovery:  450] [  144.798114][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.726351] [5:       recovery:  450] [  144.813154][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.734885] [5:       recovery:  450] [  144.821791][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.754029] [5:       recovery:  450] [  144.840933][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.760901] [5:       recovery:  450] [  144.847813][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.774900] [5:       recovery:  450] [  144.861829][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.780421] [5:       recovery:  450] [  144.867334][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.801649] [5:       recovery:  450] [  144.888515][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.810809] [5:       recovery:  450] [  144.897676][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.824829] [5:       recovery:  450] [  144.911740][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.829639] [5:       recovery:  450] [  144.916582][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.843203] [5:       recovery:  450] [  144.930098][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.853068] [5:       recovery:  450] [  144.939966][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.874948] [5:       recovery:  450] [  144.961877][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.880820] [5:       recovery:  450] [  144.967746][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.898871] [5:       recovery:  450] [  144.985742][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.907557] [5:       recovery:  450] [  144.994423][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.932773] [5:       recovery:  450] [  145.019677][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.938145] [5:       recovery:  450] [  145.025086][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.953228] [5:       recovery:  450] [  145.040112][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.960954] [5:       recovery:  450] [  145.047869][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.975118] [5:       recovery:  450] [  145.062005][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  148.983843] [5:       recovery:  450] [  145.070756][mI-A][6oo1] patching 19 blocks to 19
+<12>[  148.996444] [5:       recovery:  450] [  145.083332][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.002048] [5:       recovery:  450] [  145.088974][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.022804] [5:       recovery:  450] [  145.109683][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.032773] [5:       recovery:  450] [  145.119628][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.050941] [5:       recovery:  450] [  145.137808][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.059254] [5:       recovery:  450] [  145.146182][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.073849] [5:       recovery:  450] [  145.160767][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.078907] [5:       recovery:  450] [  145.165814][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.098976] [5:       recovery:  450] [  145.185862][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.104371] [5:       recovery:  450] [  145.191300][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.122077] [5:       recovery:  450] [  145.208954][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.130531] [5:       recovery:  450] [  145.217411][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.150567] [5:       recovery:  450] [  145.237454][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.156249] [5:       recovery:  450] [  145.243141][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.178981] [5:       recovery:  450] [  145.265867][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.187102] [5:       recovery:  450] [  145.273993][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.208919] [5:       recovery:  450] [  145.295776][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.215361] [5:       recovery:  450] [  145.302256][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.242958] [5:       recovery:  450] [  145.329832][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.252388] [5:       recovery:  450] [  145.339284][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.272208] [5:       recovery:  450] [  145.359084][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.281102] [5:       recovery:  450] [  145.368018][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.293063] [5:       recovery:  450] [  145.379978][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.298809] [5:       recovery:  450] [  145.385750][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.312711] [5:       recovery:  450] [  145.399625][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.318663] [5:       recovery:  450] [  145.405592][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.333212] [5:       recovery:  450] [  145.420142][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.339204] [5:       recovery:  450] [  145.426111][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.357926] [5:       recovery:  450] [  145.444836][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.364667] [5:       recovery:  450] [  145.451575][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.389101] [5:       recovery:  450] [  145.475965][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.397423] [5:       recovery:  450] [  145.484320][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.420563] [5:       recovery:  450] [  145.507455][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.428368] [5:       recovery:  450] [  145.515294][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.449246] [5:       recovery:  450] [  145.536112][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.455761] [5:       recovery:  450] [  145.542687][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.471558] [5:       recovery:  450] [  145.558434][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.476649] [5:       recovery:  450] [  145.563549][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.495930] [5:       recovery:  450] [  145.582840][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.499772] [5:       recovery:  450] [  145.586688][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.509769] [5:       recovery:  450] [  145.596686][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.513300] [5:       recovery:  450] [  145.600239][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.524466] [5:       recovery:  450] [  145.611394][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.529471] [5:       recovery:  450] [  145.616414][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.549141] [5:       recovery:  450] [  145.636058][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.553593] [5:       recovery:  450] [  145.640537][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.567152] [5:       recovery:  450] [  145.654044][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.573263] [5:       recovery:  450] [  145.660167][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.593599] [5:       recovery:  450] [  145.680515][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.600308] [5:       recovery:  450] [  145.687209][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.613453] [5:       recovery:  450] [  145.700353][mI-A][6oo1] stashing 19 overlapping blocks to cb752add34f979b3e6fcdabdd9b550741588dbd8
+<12>[  149.618280] [5:       recovery:  450] [  145.705149][mI-A][6oo1] patching 19 blocks to 19
+<12>[  149.636123] [5:       recovery:  450] [  145.723011][mI-A][6oo1] stashing 1 overlapping blocks to 07281353ebd87e61c539119a352cf064103dab78
+<12>[  149.641043] [5:       recovery:  450] [  145.727948][mI-A][6oo1] patching 1 blocks to 1
+<12>[  149.649895] [5:       recovery:  450] [  145.736813][mI-A][6oo1]  writing 1 blocks of new data
+<12>[  149.655818] [5:       recovery:  450] [  145.742757][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  149.672511] [5:       recovery:  450] [  145.759406][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  149.697218] [5:       recovery:  450] [  145.784067][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  149.756304] [2:       recovery:  450] [  145.843135][mI-A][6oo1] stashing 512 overlapping blocks to ae7fdf58c9f4f1329a302c4645c63f3ec55bb915
+<12>[  149.773548] [4:       recovery:  450] [  145.860418][mI-A][6oo1] patching 512 blocks to 512
+<12>[  149.840015] [4:       recovery:  450] [  145.926889][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  149.857521] [4:       recovery:  450] [  145.944393][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  149.881511] [2:       recovery:  450] [  145.968323][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  149.898845] [1:       recovery:  450] [  145.985700][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  149.918007] [3:       recovery:  450] [  146.004863][mI-A][6oo1]  writing 512 blocks of new data
+<12>[  149.937122] [0:       recovery:  450] [  146.023996][mI-A][6oo1]  writing 182 blocks of new data
+<12>[  149.947529] [1:       recovery:  450] [  146.034361][mI-A][6oo1]   zeroing 1024 blocks
+<12>[  149.986541] [3:       recovery:  450] [  146.073404][mI-A][6oo1]   zeroing 1024 blocks
+<12>[  150.018630] [3:       recovery:  450] [  146.105506][mI-A][6oo1]   zeroing 1024 blocks
+<12>[  150.042495] [2:       recovery:  450] [  146.129387][mI-A][6oo1]   zeroing 1024 blocks
+<12>[  150.073945] [3:       recovery:  450] [  146.160849][mI-A][6oo1]   zeroing 80 blocks
+<12>[  150.081959] [5:       recovery:  450] [  146.168821][mI-A][6oo1] wrote 9849 blocks; expected 9849
+<12>[  150.082099] [5:       recovery:  450] [  146.169035][mI-A][6oo1] stashed 1393 blocks
+<12>[  150.082180] [5:       recovery:  450] [  146.169124][mI-A][6oo1] max alloc needed was 2097152
+<12>[  150.082357] [5:       recovery:  450] [  146.169294][mI-A][6oo1] deleting stash 33f6577ccfc863168e40ecb60a2e18ac64f87560
+<12>[  150.085432] [5:       recovery:  450] [  146.172287][mI-A][6oo1] Wrote updated marker to /cache/recovery/33f6577ccfc863168e40ecb60a2e18ac64f87560.UPDATED
+<12>[  150.100195] [4:       recovery:  450] [  146.187044][mI-A][6oo1] Patching optics image after verification.
+<12>[  150.100243] [4:       recovery:  450] [  146.187193][mI-A][6oo1] performing update
+<12>[  150.100652] [5:       recovery:  450] [  146.187545][mI-A][6oo1] blockimg version is 4
+<12>[  150.100754] [5:       recovery:  450] [  146.187696][mI-A][6oo1] maximum stash entries 0
+<12>[  150.100851] [5:       recovery:  450] [  146.187794][mI-A][6oo1] creating stash /cache/recovery/cf8065742669ebe52cb7944c648cb26716293415
+<12>[  150.101649] [5:       recovery:  450] [  146.188562][mI-A][6oo1] /cache/recovery/last_command doesn't exist.
+<12>[  150.101770] [5:       recovery:  450] [  146.188712][mI-A][6oo1]  erasing 5882 blocks
+<4>[  150.101802] [5:  update-binary:  462] DIS 259:17 4689920 24092672
+<12>[  150.109535] [5:       recovery:  450] [  146.196422][mI-A][6oo1]  writing 1 blocks of new data
+<12>[  150.113233] [5:       recovery:  450] [  146.200145][mI-A][6oo1]  writing 294 blocks of new data
+<12>[  150.124365] [5:       recovery:  450] [  146.211272][mI-A][6oo1]   zeroing 1024 blocks
+<12>[  150.141119] [5:       recovery:  450] [  146.228021][mI-A][6oo1]   zeroing 114 blocks
+<12>[  150.147118] [5:       recovery:  450] [  146.234031][mI-A][6oo1] wrote 1433 blocks; expected 1433
+<12>[  150.147281] [5:       recovery:  450] [  146.234211][mI-A][6oo1] stashed 0 blocks
+<12>[  150.147356] [5:       recovery:  450] [  146.234302][mI-A][6oo1] max alloc needed was 4096
+<12>[  150.147439] [5:       recovery:  450] [  146.234386][mI-A][6oo1] deleting stash cf8065742669ebe52cb7944c648cb26716293415
+<12>[  150.150069] [5:       recovery:  450] [  146.236993][mI-A][6oo1] Wrote updated marker to /cache/recovery/cf8065742669ebe52cb7944c648cb26716293415.UPDATED
+<12>[  150.152371] [5:       recovery:  450] [  146.239291][mI-A][6oo1] Patching modem.bin img...
+<12>[  150.152505] [5:       recovery:  450] [  146.239442][mI-A][6oo1] [ScreenRecoveryUI::ShowProgress] called, portion:0.010, seconds:0.000, progressScopeStart:0.950, progressScopeSize:0.010, progress:0.000, progressScopeTime:1778158412.266943, progressScopeDuration:0.000
+<12>[  150.158388] [5:       recovery:  450] [  146.245303][mI-A][6oo1] Patching /dev/block/by-name/radio
+<12>[  151.631792] [9:       recovery:  450] [  147.718683][mI-A][6oo1]   now a8402104
+<12>[  151.756808] [9:       recovery:  450] [  147.843737][mI-A][6oo1] Full Patching dtbo.img img...
+<12>[  151.762360] [0:       recovery:  450] [  147.849275][mI-A][6oo1] [ScreenRecoveryUI::ShowProgress] called, portion:0.020, seconds:0.000, progressScopeStart:0.960, progressScopeSize:0.020, progress:0.000, progressScopeTime:1778158413.875811, progressScopeDuration:0.000
+<12>[  151.770206] [9:       recovery:  450] [  147.857141][mI-A][6oo1] Full Patching init_boot.img img...
+<6>[  151.791053] [0:  kworker/u20:1:   10] [SHUB]      debug_work_func( 131) :  (2026/05/07 12:53:33) FW(0):0, Sensor state: 0x0, 0x0, En: 0x0, 0x0, Reset cnt: -1[0 : C 0(0, 0), N 0, 0, 0], Cal result : [M:N, P:N]
+<12>[  151.798500] [9:       recovery:  450] [  147.885429][mI-A][6oo1] Full Patching vbmeta_system.img img...
+<12>[  151.802727] [9:       recovery:  450] [  147.889678][mI-A][6oo1] Full Patching vendor_boot.img img...
+<12>[  151.960697] [9:       recovery:  450] [  148.047627][mI-A][6oo1] Patching boot image...
+<12>[  151.963462] [9:       recovery:  450] [  148.050419][mI-A][6oo1] Patching /dev/block/by-name/boot
+<12>[  153.218200] [9:       recovery:  450] [  149.305087][mI-A][6oo1]   now 3afa9848
+<12>[  153.336773] [9:       recovery:  450] [  149.423703][mI-A][6oo1] [ScreenRecoveryUI::ShowProgress] called, portion:0.020, seconds:0.000, progressScopeStart:0.980, progressScopeSize:0.020, progress:0.000, progressScopeTime:1778158415.448424, progressScopeDuration:0.000
+<12>[  153.336794] [9:       recovery:  450] [  149.423751][mI-A][6oo1] Magic str:000, uint:0 (0x0)
+<12>[  153.336804] [9:       recovery:  450] [  149.423764][mI-A][6oo1] Header length:8
+<12>[  153.337354] [9:       recovery:  450] [  149.424310][mI-A][6oo1] Write dtp.bin to /dev/block/by-name/bota
+<12>[  153.367694] [9:       recovery:  450] [  149.454636][mI-A][6oo1] Write fld.bin to /dev/block/by-name/bota
+<12>[  153.372988] [9:       recovery:  450] [  149.459945][mI-A][6oo1] Write harx.bin to /dev/block/by-name/bota
+<12>[  153.391204] [4:       recovery:  450] [  149.478122][mI-A][6oo1] Write keystorage.bin to /dev/block/by-name/bota
+<12>[  153.395551] [5:       recovery:  450] [  149.482471][mI-A][6oo1] Write ldfw.img to /dev/block/by-name/bota
+<12>[  153.401758] [5:       recovery:  450] [  149.488683][mI-A][6oo1] Write sboot.bin to /dev/block/by-name/bota
+<12>[  153.446374] [5:       recovery:  450] [  149.533299][mI-A][6oo1] Write ssp.img to /dev/block/by-name/bota
+<12>[  153.451564] [4:       recovery:  450] [  149.538490][mI-A][6oo1] Write svm.bin to /dev/block/by-name/bota
+<12>[  153.455573] [4:       recovery:  450] [  149.542508][mI-A][6oo1] Write tzar.img to /dev/block/by-name/bota
+<12>[  153.485043] [4:       recovery:  450] [  149.571950][mI-A][6oo1] Write tzsw.img to /dev/block/by-name/bota
+<12>[  153.493607] [6:       recovery:  450] [  149.580531][mI-A][6oo1] Write uh.bin to /dev/block/by-name/bota
+<12>[  153.497053] [6:       recovery:  450] [  149.583990][mI-A][6oo1] Write up_param.bin to /dev/block/by-name/bota
+<12>[  153.523334] [6:       recovery:  450] [  149.610269][mI-A][6oo1] Write vbmeta.img to /dev/block/by-name/bota
+<12>[  153.526653] [5:       recovery:  450] [  149.613586][mI-A][6oo1] Magic str:3142939818, uint:3142939818 (0xbb5574aa)
+<12>[  153.526672] [5:       recovery:  450] [  149.613628][mI-A][6oo1] Header length:8
+<12>[  153.527152] [5:       recovery:  450] [  149.614097][mI-A][6oo1] [FEN] source binary QB info
+<12>[  153.527167] [5:       recovery:  450] [  149.614124][mI-A][6oo1] AP_S921BXXUDCZC2_S921BXXUDCZC2_MQB107217485_REV00_user_low_ship_MULTI_CERT_meta_OS16.tar.md5
+<12>[  153.527176] [5:       recovery:  450] [  149.614136][mI-A][6oo1] CSC_OWO_S921BOWODCZC2_QB107225873_REV00_user_low_ship_MULTI_CERT.tar.md5
+<12>[  153.527184] [5:       recovery:  450] [  149.614145][mI-A][6oo1] CP_S921BXXUDCZC2_CP33140139_MQB107217485_REV00_user_low_ship_MULTI_CERT.tar.md5
+<12>[  153.527237] [5:       recovery:  450] [  149.614192][mI-A][6oo1] [FEN] target binary QB info
+<12>[  153.527247] [5:       recovery:  450] [  149.614206][mI-A][6oo1] AP_S921BXXSECZD1_S921BXXSECZD1_MQB108483197_REV00_user_low_ship_MULTI_CERT_meta_OS16.tar.md5
+<12>[  153.527256] [5:       recovery:  450] [  149.614216][mI-A][6oo1] CSC_OWO_S921BOWOECZD1_QB108512422_REV00_user_low_ship_MULTI_CERT.tar.md5
+<12>[  153.527264] [5:       recovery:  450] [  149.614225][mI-A][6oo1] CP_S921BXXSECZD1_CP33733779_MQB108483197_REV00_user_low_ship_MULTI_CERT.tar.md5
+<12>[  153.527304] [5:       recovery:  450] [  149.614261][mI-A][6oo1] [FEN] delta QB info : QB33751105
+<12>[  153.527339] [5:       recovery:  450] [  149.614296][mI-A][6oo1] [FEN] script done.
+<12>[  153.627998] [3:       recovery:  450] [  149.714910][mI-A][6oo1]
+<14>[  153.647055] [3:       recovery:  439] recovery: @/cache/recovery/block.map
+<14>[  153.647114] [3:       recovery:  439] recovery: 1
+<14>[  153.647132] [3:       recovery:  439] recovery: time_total: 149
+<14>[  153.647149] [3:       recovery:  439] recovery: retry: 0
+<14>[  153.647166] [3:       recovery:  439] recovery: source_build: S921BXXUDCZC2
+<14>[  153.647183] [3:       recovery:  439] recovery: target_build: S921BXXSECZD1
+<14>[  153.647199] [3:       recovery:  439] recovery: bytes_written_dm-0: 7574478848
+<14>[  153.647215] [3:       recovery:  439] recovery: bytes_stashed_dm-0: 7246532608
+<14>[  153.647231] [3:       recovery:  439] recovery: bytes_written_dm-1: 117166080
+<14>[  153.647248] [3:       recovery:  439] recovery: bytes_stashed_dm-1: 61865984
+<14>[  153.647265] [3:       recovery:  439] recovery: bytes_written_dm-2: 25346048
+<14>[  153.647281] [3:       recovery:  439] recovery: bytes_stashed_dm-2: 4759552
+<14>[  153.647297] [3:       recovery:  439] recovery: bytes_written_dm-3: 106496
+<14>[  153.647313] [3:       recovery:  439] recovery: bytes_stashed_dm-3: 102400
+<14>[  153.647329] [3:       recovery:  439] recovery: bytes_written_dm-4: 10838016
+<14>[  153.647345] [3:       recovery:  439] recovery: bytes_stashed_dm-4: 0
+<14>[  153.647361] [3:       recovery:  439] recovery: bytes_written_dm-5: 12414976
+<14>[  153.647377] [3:       recovery:  439] recovery: bytes_stashed_dm-5: 0
+<14>[  153.647393] [3:       recovery:  439] recovery: bytes_written_prism: 40341504
+<14>[  153.647409] [3:       recovery:  439] recovery: bytes_stashed_prism: 5705728
+<14>[  153.647425] [3:       recovery:  439] recovery: bytes_written_optics: 5869568
+<14>[  153.647442] [3:       recovery:  439] recovery: bytes_stashed_optics: 0
+<14>[  153.647458] [3:       recovery:  439] recovery: uncrypt_time: 1
+<14>[  153.647474] [3:       recovery:  439] recovery: 
+<12>[  153.647673] [3:       recovery:  450] [  149.734551][mI-A][6oo1] I:@/cache/recovery/block.map
+<12>[  153.647713] [3:       recovery:  450] [  149.734651][mI-A][6oo1] 1
+<12>[  153.647750] [3:       recovery:  450] [  149.734689][mI-A][6oo1] time_total: 149
+<12>[  153.647785] [3:       recovery:  450] [  149.734725][mI-A][6oo1] retry: 0
+<12>[  153.647821] [3:       recovery:  450] [  149.734760][mI-A][6oo1] source_build: S921BXXUDCZC2
+<12>[  153.647856] [3:       recovery:  450] [  149.734796][mI-A][6oo1] target_build: S921BXXSECZD1
+<12>[  153.647890] [3:       recovery:  450] [  149.734831][mI-A][6oo1] bytes_written_dm-0: 7574478848
+<12>[  153.647927] [3:       recovery:  450] [  149.734867][mI-A][6oo1] bytes_stashed_dm-0: 7246532608
+<12>[  153.647962] [3:       recovery:  450] [  149.734902][mI-A][6oo1] bytes_written_dm-1: 117166080
+<12>[  153.647997] [3:       recovery:  450] [  149.734937][mI-A][6oo1] bytes_stashed_dm-1: 61865984
+<12>[  153.648032] [3:       recovery:  450] [  149.734972][mI-A][6oo1] bytes_written_dm-2: 25346048
+<12>[  153.648066] [3:       recovery:  450] [  149.735007][mI-A][6oo1] bytes_stashed_dm-2: 4759552
+<12>[  153.648102] [3:       recovery:  450] [  149.735042][mI-A][6oo1] bytes_written_dm-3: 106496
+<12>[  153.648137] [3:       recovery:  450] [  149.735077][mI-A][6oo1] bytes_stashed_dm-3: 102400
+<12>[  153.648172] [3:       recovery:  450] [  149.735112][mI-A][6oo1] bytes_written_dm-4: 10838016
+<12>[  153.648207] [3:       recovery:  450] [  149.735147][mI-A][6oo1] bytes_stashed_dm-4: 0
+<12>[  153.648242] [3:       recovery:  450] [  149.735182][mI-A][6oo1] bytes_written_dm-5: 12414976
+<12>[  153.648277] [3:       recovery:  450] [  149.735217][mI-A][6oo1] bytes_stashed_dm-5: 0
+<12>[  153.648312] [3:       recovery:  450] [  149.735252][mI-A][6oo1] bytes_written_prism: 40341504
+<12>[  153.648347] [3:       recovery:  450] [  149.735287][mI-A][6oo1] bytes_stashed_prism: 5705728
+<12>[  153.648382] [3:       recovery:  450] [  149.735322][mI-A][6oo1] bytes_written_optics: 5869568
+<12>[  153.648428] [3:       recovery:  450] [  149.735357][mI-A][6oo1] bytes_stashed_optics: 0
+<12>[  153.648464] [3:       recovery:  450] [  149.735404][mI-A][6oo1] uncrypt_time: 1
+<12>[  153.648500] [3:       recovery:  450] [  149.735439][mI-A][6oo1]
+<3>[  153.663987] [1:       drm_bts0:  259] exynos-devfreq 17000020.devfreq_int: failed get frequency from CAL
+<12>[  153.724177] [9:       recovery:  450] [  149.811078][mI-A][6oo1] FOTA_update_success_log_result()
+<12>[  153.727657] [9:       recovery:  450] [  149.814613][mI-A][6oo1] File is written: [INSTALL_SUCCESS]
+<6>[  153.730559] [9:       recovery:  439] EXT4-fs (sda34): unmounting filesystem.
+<12>[  153.735802] [9:       recovery:  450] [  149.822757][mI-A][6oo1] Successfully installed package.
+<12>[  153.752175] [9:       recovery:  450] [  149.839132][mI-A][6oo1]
+<12>[  153.752198] [9:       recovery:  450] [  149.839158][mI-A][6oo1] [start failed section]
+<12>[  153.752217] [9:       recovery:  450] [  149.839178][mI-A][6oo1]
+<12>[  153.752233] [9:       recovery:  450] [  149.839194][mI-A][6oo1] [out-recovery]
+<12>[  153.752286] [9:       recovery:  450] [  149.839246][mI-A][6oo1] post-fota
+<12>[  153.752533] [9:       recovery:  450] [  149.839494][mI-A][6oo1] create post-fota
+<12>[  153.752611] [9:       recovery:  450] [  149.839572][mI-A][6oo1] Success to create postfota 
+<12>[  153.752959] [9:       recovery:  450] [  149.839918][mI-A][6oo1] Rebooting...
+<6>[  153.787322] [0:      watchdogd:  435] s3c2410-wdt 10040000.watchdog_cl0: Watchdog cluster 0 keepalive!, old_wtcnt = a9d1, wtcnt = fec2
+<12>[  153.787724] [9:       recovery:  450] [  149.874598][mI-A][6oo1] SecReboot(userrequested,recovery)
+<12>[  153.787790] [9:       recovery:  450] [  149.874747][mI-A][6oo1] SecReboot : Setbackground to NONE
+<6>[  153.789349] [3:      watchdogd:  435] s2mps27-rtc s2mps27-rtc: s2m_rtc_read_time: 2026-05-07 12:53:35(0x10)PM
+<6>[  153.789470] [3:      watchdogd:  435] Watchdog: secdbg_wdd_ping_handler RTC 2026-05-07 12:53:35 UTC
+<12>[  153.795964] [6:       recovery:  450] [  149.882813][mI-A][6oo1] ## FinishRecovery(delcmd=0, clearBCB=1, check_unlink=1)
+<14>[  153.796068] [6:       recovery:  439] recovery: Saving locale "pt-BR"
+<12>[  153.796103] [6:       recovery:  450] [  149.883056][mI-A][6oo1] I:Saving locale "pt-BR"
+<14>[  153.801731] [6:       recovery:  439] recovery: [libfs_mgr] superblock s_max_mnt_count:23,/dev/block/by-name/cache
+<12>[  153.801818] [6:       recovery:  450] [  149.888747][mI-A][6oo1] I:[libfs_mgr] superblock s_max_mnt_count:23,/dev/block/by-name/cache
+<6>[  153.805099] [6:       recovery:  439] New pool created id:4
+<6>[  153.805689] [6:       recovery:  439] EXT4-fs (sda34): mounted filesystem with ordered data mode. Quota mode: none.
+<14>[  153.805798] [6:       recovery:  439] recovery: [libfs_mgr] __mount(source=/dev/block/by-name/cache,target=/cache,type=ext4)=0: Success
+<12>[  153.805866] [6:       recovery:  450] [  149.892801][mI-A][6oo1] I:[libfs_mgr] __mount(source=/dev/block/by-name/cache,target=/cache,type=ext4)=0: Success
+<14>[  153.805905] [6:       recovery:  439] recovery: [libfs_mgr] __mount return 0(source=cache,target=/cache,type=ext4,flags=0,options=): Success
+<12>[  153.805944] [6:       recovery:  450] [  149.892894][mI-A][6oo1] I:[libfs_mgr] __mount return 0(source=cache,target=/cache,type=ext4,flags=0,options=): Success
+<11>[  153.806423] [6:           init:  419] init: Unable to set property 'ro.boottime.init.mount.cache' from uid:0 gid:0 pid:439: Read-only property was already set
+<12>[  153.806634] [6:       recovery:  450] [  149.893568][mI-A][6oo1] libc: Unable to set property "ro.boottime.init.mount.cache" to "3": error code: 0xb, try count : 1
+<11>[  153.806814] [6:           init:  419] init: Unable to set property 'ro.boottime.init.mount.cache' from uid:0 gid:0 pid:439: Read-only property was already set
+<12>[  153.806942] [6:       recovery:  450] [  149.893882][mI-A][6oo1] libc: Unable to set property "ro.boottime.init.mount.cache" to "3": error code: 0xb, try count : 2
+<11>[  153.807109] [6:           init:  419] init: Unable to set property 'ro.boottime.init.mount.cache' from uid:0 gid:0 pid:439: Read-only property was already set
+<12>[  153.807239] [6:       recovery:  450] [  149.894178][mI-A][6oo1] libc: Unable to set property "ro.boottime.init.mount.cache" to "3": error code: 0xb, try count : 3
+<14>[  153.809714] [6:       recovery:  439] recovery: ## clear BCB message
+<12>[  153.809784] [6:       recovery:  450] [  149.896721][mI-A][6oo1] I:## clear BCB message
+<12>[  153.809843] [6:       recovery:  450] [  149.896785][mI-A][6oo1] save_current_log true, has_cashe true.
